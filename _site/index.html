@@ -73,6 +73,150 @@
 <article class="blog-article">
   <div class="blog-item-wrap">
     <h2 class="blog-title">
+      <a href="/2026/07/05/introducing-harborclient-2-0.html">Introducing HarborClient 2.0</a>
+    </h2>
+    <p class="entry-meta">
+      <span class="meta-part">July 5, 2026</span>
+    </p>
+
+    
+    <div class="feature-inner">
+      <img src="/images/featured-harborclient-2-0.png" alt="Featured">
+    </div>
+    
+
+    <div class="post-content"><div>
+  <p>
+    <a href="https://harborclient.com" title="">HarborClient</a> 2.0 is out. The release marks a
+    maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace,
+    installable themes, global search, request tags, cookie management, and a richer scripting story,
+    all while keeping the same promise: your collections stay on your machine or storage you control,
+    with no accounts, subscriptions, or required cloud sync.
+  </p>
+
+  <p>
+    If you are new to HarborClient, start with my earlier post on
+    <a href="/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html" title="">HarborClient as a
+      Postman alternative</a>.
+    The full announcement lives on the
+    <a href="https://harborclient-blog.com/2026/07/05/introducing-harborclient-2-0/" title="">HarborClient blog</a>.
+    Here is a summary of what 2.0 adds and why it matters.
+  </p>
+
+  <p><strong>Plugin marketplace and SDK 1.0</strong></p>
+
+  <p>
+    Plugins arrived in HarborClient 1.8. Version 2.0 completes the loop with a
+    <strong>curated marketplace</strong> you can browse in the app under
+    <strong>Settings → Plugins → Marketplace</strong> or on the web at
+    <a href="https://harborclient.com/plugins" title="">harborclient.com/plugins</a>.
+    The catalog today includes tools for AWS SigV4 signing, cURL and HTTPie import, OpenAPI import,
+    JWT decoding, load testing, request history, dotenv loading, JSON validation, and more — 17 curated
+    entries and growing.
+  </p>
+
+  <p>
+    Behind the scenes, <code>@harborclient/sdk</code> reached <strong>1.0.0</strong>, giving plugin
+    authors a stable surface for UI contributions, HTTP hooks, storage, and filesystem access. Install
+    from the marketplace, from a downloaded <code>.hcp</code> package, from a public Git repository, or
+    via a deep link (<code>harborclient://</code>) that opens HarborClient and walks you through install.
+    If you want to build your own extension, see my tutorial on
+    <a href="/2026/06/25/writing-a-harborclient-plugin.html" title="">writing a HarborClient plugin</a>.
+  </p>
+
+  <p><strong>Installable theme plugins</strong></p>
+
+  <p>
+    HarborClient ships with built-in light, dark, system, and high-contrast themes. With 2.0,
+    <strong>theme plugins</strong> extend the appearance picker with community color schemes — Catppuccin
+    Latte, Nord, Gruvbox, Dracula, and Solarized are in the catalog today. Choose a theme from
+    <strong>Settings → General → Theme</strong>, or use the theme picker modal and app menu shortcuts.
+    Contributed themes persist as <code>plugin:&lt;pluginId&gt;:&lt;themeId&gt;</code> and fall back to
+    System if the plugin is disabled or removed.
+  </p>
+
+  <p><strong>Global search and request tags</strong></p>
+
+  <p>
+    Finding the right request in a large collection should not require clicking through every folder.
+    HarborClient now includes <strong>global search</strong> across collections, requests, settings, and
+    installed plugins — one search field, keyboard-first navigation, instant results.
+  </p>
+
+  <p>
+    <strong>Request tags</strong> give you a lightweight way to organize requests beyond folder hierarchy.
+    Add tags to any request in the editor, then manage and filter by tag when your collection grows. Tags
+    are stored in the request schema and travel with exports — useful for marking endpoints by team, API
+    version, or status.
+  </p>
+
+  <p><strong>Richer scripts and snippets</strong></p>
+
+  <p>
+    Request scripts are JavaScript that runs before or after a send. HarborClient 2.0 extends that model
+    with <strong>script arrays</strong> (multiple pre-request and post-request scripts per request),
+    reusable <strong>snippets</strong>, a configurable script execution timeout in Settings, and
+    AI-assisted editing via the <code>update_request_script</code> tool. Scripts run in a hardened SES
+    sandbox in the main process — the same security-minded infrastructure used for plugin HTTP hooks.
+  </p>
+
+  <p><strong>Cookie jar management</strong></p>
+
+  <p>
+    Stateful API testing needs cookies. HarborClient now includes a full <strong>cookie management UI</strong>:
+    view cookies by domain, edit values, and clear jars when you need a clean session. The request editor
+    also gained autocomplete for headers, query params, and cookies. In 2.0.0, standard HTTP header names
+    link to MDN documentation so you can confirm semantics without leaving the editor.
+  </p>
+
+  <p><strong>Smarter AI assistant</strong></p>
+
+  <p>
+    The AI sidebar uses <strong>your own API keys</strong>, stored locally. Recent improvements include
+    smarter chat title generation, the ability to abort in-flight assistant steps, and tools for inspecting
+    collections, editing requests, and updating scripts inline. HarborClient does not route your prompts or
+    collection data through HarborClient-operated servers.
+  </p>
+
+  <p><strong>Runner, environments, and polish</strong></p>
+
+  <p>
+    The collection runner now supports running a <strong>single request</strong> from the runner modal —
+    not only full collection passes. Environment management gained <strong>merge environment down</strong>:
+    propagate variables from a parent environment to its children without retyping shared values.
+  </p>
+
+  <p>
+    Smaller changes add up across daily use: MDXEditor for rich comments, settings search, improved
+    request/response editor visibility controls, sidebar accordion navigation, accessibility improvements,
+    and a refreshed splash screen and About dialog. The 2.0.0 release itself adds polish like more reliable
+    script change detection on top of the features that landed in the 1.9 series.
+  </p>
+
+  <p><strong>Upgrade and what has not changed</strong></p>
+
+  <p>
+    HarborClient 2.0 is a free upgrade. Existing collections — whether stored in local SQLite, MySQL,
+    PostgreSQL, Firestore, git repositories, or Team Hub — upgrade in place. No migration step required.
+    Download the latest release for macOS, Windows, or Linux from
+    <a href="https://github.com/headzoo/harborclient/releases/latest" title="">GitHub Releases</a>.
+    New users can import Postman v2.1 collection exports or Bruno on-disk collections via
+    <strong>Collections → Import</strong>.
+  </p>
+
+  <p>
+    HarborClient 2.0 is still open source under the MIT license. There are no accounts, subscriptions, or
+    usage limits. Your data stays where you put it. If you ship a plugin or theme, open a pull request to
+    add it to the marketplace catalog. Documentation lives at
+    <a href="https://harborclient.com/" title="">harborclient.com</a>.
+  </p>
+</div></div>
+  </div>
+</article>
+
+<article class="blog-article">
+  <div class="blog-item-wrap">
+    <h2 class="blog-title">
       <a href="/2026/06/25/writing-a-harborclient-plugin.html">Writing a HarborClient Plugin</a>
     </h2>
     <p class="entry-meta">
@@ -108,7 +252,7 @@
     send inside the same SES sandbox. Plugins install through
     <a href="https://harborclient.com/settings#plugins" title="">Settings → Plugins</a>, declare
     permissions up front, and stay active until you disable them. Full API reference lives in the
-    <a href="https://harborclient.github.io/plugin-api/" title="">plugin development docs</a>.
+    <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
   </p>
 
   <p><strong>Prerequisites</strong></p>
@@ -116,7 +260,7 @@
   <ul>
     <li>HarborClient <strong>≥ 1.7.0</strong></li>
     <li><code>pnpm</code>, TypeScript, and esbuild</li>
-    <li><code>@harborclient/plugin-api</code> as a dev dependency</li>
+    <li><code>@harborclient/sdk</code> as a dev dependency</li>
   </ul>
 
   <p><strong>Scaffold the project</strong></p>
@@ -150,10 +294,10 @@ pnpm install</code></pre>
 
   <pre><code>{
   "name": "request-logger",
-  "private": true,
+  "version": "1.0.0",
   "type": "module",
   "devDependencies": {
-    "@harborclient/plugin-api": "^0.3.0",
+    "@harborclient/sdk": "^0.4.3",
     "esbuild": "^0.25.0",
     "typescript": "^5.0.0"
   },
@@ -174,6 +318,7 @@ pnpm install</code></pre>
   <pre><code>{
   "id": "com.example.request-logger",
   "name": "Request Logger",
+  "author": "Acme Inc.",
   "version": "1.0.0",
   "engines": { "harborclient": ">=1.7.0" },
   "main": "dist/main.js",
@@ -190,19 +335,19 @@ pnpm install</code></pre>
 
   <p>
     Main entries export an <code>activate(hc)</code> function. Import
-    <code>MainPluginContext</code> from <code>@harborclient/plugin-api</code>, register HTTP hooks, and
+    <code>MainPluginContext</code> from <code>@harborclient/sdk</code>, register HTTP hooks, and
     push each returned disposable onto <code>hc.subscriptions</code> so the host cleans up automatically
     when the plugin is disabled.
   </p>
 
   <p>
     The official docs include a
-    <a href="https://harborclient.github.io/plugin-api/examples/request-logger" title="">request logger example</a>
+    <a href="https://harborclient.github.io/sdk/examples/request-logger" title="">request logger example</a>
     that prints human-readable lines. We will emit structured JSON instead — one object per
     <code>console.log</code> call, which is easy to parse downstream:
   </p>
 
-  <pre><code>import type { MainPluginContext } from '@harborclient/plugin-api';
+  <pre><code>import type { MainPluginContext } from '@harborclient/sdk';
 
 function logEvent(payload: Record&lt;string, unknown&gt;): void {
   console.log(JSON.stringify(payload));
@@ -334,15 +479,15 @@ zip -r request-logger.hcp manifest.json README.md dist</code></pre>
   <p>
     This plugin has no UI, but HarborClient plugins can also contribute settings panels, sidebar views,
     request tabs, themes, and toolbar actions. The
-    <a href="https://harborclient.github.io/plugin-api/renderer-overview" title="">renderer overview</a>
+    <a href="https://harborclient.github.io/sdk/renderer-overview" title="">renderer overview</a>
     covers React integration with <code>installReact(hc.react)</code>, and the
-    <a href="https://harborclient.github.io/plugin-api/examples/" title="">examples section</a> includes
+    <a href="https://harborclient.github.io/sdk/examples/" title="">examples section</a> includes
     an audit tab and a Solarized theme.
   </p>
 
   <p>
     For the full reference — manifest fields, permissions, IPC, storage, and packaging — see the
-    <a href="https://harborclient.github.io/plugin-api/" title="">plugin development docs</a>.
+    <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
   </p>
 </div></div>
   </div>
