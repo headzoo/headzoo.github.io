@@ -1,0 +1,87 @@
+---
+layout: post
+title: "HarborClient Updates #2"
+date: 2026-08-02
+image: /images/featured-live-servers.jpg
+---
+
+<div>
+  <p>
+    Busy at work on HarborClient again... here are some of the latest features.
+  </p>
+
+  <p><strong>Workflows</strong></p>
+
+  <p>
+    <img src="/images/featured-workflows.jpg"
+      alt="Vintage nautical lighthouse badge with WORKFLOWS title for HarborClient workflows announcement">
+  </p>
+
+  <p>
+    Collection runs walk every request in a folder. Workspaces restore the tabs you need. Neither
+    captures the path you took — load this request, tweak the draft, send, switch environments, send
+    again. HarborClient <strong>Workflows</strong> do. Record a multi-step session once, save it under
+    the sidebar Workflows section, then replay it in the app or run it headlessly from the CLI for
+    smoke checks and CI. You can add delay between steps, use Gapless timing, inspect a Results tab,
+    and jump or skip actions from request scripts.
+  </p>
+
+  <p>
+    Read the full announcement:
+    <a href="https://harborclient-blog.com/2026/07/28/introducing-workflows-in-harborclient/" title="">Introducing
+      Workflows in HarborClient</a>.
+  </p>
+
+  <p><strong>Live Pages</strong></p>
+
+  <p>
+    <img src="/images/featured-live-pages.jpg"
+      alt="Vintage nautical HarborClient badge with lighthouse and browser window labeled Live Pages">
+  </p>
+
+  <p>
+    API work rarely stops at the request editor. OAuth consents, product docs, admin consoles, and SPA
+    checks still live in a separate browser. HarborClient <strong>Live Pages</strong> open a real
+    webpage beside your collections — with variables, headers, auth, and pre/post scripts — then save
+    that session in the sidebar. Drive the same tab from request scripts or plugins with
+    <code>hc.webpage</code>: focus, query the DOM, evaluate JavaScript, inject script or CSS, and
+    capture screenshots without leaving the workspace.
+  </p>
+
+  <p>
+    Read the full announcement:
+    <a href="https://harborclient-blog.com/2026/07/30/introducing-live-pages-in-harborclient/" title="">Introducing
+      Live Pages in HarborClient</a>.
+  </p>
+
+  <p><strong>Live Servers</strong></p>
+
+  <p>
+    <img src="/images/featured-live-servers.jpg"
+      alt="Vintage HarborClient illustration of a lighthouse serving local HTTP requests for Live Servers">
+  </p>
+
+  <p>
+    Previewing a static site, docs build, or local assets usually means starting a separate server in
+    a terminal and pasting the URL into a browser. HarborClient <strong>Live Servers</strong> bring
+    that loop into the app: save a folder as a server, start it from the Servers rail, open it in a
+    Live Page, and inspect access logs from the footer. Configure port, path aliases, CORS, and
+    file-watch reload — all on loopback (<code>127.0.0.1</code>) for local development.
+  </p>
+
+  <p>
+    Read the full announcement:
+    <a href="https://harborclient-blog.com/2026/07/30/introducing-live-servers-in-harborclient/" title="">Introducing
+      Live Servers in HarborClient</a>.
+  </p>
+
+  <p>
+    Grab the latest HarborClient from
+    <a href="https://harborclient.com/" title="">harborclient.com</a> or
+    <a href="https://github.com/headzoo/harborclient/releases/latest" title="">GitHub Releases</a>.
+    Product guides cover
+    <a href="https://harborclient.com/workflows" title="">workflows</a> and
+    <a href="https://harborclient.com/live-servers" title="">live servers</a>; more write-ups are on the
+    <a href="https://harborclient-blog.com" title="">HarborClient blog</a>.
+  </p>
+</div>
