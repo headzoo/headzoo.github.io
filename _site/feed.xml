@@ -1,0 +1,1965 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4001/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4001/" rel="alternate" type="text/html" /><updated>2026-08-09T13:50:08-04:00</updated><id>http://localhost:4001/feed.xml</id><title type="html">headzoo</title><entry><title type="html">The Most Valuable Skill in Software Development</title><link href="http://localhost:4001/2026/08/09/most-valuable-skill-in-software-development.html" rel="alternate" type="text/html" title="The Most Valuable Skill in Software Development" /><published>2026-08-09T00:00:00-04:00</published><updated>2026-08-09T00:00:00-04:00</updated><id>http://localhost:4001/2026/08/09/most-valuable-skill-in-software-development</id><content type="html" xml:base="http://localhost:4001/2026/08/09/most-valuable-skill-in-software-development.html"><![CDATA[<div>
+  <p>
+    The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI
+    prompting, or whatever tool is currently being called "the future" by someone with a newsletter
+    and a suspiciously clean demo app.
+  </p>
+
+  <p>
+    It is learning fast enough that the industry does not leave you behind.
+  </p>
+
+  <p>
+    Yeah, that sounds like motivational poster advice. Put it under a photo of a mountain and it
+    immediately gets worse.
+  </p>
+
+  <p>
+    <img src="/images/motivational-poster-learning-fast.png"
+      alt="Mock motivational poster showing a dramatic mountain sunrise with the caption Learning Fast">
+  </p>
+
+  <p>
+    But in software, it is annoyingly practical. Specific technical knowledge
+    is valuable. It also expires faster than people like to admit.
+  </p>
+  <p>
+    I started writing software professionally around
+    2005. Since then, web development has gone
+    through enough eras to deserve one of those "Top 10 Moments That Changed Everything" headlines.
+    Except there are seven here, because history refused to pad the list for SEO.
+  </p>
+
+  <p>
+    So here is the web development speedrun: seven periods where the ground moved, everyone updated
+    their resume, and yesterday's "obvious best practice" quietly became a museum exhibit.
+  </p>
+
+  <p><strong>2000: Server Pages Ran The Show</strong></p>
+
+  <p>
+    The old web was easy to explain. The browser asked for a page. The server queried the database,
+    generated HTML, and sent it back. PHP, ASP, JSP, Apache, IIS, MySQL, SQL Server. You could draw
+    the architecture on a napkin and still have room for coffee stains.
+  </p>
+
+  <p>
+    JavaScript existed, but it mostly had a summer job. Validate a form. Open a popup. Swap an image.
+    Maybe make snow fall across the page because a client had recently discovered Christmas.
+  </p>
+
+  <p>
+    The lesson was simple: the server owned the application. The browser displayed the receipt.
+  </p>
+
+  <p><strong>2005: AJAX Made Pages Feel Alive</strong></p>
+
+  <p>
+    Then AJAX showed up and made the web feel less like submitting tax forms through a fax machine.
+    A page could talk to the server without reloading the whole screen. Google Maps was the big "oh,
+    this is different" moment. Drag the map, new data appears, no white flash, no tiny loading bar
+    asking you to reconsider your choices.
+  </p>
+
+  <p>
+    Browser programming was still a swamp, so libraries came to the rescue: Prototype, MooTools,
+    Dojo, and eventually jQuery. For a while, jQuery basically was frontend development. Write a
+    selector, do a thing, move on with your life.
+  </p>
+
+  <p>
+    The lesson changed too: the browser was not just a document viewer. It could participate.
+  </p>
+
+  <p><strong>2010: The SPA Shift</strong></p>
+
+  <p>
+    Around 2010, participation turned into occupation. The browser stopped helping the application
+    and started becoming the application.
+  </p>
+
+  <p>
+    Servers sent JSON. The client handled routing, templates, state, data fetching, validation, and
+    enough JavaScript to make your laptop sound like it was preparing for takeoff. Backbone,
+    Knockout, and AngularJS gave structure to the pile.
+  </p>
+
+  <p>
+    This was a real career split. Frontend stopped meaning "the person who knows CSS" and started
+    meaning "the person who owns a full application runtime that happens to live inside Chrome."
+  </p>
+
+  <p>
+    The lesson was that moving work to the client buys responsiveness, but it also buys state
+    management, build tooling, cache invalidation, and the sort of bug that only happens after a user
+    clicks Back twice while holding a salad.
+  </p>
+
+  <p><strong>2013: Components Became The Unit Of UI</strong></p>
+
+  <p>
+    Then React changed the conversation. Not because nobody had ever thought about components before,
+    but because React made a lot of developers think about UI as a tree of reusable pieces instead of
+    a page you manually poked with DOM updates.
+  </p>
+
+  <p>
+    Instead of "find this element and change it," the pitch became "describe the UI for this state."
+    That sounds small until your application has more than four screens and a user who insists on
+    doing things in the wrong order, which is to say, a user.
+  </p>
+
+  <p>
+    React, Angular, Vue, Svelte, JSX, virtual DOM debates, state libraries, CSS-in-JS, build systems,
+    bundlers, linters, formatters. Frontend became software engineering with worse naming and more
+    tabs open.
+  </p>
+
+  <p>
+    The lesson: architecture had reached the interface. UI code was not garnish anymore. It was the
+    meal.
+  </p>
+
+  <p><strong>2018: Frameworks Became Platforms</strong></p>
+
+  <p>
+    By 2018, the framework was no longer just a library you used to render views. It wanted to own
+    routing, compilation, deployment, data fetching, optimization, image handling, code splitting,
+    server rendering, static generation, and occasionally your sense of proportion.
+  </p>
+
+  <p>
+    Next.js is the obvious example, but the broader shift was everywhere. Nuxt, Gatsby, SvelteKit,
+    Remix, Astro. The framework became the place where frontend, backend, build system, and hosting
+    assumptions started shaking hands.
+  </p>
+
+  <p>
+    Meanwhile the backend was expanding too. Cloud services, queues, caches, Docker, Kubernetes,
+    serverless, observability, IAM policies. "I write application code" quietly turned into "I also
+    understand enough infrastructure to be dangerous in three consoles."
+  </p>
+
+  <p>
+    The lesson: tools were not just helping you build the app. They were deciding what an app was.
+  </p>
+
+  <p><strong>2024: Server And Client Recombined</strong></p>
+
+  <p>
+    After years of pulling the frontend and backend apart, the industry started putting them back
+    together with a straight face.
+  </p>
+
+  <p style="text-align: center;">
+    <img src="/images/are-you-freaking-kidding-me.jpg"
+      alt="Rage comic meme with the caption Are you freaking kidding me">
+  </p>
+
+  <p>
+    Server components, server functions, loaders, actions, edge rendering, islands, partial
+    hydration. The exact terms depend on which framework's docs you are reading and how recently they
+    renamed the feature.
+  </p>
+
+  <p>
+    The funny part is the shape. In 2000, PHP queried the database, generated HTML, and sent it to the
+    browser. In 2024, a server component can query the database, generate UI, and send it to the
+    browser. To be fair, the details are very different. Streaming, caching, hydration, edge
+    execution, shared types, and partial rendering all matter.
+  </p>
+
+  <p>
+    Still. Come on. It is at least a little funny.
+  </p>
+
+  <p>
+    The lesson: software rarely moves in a straight line. It moves in spirals. We reject an old idea,
+    discover the replacement has its own problems, then bring the old idea back wearing better shoes.
+  </p>
+
+  <p><strong>2026: AI And Beyond</strong></p>
+
+  <p>
+    Now AI is changing the workflow around all of this. Code completion became chat. Chat became
+    agents. Agents became multi-agent workflows. Models can read repositories, write plans, edit code,
+    run tests, and then explain why the bug they introduced was actually a nuanced tradeoff.
+  </p>
+
+  <p>
+    This is not just another framework. It changes how developers interact with every framework.
+    Ironically, that makes learning more important, not less.
+  </p>
+
+  <p>
+    If implementation gets cheaper, more of the job moves into judgment. What should we build? How
+    should it work? Which architecture makes sense? What are the tradeoffs? Is the generated code
+    correct? Where is the model confidently wrong?
+  </p>
+
+  <p>
+    AI can produce code. It cannot remove your responsibility for knowing whether the code belongs
+    there.
+  </p>
+
+  <p><strong>The Actual Skill</strong></p>
+
+  <p>
+    Look back at those eras and the pattern is obvious. The tool names change faster than the
+    underlying problems. HTTP still matters. Databases still matter. State still matters. Caching,
+    latency, concurrency, debugging, and understanding users still matter, even when the users are
+    doing their best to make that difficult.
+  </p>
+
+  <p style="text-align: center;">
+    <img src="/images/always-has-been-fundamentals.png"
+      alt="Always has been meme: wait, it's HTTP, databases, and state? Always has been.">
+  </p>
+
+  <p>
+    That is the real career insurance: understand the durable problems, notice when something is a
+    real shift, and learn it without turning your identity into a sticker on your laptop.
+  </p>
+
+  <p>
+    The landscape will change again. Another architecture. Another deployment model. Another
+    abstraction. Another tool that makes today's workflow look like we were banging rocks together.
+    That is not a reason to panic. It is the job.
+  </p>
+
+  <p>
+    The developers who last are rarely the ones who knew the most about yesterday's tools. They are
+    the ones who can become a beginner without staying one for very long.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI prompting, or whatever tool is currently being called "the future" by someone with a newsletter and a suspiciously clean demo app.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-most-valuable-skill-in-software.png" /><media:content medium="image" url="http://localhost:4001/images/featured-most-valuable-skill-in-software.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI and the Rebound Effect</title><link href="http://localhost:4001/2026/08/08/ai-and-the-rebound-effect.html" rel="alternate" type="text/html" title="AI and the Rebound Effect" /><published>2026-08-08T00:00:00-04:00</published><updated>2026-08-08T00:00:00-04:00</updated><id>http://localhost:4001/2026/08/08/ai-and-the-rebound-effect</id><content type="html" xml:base="http://localhost:4001/2026/08/08/ai-and-the-rebound-effect.html"><![CDATA[<div>
+  <p>
+    Apparently AI was supposed to make developers work less.
+  </p>
+
+  <p>
+    That was the idea, anyway. Write code faster. Automate the boring parts. Finish the same feature
+    in half the time. Close the laptop at 2 p.m. and go become the kind of person who owns hiking
+    shoes for reasons other than taking out the trash.
+  </p>
+
+  <p>
+    That is not what happened.
+  </p>
+
+  <p>
+    A lot of developers are working more with AI, not less. Not because AI is useless. The problem is
+    almost the opposite. AI is useful enough that it makes more work feel worth doing.
+  </p>
+
+  <p>
+    There is a name for this kind of thing: the rebound effect.
+  </p>
+
+  <p><strong>The Rebound Effect</strong></p>
+
+  <p>
+    The rebound effect is what happens when something becomes cheaper or easier, and people respond
+    by doing more of it instead of simply enjoying the savings.
+  </p>
+
+  <p>
+    You make cars more fuel efficient, and people drive more. You make lighting cheaper, and people
+    light more buildings, more streets, and more screens. You make code cheaper to produce, and, well,
+    look around.
+  </p>
+
+  <p>
+    The washing machine is the easy example. It did make laundry easier. No question. But it did not
+    simply delete laundry from household life. Standards changed. Clothes got washed more often.
+    People owned more clothes. Clean clothes every day became normal instead of fancy.
+  </p>
+
+  <p>
+    Historian Ruth Schwartz Cowan wrote about this in <em>More Work for Mother</em>. Labor-saving
+    technology often saves labor on the individual task, then quietly raises the standard for how much
+    of that task everyone is expected to do.
+  </p>
+
+  <p>
+    AI looks a lot like that, except the laundry is software and the hamper is Jira.
+  </p>
+
+  <p><strong>Why Developers Are Working More</strong></p>
+
+  <p>
+    The real difference with AI is that it lowers the activation energy of programming.
+  </p>
+
+  <p>
+    Before AI, a lot of ideas died in the parking lot. You would think, "I could build that," and
+    then immediately remember the setup, the docs, the boilerplate, the weird library behavior, the
+    test data, the CSS problem hiding under the couch, and the two hours you were about to lose to
+    some TypeScript error that looks like it was generated by a cursed obelisk.
+  </p>
+
+  <p>
+    So you would do the healthy thing and ignore the idea.
+  </p>
+
+  <p>
+    Now you can ask an AI to scaffold the project, explain the library, write the first pass, generate
+    the test cases, fix the annoying bug, and summarize the docs you did not want to read. The idea
+    that used to feel like a weekend suddenly feels like something you can try before dinner.
+  </p>
+
+  <p>
+    That sounds great, and it is great. But it changes the math.
+  </p>
+
+  <p>
+    Instead of eight hours of work becoming four hours of work and four hours of leisure, it becomes
+    eight hours of work with twice as many things attempted.
+  </p>
+
+  <p>
+    Or ten hours, because now you are on a roll.
+  </p>
+
+  <p>
+    This is where the rebound effect shows up. AI lowers the cost of doing software work, so more
+    software work clears the bar.
+  </p>
+
+  <p>
+    The side project becomes reasonable. The refactor becomes reasonable. The docs become reasonable.
+    The "quick" prototype becomes reasonable. The little polish pass becomes reasonable. The feature
+    nobody asked for but you can suddenly imagine shipping by Friday becomes, unfortunately,
+    reasonable.
+  </p>
+
+  <p><strong>More Things Become Worth Doing</strong></p>
+
+  <p>
+    This is the key shift: AI does not just make existing tasks faster. It changes which tasks feel
+    worth starting.
+  </p>
+
+  <p>
+    A task that used to be obviously too much work now sits right on the line. Maybe it is not worth
+    two days. But is it worth forty minutes with an AI assistant? Maybe. And once enough tasks move
+    into that category, your day fills back up.
+  </p>
+
+  <p>
+    The TODO list does not shrink. It mutates.
+  </p>
+
+  <p>
+    You close one ticket and notice three adjacent improvements. You fix one bug and ask the AI to
+    search for similar bugs. You write one endpoint and decide the client library should probably be
+    updated too. You generate tests, then notice the tests could be better, then notice the code could
+    be easier to test.
+  </p>
+
+  <p>
+    This is not laziness. It is not hustle culture either, at least not always. A lot of developers
+    genuinely like building things. AI removes enough friction that the part of your brain that says
+    "eh, tomorrow" gets quieter.
+  </p>
+
+  <p>
+    Economists have a related extreme called Jevons paradox. Make something more efficient, and total
+    use can go up instead of down. Steam engines got better at using coal, and coal use increased.
+    Programming tools get better at producing software, and we produce more software.
+  </p>
+
+  <p><strong>Companies Will Not Invent the Four-Day Week for You</strong></p>
+
+  <p>
+    To be fair, this is not only a personal problem. There is a company version too, and it is not
+    subtle.
+  </p>
+
+  <p>
+    If one developer with AI can produce what three developers previously produced, companies are
+    unlikely to say, "Great news. Everyone can work Tuesday and Wednesday and spend the rest of the
+    week making soup."
+  </p>
+
+  <p>
+    They are more likely to say, "Great news. Imagine how much software we can ship now."
+  </p>
+
+  <p>
+    Then competitors adopt the same tools. Expectations adjust upward. Yesterday's impressive output
+    becomes tomorrow's baseline. The washing machine did not eliminate laundry. It helped make daily
+    clean clothes feel ordinary. AI may do something similar to software.
+  </p>
+
+  <p><strong>Leisure Is a Choice, Not an Automatic Dividend</strong></p>
+
+  <p>
+    None of this means AI is bad. I am not interested in pretending that writing boilerplate by hand
+    was some kind of character-building exercise. Getting unstuck faster is good. Exploring more ideas
+    is good. Spending less time fixing infuriating bugs is very good.
+  </p>
+
+  <p>
+    The issue is what happens after the savings show up.
+  </p>
+
+  <p>
+    Technology can create surplus time, but surplus time does not automatically turn into leisure.
+    Usually it gets spent. Sometimes by your employer. Sometimes by the market. Sometimes by your own
+    ambition at 11:30 p.m. when you really should know better.
+  </p>
+
+  <p>
+    So if you feel busier with AI than without it, you are not imagining things. AI made you faster,
+    and then your backlog immediately noticed.
+  </p>
+
+  <p>
+    The real trick is not learning how to use AI to do more work. Most of us figured that out pretty
+    quickly.
+  </p>
+
+  <p>
+    The trick is deciding when not to.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Apparently AI was supposed to make developers work less.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-ai-rebound-effect.png" /><media:content medium="image" url="http://localhost:4001/images/featured-ai-rebound-effect.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HarborClient Updates #2</title><link href="http://localhost:4001/2026/08/02/harborclient-updates-2.html" rel="alternate" type="text/html" title="HarborClient Updates #2" /><published>2026-08-02T00:00:00-04:00</published><updated>2026-08-02T00:00:00-04:00</updated><id>http://localhost:4001/2026/08/02/harborclient-updates-2</id><content type="html" xml:base="http://localhost:4001/2026/08/02/harborclient-updates-2.html"><![CDATA[<div>
+  <p>
+    Busy at work on HarborClient again... here are some of the latest features.
+  </p>
+
+  <p><strong>Workflows</strong></p>
+
+  <p>
+    <img src="/images/featured-workflows.jpg"
+      alt="Vintage nautical lighthouse badge with WORKFLOWS title for HarborClient workflows announcement">
+  </p>
+
+  <p>
+    Collection runs walk every request in a folder. Workspaces restore the tabs you need. Neither
+    captures the path you took — load this request, tweak the draft, send, switch environments, send
+    again. HarborClient <strong>Workflows</strong> do. Record a multi-step session once, save it under
+    the sidebar Workflows section, then replay it in the app or run it headlessly from the CLI for
+    smoke checks and CI. You can add delay between steps, use Gapless timing, inspect a Results tab,
+    and jump or skip actions from request scripts.
+  </p>
+
+  <p>
+    Read the full announcement:
+    <a href="https://harborclient-blog.com/2026/07/28/introducing-workflows-in-harborclient/" title="">Introducing
+      Workflows in HarborClient</a>.
+  </p>
+
+  <p><strong>Live Pages</strong></p>
+
+  <p>
+    <img src="/images/featured-live-pages.jpg"
+      alt="Vintage nautical HarborClient badge with lighthouse and browser window labeled Live Pages">
+  </p>
+
+  <p>
+    API work rarely stops at the request editor. OAuth consents, product docs, admin consoles, and SPA
+    checks still live in a separate browser. HarborClient <strong>Live Pages</strong> open a real
+    webpage beside your collections — with variables, headers, auth, and pre/post scripts — then save
+    that session in the sidebar. Drive the same tab from request scripts or plugins with
+    <code>hc.webpage</code>: focus, query the DOM, evaluate JavaScript, inject script or CSS, and
+    capture screenshots without leaving the workspace.
+  </p>
+
+  <p>
+    Read the full announcement:
+    <a href="https://harborclient-blog.com/2026/07/30/introducing-live-pages-in-harborclient/" title="">Introducing
+      Live Pages in HarborClient</a>.
+  </p>
+
+  <p><strong>Live Servers</strong></p>
+
+  <p>
+    <img src="/images/featured-live-servers.jpg"
+      alt="Vintage HarborClient illustration of a lighthouse serving local HTTP requests for Live Servers">
+  </p>
+
+  <p>
+    Previewing a static site, docs build, or local assets usually means starting a separate server in
+    a terminal and pasting the URL into a browser. HarborClient <strong>Live Servers</strong> bring
+    that loop into the app: save a folder as a server, start it from the Servers rail, open it in a
+    Live Page, and inspect access logs from the footer. Configure port, path aliases, CORS, and
+    file-watch reload — all on loopback (<code>127.0.0.1</code>) for local development.
+  </p>
+
+  <p>
+    Read the full announcement:
+    <a href="https://harborclient-blog.com/2026/07/30/introducing-live-servers-in-harborclient/" title="">Introducing
+      Live Servers in HarborClient</a>.
+  </p>
+
+  <p>
+    Grab the latest HarborClient from
+    <a href="https://harborclient.com/" title="">harborclient.com</a> or
+    <a href="https://github.com/headzoo/harborclient/releases/latest" title="">GitHub Releases</a>.
+    Product guides cover
+    <a href="https://harborclient.com/workflows" title="">workflows</a> and
+    <a href="https://harborclient.com/live-servers" title="">live servers</a>; more write-ups are on the
+    <a href="https://harborclient-blog.com" title="">HarborClient blog</a>.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Busy at work on HarborClient again... here are some of the latest features.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-live-servers.jpg" /><media:content medium="image" url="http://localhost:4001/images/featured-live-servers.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Introducing HarborClient 2.0</title><link href="http://localhost:4001/2026/07/05/introducing-harborclient-2-0.html" rel="alternate" type="text/html" title="Introducing HarborClient 2.0" /><published>2026-07-05T00:00:00-04:00</published><updated>2026-07-05T00:00:00-04:00</updated><id>http://localhost:4001/2026/07/05/introducing-harborclient-2-0</id><content type="html" xml:base="http://localhost:4001/2026/07/05/introducing-harborclient-2-0.html"><![CDATA[<div>
+  <p>
+    <a href="https://harborclient.com" title="">HarborClient</a> 2.0 is out. The release marks a
+    maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace,
+    installable themes, global search, request tags, cookie management, and a richer scripting story,
+    all while keeping the same promise: your collections stay on your machine or storage you control,
+    with no accounts, subscriptions, or required cloud sync.
+  </p>
+
+  <p>
+    If you are new to HarborClient, start with my earlier post on
+    <a href="/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html" title="">HarborClient as a
+      Postman alternative</a>.
+    The full announcement lives on the
+    <a href="https://harborclient-blog.com/2026/07/05/introducing-harborclient-2-0/" title="">HarborClient blog</a>.
+    Here is a summary of what 2.0 adds and why it matters.
+  </p>
+
+  <p><strong>Plugin marketplace and SDK 1.0</strong></p>
+
+  <p>
+    Plugins arrived in HarborClient 1.8. Version 2.0 completes the loop with a
+    <strong>curated marketplace</strong> you can browse in the app under
+    <strong>Settings → Plugins → Marketplace</strong> or on the web at
+    <a href="https://harborclient.com/plugins" title="">harborclient.com/plugins</a>.
+    The catalog today includes tools for AWS SigV4 signing, cURL and HTTPie import, OpenAPI import,
+    JWT decoding, load testing, request history, dotenv loading, JSON validation, and more — 17 curated
+    entries and growing.
+  </p>
+
+  <p>
+    Behind the scenes, <code>@harborclient/sdk</code> reached <strong>1.0.0</strong>, giving plugin
+    authors a stable surface for UI contributions, HTTP hooks, storage, and filesystem access. Install
+    from the marketplace, from a downloaded <code>.hcp</code> package, from a public Git repository, or
+    via a deep link (<code>harborclient://</code>) that opens HarborClient and walks you through install.
+    If you want to build your own extension, see my tutorial on
+    <a href="/2026/06/25/writing-a-harborclient-plugin.html" title="">writing a HarborClient plugin</a>.
+  </p>
+
+  <p><strong>Installable theme plugins</strong></p>
+
+  <p>
+    HarborClient ships with built-in light, dark, system, and high-contrast themes. With 2.0,
+    <strong>theme plugins</strong> extend the appearance picker with community color schemes — Catppuccin
+    Latte, Nord, Gruvbox, Dracula, and Solarized are in the catalog today. Choose a theme from
+    <strong>Settings → General → Theme</strong>, or use the theme picker modal and app menu shortcuts.
+    Contributed themes persist as <code>plugin:&lt;pluginId&gt;:&lt;themeId&gt;</code> and fall back to
+    System if the plugin is disabled or removed.
+  </p>
+
+  <p><strong>Global search and request tags</strong></p>
+
+  <p>
+    Finding the right request in a large collection should not require clicking through every folder.
+    HarborClient now includes <strong>global search</strong> across collections, requests, settings, and
+    installed plugins — one search field, keyboard-first navigation, instant results.
+  </p>
+
+  <p>
+    <strong>Request tags</strong> give you a lightweight way to organize requests beyond folder hierarchy.
+    Add tags to any request in the editor, then manage and filter by tag when your collection grows. Tags
+    are stored in the request schema and travel with exports — useful for marking endpoints by team, API
+    version, or status.
+  </p>
+
+  <p><strong>Richer scripts and snippets</strong></p>
+
+  <p>
+    Request scripts are JavaScript that runs before or after a send. HarborClient 2.0 extends that model
+    with <strong>script arrays</strong> (multiple pre-request and post-request scripts per request),
+    reusable <strong>snippets</strong>, a configurable script execution timeout in Settings, and
+    AI-assisted editing via the <code>update_request_script</code> tool. Scripts run in a hardened SES
+    sandbox in the main process — the same security-minded infrastructure used for plugin HTTP hooks.
+  </p>
+
+  <p><strong>Cookie jar management</strong></p>
+
+  <p>
+    Stateful API testing needs cookies. HarborClient now includes a full <strong>cookie management UI</strong>:
+    view cookies by domain, edit values, and clear jars when you need a clean session. The request editor
+    also gained autocomplete for headers, query params, and cookies. In 2.0.0, standard HTTP header names
+    link to MDN documentation so you can confirm semantics without leaving the editor.
+  </p>
+
+  <p><strong>Smarter AI assistant</strong></p>
+
+  <p>
+    The AI sidebar uses <strong>your own API keys</strong>, stored locally. Recent improvements include
+    smarter chat title generation, the ability to abort in-flight assistant steps, and tools for inspecting
+    collections, editing requests, and updating scripts inline. HarborClient does not route your prompts or
+    collection data through HarborClient-operated servers.
+  </p>
+
+  <p><strong>Runner, environments, and polish</strong></p>
+
+  <p>
+    The collection runner now supports running a <strong>single request</strong> from the runner modal —
+    not only full collection passes. Environment management gained <strong>merge environment down</strong>:
+    propagate variables from a parent environment to its children without retyping shared values.
+  </p>
+
+  <p>
+    Smaller changes add up across daily use: MDXEditor for rich comments, settings search, improved
+    request/response editor visibility controls, sidebar accordion navigation, accessibility improvements,
+    and a refreshed splash screen and About dialog. The 2.0.0 release itself adds polish like more reliable
+    script change detection on top of the features that landed in the 1.9 series.
+  </p>
+
+  <p><strong>Upgrade and what has not changed</strong></p>
+
+  <p>
+    HarborClient 2.0 is a free upgrade. Existing collections — whether stored in local SQLite, MySQL,
+    PostgreSQL, Firestore, git repositories, or Team Hub — upgrade in place. No migration step required.
+    Download the latest release for macOS, Windows, or Linux from
+    <a href="https://github.com/headzoo/harborclient/releases/latest" title="">GitHub Releases</a>.
+    New users can import Postman v2.1 collection exports or Bruno on-disk collections via
+    <strong>Collections → Import</strong>.
+  </p>
+
+  <p>
+    HarborClient 2.0 is still open source under the MIT license. There are no accounts, subscriptions, or
+    usage limits. Your data stays where you put it. If you ship a plugin or theme, open a pull request to
+    add it to the marketplace catalog. Documentation lives at
+    <a href="https://harborclient.com/" title="">harborclient.com</a>.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-harborclient-2-0.png" /><media:content medium="image" url="http://localhost:4001/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Writing a HarborClient Plugin</title><link href="http://localhost:4001/2026/06/25/writing-a-harborclient-plugin.html" rel="alternate" type="text/html" title="Writing a HarborClient Plugin" /><published>2026-06-25T00:00:00-04:00</published><updated>2026-06-25T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/25/writing-a-harborclient-plugin</id><content type="html" xml:base="http://localhost:4001/2026/06/25/writing-a-harborclient-plugin.html"><![CDATA[<div>
+  <p>
+    <a href="https://harborclient.com" title="">HarborClient</a> ships with a plugin
+    system that lets you extend the desktop HTTP client with installable packages. Plugins can add
+    settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a
+    <code>.hcp</code> file (a normal ZIP archive with a HarborClient-specific extension).
+  </p>
+
+  <p>
+    If you have not used HarborClient yet, start with my earlier post on
+    <a href="/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html" title="">HarborClient as a
+      Postman alternative</a>.
+    This tutorial walks through building a small plugin from scratch: a <strong>request logger</strong>
+    that writes every outbound HTTP request and response to the terminal as a JSON object — one line per
+    event, ready to pipe into <code>jq</code> or any log aggregator.
+  </p>
+
+  <p>
+    Plugins are long-lived extensions. That is different from
+    <a href="https://harborclient.com/request-scripts" title="">request scripts</a>, which run once per
+    send inside the same SES sandbox. Plugins install through
+    <a href="https://harborclient.com/settings#plugins" title="">Settings → Plugins</a>, declare
+    permissions up front, and stay active until you disable them. Full API reference lives in the
+    <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
+  </p>
+
+  <p><strong>Prerequisites</strong></p>
+
+  <ul>
+    <li>HarborClient <strong>≥ 1.7.0</strong></li>
+    <li><code>pnpm</code>, TypeScript, and esbuild</li>
+    <li><code>@harborclient/sdk</code> as a dev dependency</li>
+  </ul>
+
+  <p><strong>Scaffold the project</strong></p>
+
+  <p>
+    The fastest way to start is the official skeleton. It creates a plugin directory with the expected
+    layout and build scripts:
+  </p>
+
+  <pre><code>npx @harborclient/plugin-skeleton@latest
+cd my-plugin
+pnpm install</code></pre>
+
+  <p>
+    For this tutorial we only need a <strong>main entry</strong> — no React UI — so a minimal layout
+    looks like this:
+  </p>
+
+  <pre><code>request-logger/
+├── manifest.json
+├── package.json
+├── src/
+│   └── main.ts
+└── dist/
+    └── main.js          # produced by esbuild</code></pre>
+
+  <p>
+    Add a <code>package.json</code> with esbuild build targets. HarborClient does not ship a plugin SDK
+    runtime; you bundle everything yourself:
+  </p>
+
+  <pre><code>{
+  "name": "request-logger",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@harborclient/sdk": "^0.4.3",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --outfile=dist/main.js --format=esm --platform=neutral",
+    "dev": "esbuild src/main.ts --bundle --outfile=dist/main.js --format=esm --platform=neutral --watch",
+    "pack": "pnpm build && zip -r ../request-logger.hcp manifest.json README.md dist"
+  }
+}</code></pre>
+
+  <p><strong>manifest.json</strong></p>
+
+  <p>
+    Every plugin needs a manifest at the package root. Ours is main-only: no <code>renderer</code> entry,
+    no <code>contributes</code> block, and a single <code>http</code> permission for send hooks:
+  </p>
+
+  <pre><code>{
+  "id": "com.example.request-logger",
+  "name": "Request Logger",
+  "author": "Acme Inc.",
+  "version": "1.0.0",
+  "engines": { "harborclient": ">=1.7.0" },
+  "main": "dist/main.js",
+  "permissions": ["http"]
+}</code></pre>
+
+  <p>
+    The <code>id</code> is a reverse-DNS identifier that namespaces storage and updates. The
+    <code>main</code> field points at the bundled entry that runs in HarborClient's SES-hardened
+    utilityProcess — the same infrastructure used for request scripts, but with a broader plugin API.
+  </p>
+
+  <p><strong>src/main.ts — JSON logging</strong></p>
+
+  <p>
+    Main entries export an <code>activate(hc)</code> function. Import
+    <code>MainPluginContext</code> from <code>@harborclient/sdk</code>, register HTTP hooks, and
+    push each returned disposable onto <code>hc.subscriptions</code> so the host cleans up automatically
+    when the plugin is disabled.
+  </p>
+
+  <p>
+    The official docs include a
+    <a href="https://harborclient.github.io/sdk/examples/request-logger" title="">request logger example</a>
+    that prints human-readable lines. We will emit structured JSON instead — one object per
+    <code>console.log</code> call, which is easy to parse downstream:
+  </p>
+
+  <pre><code>import type { MainPluginContext } from '@harborclient/sdk';
+
+function logEvent(payload: Record&lt;string, unknown&gt;): void {
+  console.log(JSON.stringify(payload));
+}
+
+export function activate(hc: MainPluginContext): void {
+  hc.subscriptions.push(
+    hc.http.onBeforeSend((request) =&gt; {
+      logEvent({
+        event: 'request',
+        timestamp: new Date().toISOString(),
+        method: request.method,
+        url: request.url,
+        headers: request.headers,
+        ...(request.body ? { body: request.body } : {}),
+      });
+    })
+  );
+
+  hc.subscriptions.push(
+    hc.http.onAfterSend((request, response) =&gt; {
+      logEvent({
+        event: 'response',
+        timestamp: new Date().toISOString(),
+        method: request.method,
+        url: request.url,
+        status: response.status,
+        statusText: response.statusText,
+        headers: response.headers,
+        ...(response.body ? { body: response.body } : {}),
+      });
+    })
+  );
+}</code></pre>
+
+  <p>
+    A few things worth noting:
+  </p>
+
+  <ul>
+    <li>
+      <code>onBeforeSend</code> receives a mutable request snapshot. You can change method, URL, headers,
+      or body before the request goes out. We only read fields here.
+    </li>
+    <li>
+      <code>onAfterSend</code> fires once the response arrives, with both the request that was sent and
+      the serialized response (status, headers, body).
+    </li>
+    <li>
+      The host exposes <code>console</code> inside the utilityProcess sandbox, so output appears in the
+      terminal where you launched HarborClient — not inside the app window.
+    </li>
+    <li>
+      Main-only plugins activate as soon as they are enabled. You do not need to open a settings panel
+      first.
+    </li>
+  </ul>
+
+  <p>
+    After you send a <code>GET https://httpbin.org/get</code> request with the plugin enabled, your
+    terminal might show:
+  </p>
+
+  <pre><code>{"event":"request","timestamp":"2026-06-25T14:32:01.123Z","method":"GET","url":"https://httpbin.org/get","headers":{"Accept":"*/*"}}
+{"event":"response","timestamp":"2026-06-25T14:32:01.891Z","method":"GET","url":"https://httpbin.org/get","status":200,"statusText":"OK","headers":{"content-type":"application/json"},"body":"{\n  \"url\": \"https://httpbin.org/get\"\n}"}</code></pre>
+
+  <p><strong>Build and run</strong></p>
+
+  <p>Bundle the entry, then load the folder into HarborClient for development:</p>
+
+  <pre><code>pnpm build   # one-off build to dist/main.js
+pnpm dev     # rebuild on every save</code></pre>
+
+  <p>The recommended dev loop uses two terminals:</p>
+
+  <ol>
+    <li><strong>Terminal 1</strong> — run <code>pnpm dev</code> in your plugin directory.</li>
+    <li>
+      <strong>Terminal 2</strong> — run HarborClient from a checkout (<code>pnpm dev</code>) or launch an
+      installed build.
+    </li>
+    <li>
+      In the app, open <strong>Settings → Plugins → Load unpacked…</strong> and select your plugin
+      folder.
+    </li>
+    <li>Enable the plugin, send a request, and watch JSON lines appear in Terminal 2.</li>
+  </ol>
+
+  <p>
+    HarborClient watches <code>manifest.json</code> and entry files for unpacked plugins. When you save a
+    rebuild, the host debounces briefly, calls <code>deactivate()</code>, and re-runs
+    <code>activate(hc)</code> — no manual reload required during development.
+  </p>
+
+  <p>
+    For day-to-day work on the same plugin, you can also register the path at startup:
+  </p>
+
+  <pre><code>HARBOR_PLUGINS_DEV=~/projects/request-logger pnpm dev</code></pre>
+
+  <p><strong>Package for distribution</strong></p>
+
+  <p>
+    When you are ready to share the plugin, zip the manifest, README, and <code>dist/</code> output with
+    a <code>.hcp</code> extension:
+  </p>
+
+  <pre><code>pnpm pack
+# or manually:
+zip -r request-logger.hcp manifest.json README.md dist</code></pre>
+
+  <p>
+    Install the <code>.hcp</code> file from <strong>Settings → Plugins</strong>. HarborClient unpacks it
+    under your application data directory, validates the manifest, and shows the requested permissions
+    before enabling.
+  </p>
+
+  <p><strong>Built-in logging vs. a plugin</strong></p>
+
+  <p>
+    HarborClient also supports verbose request logging via <code>-vv</code> / <code>--very-verbose</code>
+    on the command line. A plugin logger runs whenever the plugin is enabled and lets you choose any
+    format — JSON lines, CSV, filtering by host, redacting headers — without restarting the app with
+    different flags.
+  </p>
+
+  <p><strong>Where to go next</strong></p>
+
+  <p>
+    This plugin has no UI, but HarborClient plugins can also contribute settings panels, sidebar views,
+    request tabs, themes, and toolbar actions. The
+    <a href="https://harborclient.github.io/sdk/renderer-overview" title="">renderer overview</a>
+    covers React integration with <code>installReact(hc.react)</code>, and the
+    <a href="https://harborclient.github.io/sdk/examples/" title="">examples section</a> includes
+    an audit tab and a Solarized theme.
+  </p>
+
+  <p>
+    For the full reference — manifest fields, permissions, IPC, storage, and packaging — see the
+    <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient ships with a plugin system that lets you extend the desktop HTTP client with installable packages. Plugins can add settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a .hcp file (a normal ZIP archive with a HarborClient-specific extension).]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-harborclient-plugin.png" /><media:content medium="image" url="http://localhost:4001/images/featured-harborclient-plugin.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Git Belongs in More Developer Tools</title><link href="http://localhost:4001/2026/06/23/git-belongs-in-more-developer-tools.html" rel="alternate" type="text/html" title="Git Belongs in More Developer Tools" /><published>2026-06-23T00:00:00-04:00</published><updated>2026-06-23T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/23/git-belongs-in-more-developer-tools</id><content type="html" xml:base="http://localhost:4001/2026/06/23/git-belongs-in-more-developer-tools.html"><![CDATA[<div>
+  <p>
+    Developers already have a collaboration system that works.
+  </p>
+
+  <p>
+    It is called git.
+  </p>
+
+  <p>
+    That sounds obvious, but a surprising number of developer tools still behave like git does not
+    exist. They store important project data in private clouds, opaque workspaces, proprietary
+    databases, or giant export files that nobody wants to diff. Then they bolt on “team sharing” later
+    as a paid feature, usually with invites, roles, seats, syncing, workspaces, and some new mental
+    model developers have to learn.
+  </p>
+
+  <p>
+    But developers already know how to collaborate.
+  </p>
+
+  <p>
+    We branch. We commit. We review. We merge. We revert. We blame. We tag releases. We keep history.
+    We argue in pull requests. We use the same workflow for application code, infrastructure,
+    documentation, migrations, tests, CI configuration, and deployment scripts.
+  </p>
+
+  <p>
+    So why not more of our tools?
+  </p>
+
+  <p><strong>Project Data Is Still Source Code</strong></p>
+
+  <p>
+    A lot of developer tooling produces data that is not technically “code,” but still behaves like
+    source.
+  </p>
+
+  <p>
+    API collections are a good example. They describe real parts of a system: endpoints, headers,
+    authentication, examples, request bodies, environments, scripts, and workflows. That information
+    changes as the application changes. It has history. It has ownership. It benefits from review.
+  </p>
+
+  <p>
+    The same is true for database schemas, OpenAPI definitions, deployment configs, seed data, mocks,
+    test cases, local development settings, and automation rules.
+  </p>
+
+  <p>
+    When those things live outside git, they become harder to trust.
+  </p>
+
+  <p>
+    You end up asking questions like:
+  </p>
+
+  <ul>
+    <li>Who changed this?</li>
+    <li>When did it change?</li>
+    <li>Why did it change?</li>
+    <li>Can I compare this to production?</li>
+    <li>Can I roll it back?</li>
+    <li>Can I review it before the team starts depending on it?</li>
+  </ul>
+
+  <p>
+    Git already answers those questions.
+  </p>
+
+  <p><strong>Export Files Are Not a Workflow</strong></p>
+
+  <p>
+    A common workaround is export/import.
+  </p>
+
+  <p>
+    Export the thing. Commit the exported file. Tell your teammate to import it. Hope they do not
+    overwrite their local copy. Hope the next export does not reorder everything and create a useless
+    diff. Hope nobody forgets which copy is the current one.
+  </p>
+
+  <p>
+    That is better than nothing, but it is not a real workflow. It is a side channel.
+  </p>
+
+  <p>
+    Export/import works fine for snapshots. It does not work well for living project data.
+  </p>
+
+  <p>
+    A real workflow should let the tool write structured files as you work. Changes should be
+    reviewable. Small edits should produce small diffs. Teams should be able to branch, commit, pull,
+    push, and merge without treating the developer tool as a separate universe.
+  </p>
+
+  <p>
+    That is the key distinction: git should not be an afterthought. It should be part of the tool’s
+    storage model.
+  </p>
+
+  <p><strong>Developers Do Not Need Another Collaboration Model</strong></p>
+
+  <p>
+    A lot of modern tools try to own collaboration.
+  </p>
+
+  <p>
+    They create accounts. They create teams. They create workspaces. They create invite flows. They
+    create permissions. They create billing tiers. They create a cloud sync layer. Then they ask
+    developers to move their project knowledge into that system.
+  </p>
+
+  <p>
+    Sometimes that makes sense. Real-time collaboration is useful. Hosted services are useful. A
+    shared cloud backend can be the right answer.
+  </p>
+
+  <p>
+    But it should not be the only answer.
+  </p>
+
+  <p>
+    For many teams, the repository is already the source of truth. Access control already exists there.
+    Review already exists there. History already exists there. CI already exists there. If the data
+    belongs to the project, putting it in the project repository is usually the least surprising thing
+    to do.
+  </p>
+
+  <p>
+    That does not mean every tool needs to become a git client. It means more tools should respect git
+    as a first-class place where developers keep important work.
+  </p>
+
+  <p><strong>Good Git Integration Is More Than “Save as JSON”</strong></p>
+
+  <p>
+    There is a lazy version of git support: dump one huge JSON file into a folder and call it a day.
+  </p>
+
+  <p>
+    That is not good enough.
+  </p>
+
+  <p>
+    If every change rewrites a giant blob, diffs become noisy. Merge conflicts become painful. Code
+    review becomes nearly useless. Developers technically have the data in git, but they do not get
+    the full benefit of git.
+  </p>
+
+  <p>
+    Good git-backed tooling should produce files that are meant to be read, reviewed, and merged.
+  </p>
+
+  <p>
+    That means:
+  </p>
+
+  <ul>
+    <li>stable formatting</li>
+    <li>predictable file names</li>
+    <li>small files for small units of work</li>
+    <li>local-only secrets kept out of commits</li>
+    <li>shared configuration separated from private overrides</li>
+    <li>sensible conflict behavior</li>
+    <li>no pointless churn when nothing meaningful changed</li>
+  </ul>
+
+  <p>
+    The goal is not just to store data in a repository. The goal is to make the repository useful.
+  </p>
+
+  <p><strong>HarborClient Now Supports Git</strong></p>
+
+  <p>
+    This is one reason I like the direction HarborClient is taking.
+  </p>
+
+  <p>
+    HarborClient now supports git-backed collections, which means requests, environments, and
+    collection metadata can live as files in a repository instead of being trapped inside an app
+    database or passed around as exports. Git is treated as a first-class database provider alongside
+    options like SQLite, MySQL, PostgreSQL, and Firestore. Collections are written to disk as
+    structured JSON while you work. Each saved request gets its own file, which keeps diffs smaller
+    and merge conflicts more localized. HarborClient also includes source control features in the app,
+    including change indicators, commit, pull, push, and live reload after changes on disk. You can
+    read the announcement here:
+    <a href="https://harborclient-blog.com/2026/06/23/harborclient-adds-git-support/" title="">HarborClient adds git
+      support</a>.
+  </p>
+
+  <p>
+    That is the right idea.
+  </p>
+
+  <p>
+    An API client should not force teams to choose between using the app and using their existing
+    development workflow. If a team already reviews API changes in GitHub or GitLab, the API client
+    should fit that process. If collections belong next to the app code, they should be able to live
+    there. If someone wants to branch and experiment with a new endpoint design, that should feel
+    natural.
+  </p>
+
+  <p>
+    Git support makes API collections feel less like app state and more like project assets.
+  </p>
+
+  <p><strong>Local-First Still Matters</strong></p>
+
+  <p>
+    Another benefit of git-backed tooling is that it reinforces local ownership.
+  </p>
+
+  <p>
+    There is a big difference between “your work is stored in our cloud account” and “your work is
+    stored in your repository.”
+  </p>
+
+  <p>
+    Cloud services can be convenient, but developer tools should be careful about making the cloud
+    mandatory. Not every team wants another account system. Not every project can put internal API
+    details into a third-party workspace. Not every solo developer wants their workflow tied to a
+    subscription.
+  </p>
+
+  <p>
+    Git is boring in the best possible way. It is portable. It is inspectable. It does not require a
+    specific vendor. It works with GitHub, GitLab, Bitbucket, self-hosted servers, local repositories,
+    and plain old folders.
+  </p>
+
+  <p>
+    That kind of boring infrastructure is exactly what developer tools should lean on more often.
+  </p>
+
+  <p><strong>Git Makes Tools More Honest</strong></p>
+
+  <p>
+    When a tool stores its data in git, it has to be more honest about what it is doing.
+  </p>
+
+  <p>
+    The files are visible. The changes are visible. The structure is visible. Developers can inspect
+    the output, script against it, back it up, review it, and move it somewhere else.
+  </p>
+
+  <p>
+    That reduces lock-in.
+  </p>
+
+  <p>
+    It also raises the quality bar. A tool that writes unreadable garbage to disk is going to get
+    judged for it. A tool that rewrites everything on every save is going to annoy people immediately.
+    A tool that leaks secrets into committed files is going to lose trust.
+  </p>
+
+  <p>
+    That pressure is healthy.
+  </p>
+
+  <p>
+    Developer tools should not be magical boxes. They should be reliable layers on top of workflows
+    developers already understand.
+  </p>
+
+  <p><strong>More Tools Should Work This Way</strong></p>
+
+  <p>
+    Git does not belong everywhere. Some data is too large, too noisy, too temporary, or too
+    collaborative in real time for git to be the right storage layer.
+  </p>
+
+  <p>
+    But a lot more developer data belongs in git than currently does.
+  </p>
+
+  <p>
+    API collections belong in git. Environment templates belong in git. Mocks belong in git. Test
+    scenarios belong in git. Tool configuration belongs in git. Anything that describes how a project
+    works, how it is tested, how it is deployed, or how developers interact with it should at least
+    have a clean path into source control.
+  </p>
+
+  <p>
+    The best developer tools do not ask you to abandon your workflow.
+  </p>
+
+  <p>
+    They meet you where the work already happens.
+  </p>
+
+  <p>
+    And for developers, a lot of that work still happens in git.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Developers already have a collaboration system that works.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-git.png" /><media:content medium="image" url="http://localhost:4001/images/featured-git.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Case for Standardizing the Design of Websites</title><link href="http://localhost:4001/2026/06/23/the-case-for-standardizing-the-design-of-websites.html" rel="alternate" type="text/html" title="The Case for Standardizing the Design of Websites" /><published>2026-06-23T00:00:00-04:00</published><updated>2026-06-23T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/23/the-case-for-standardizing-the-design-of-websites</id><content type="html" xml:base="http://localhost:4001/2026/06/23/the-case-for-standardizing-the-design-of-websites.html"><![CDATA[<div>
+  <p>
+    People complain that websites are all starting to look the same.
+  </p>
+
+  <p>
+    They are not entirely wrong. A lot of modern websites do look similar. They have familiar
+    navigation bars, predictable layouts, large hero sections, cards, sidebars, dashboards, tabs,
+    search boxes, profile menus, settings pages, and responsive grids. Buttons look like buttons.
+    Forms look like forms. Menus behave like menus.
+  </p>
+
+  <p>
+    But I would argue that this is mostly a good thing.
+  </p>
+
+  <p>
+    Software is supposed to feel familiar.
+  </p>
+
+  <p>
+    A website is not a painting. It is not a sculpture. It is not a brand mood board. At least not
+    primarily. A website is usually a tool that someone is trying to use to accomplish something.
+    They want to read, buy, search, compare, book, configure, publish, message, upload, download,
+    schedule, manage, or solve a problem.
+  </p>
+
+  <p>
+    And when people are trying to get something done, originality is not always a virtue.
+  </p>
+
+  <p><strong>Familiarity Is a Feature</strong></p>
+
+  <p>
+    Jakob's Law says:
+  </p>
+
+  <blockquote>
+    <p>
+      Users spend most of their time on other sites. This means that users prefer your site to work
+      the same way as all the other sites they already know.
+    </p>
+  </blockquote>
+
+  <p>
+    That one idea explains a huge amount of good interface design.
+  </p>
+
+  <p>
+    Users do not arrive at your website as blank slates. They bring expectations from every other
+    website and app they have used. They expect the logo to link home. They expect navigation to be
+    near the top or side. They expect search to look like search. They expect account settings under
+    an avatar or profile menu. They expect destructive actions to require confirmation. They expect
+    forms to validate in familiar ways. They expect mobile navigation to collapse into a menu.
+  </p>
+
+  <p>
+    When your site follows those expectations, users can spend their mental energy on the task
+    instead of the interface.
+  </p>
+
+  <p>
+    That is the point.
+  </p>
+
+  <p>
+    Good design reduces cognitive load. It does not force users to relearn basic interaction patterns
+    just because a company wanted to look different.
+  </p>
+
+  <p><strong>Different Is Not Automatically Better</strong></p>
+
+  <p>
+    There is a common mistake in web design: confusing distinctiveness with quality.
+  </p>
+
+  <p>
+    A site can be visually unique and still be frustrating to use. It can be memorable for all the
+    wrong reasons. It can win design awards while annoying the actual people who need to navigate it.
+  </p>
+
+  <p>
+    Novelty has a cost. Every unusual layout, hidden interaction, custom scroll behavior, strange
+    menu, or clever visual metaphor asks the user to stop and figure out what is going on.
+  </p>
+
+  <p>
+    Sometimes that cost is worth paying. Most of the time, it is not.
+  </p>
+
+  <p>
+    If you are building a portfolio, an art project, a game, an interactive story, or a highly
+    expressive brand experience, originality may be the product. In those cases, the interface itself
+    is part of the message.
+  </p>
+
+  <p>
+    But most websites are not that.
+  </p>
+
+  <p>
+    Most websites are closer to software. They exist to help users do something. And software
+    benefits from conventions.
+  </p>
+
+  <p>
+    Nobody complains that every desktop app has menus, windows, buttons, scrollbars, keyboard
+    shortcuts, and settings screens. Nobody wants each text editor to invent a new way to save a file.
+    Nobody wants every checkout flow to completely reinvent how payment forms work.
+  </p>
+
+  <p>
+    We understand this in software. We should understand it on the web too.
+  </p>
+
+  <p><strong>The Early Web Was More Like a Brochure</strong></p>
+
+  <p>
+    Part of the reason people expect websites to look different is historical.
+  </p>
+
+  <p>
+    In the early days of the web, most websites were not really applications. They had very little
+    functionality. A company website was often a digital brochure: a homepage, an about page, a
+    contact page, maybe a product page, maybe some animated graphics, maybe a guestbook if things got
+    wild.
+  </p>
+
+  <p>
+    The web was a publishing medium first. It was closer to a magazine rack than an app store.
+  </p>
+
+  <p>
+    So companies treated websites like marketing materials. The goal was to express the brand. Be
+    memorable. Look different. Show personality. Stand out from competitors.
+  </p>
+
+  <p>
+    That made sense at the time.
+  </p>
+
+  <p>
+    But the web changed.
+  </p>
+
+  <p>
+    Today, websites are often full applications. Banking, email, project management, analytics,
+    design tools, developer tools, ecommerce, healthcare portals, tax software, maps, calendars,
+    document editors, CRMs, dashboards, admin panels, and social platforms all run in the browser.
+  </p>
+
+  <p>
+    From a user experience standpoint, these things should not behave like brochures. They should
+    behave like software.
+  </p>
+
+  <p>
+    And software works best when users can transfer knowledge from one tool to another.
+  </p>
+
+  <p><strong>Standardization Helps Users Move Faster</strong></p>
+
+  <p>
+    When websites share common design patterns, users get faster.
+  </p>
+
+  <p>
+    They know where to look. They know what to click. They know what will happen next. They can
+    predict the system. That predictability creates confidence.
+  </p>
+
+  <p>
+    This is especially important for functional websites. A developer using an API dashboard does not
+    want to decode an experimental interface. A shopper checking out does not want to hunt for the
+    cart. A patient using a medical portal does not want a creative navigation system. A small
+    business owner using accounting software does not want the invoice editor to be a visual puzzle.
+  </p>
+
+  <p>
+    They want clarity.
+  </p>
+
+  <p>
+    Standard layouts are not lazy. They are respectful.
+  </p>
+
+  <p>
+    They tell the user, "You already know how this works."
+  </p>
+
+  <p>
+    That is powerful.
+  </p>
+
+  <p><strong>Responsiveness Pushes Designs Toward Similarity</strong></p>
+
+  <p>
+    There is another practical reason websites are starting to look alike: responsive design.
+  </p>
+
+  <p>
+    A modern website has to work on large desktop monitors, laptops, tablets, foldables, and phones.
+    It has to handle different screen widths, input methods, font sizes, accessibility settings, and
+    network conditions.
+  </p>
+
+  <p>
+    That naturally pushes designers toward patterns that survive across contexts.
+  </p>
+
+  <p>
+    A three-column desktop layout becomes a single-column mobile layout. Navigation collapses. Cards
+    stack. Tables become lists. Buttons become full-width. Sidebars move behind menus. Content is
+    broken into modular sections. Interfaces become more grid-based and component-driven.
+  </p>
+
+  <p>
+    Once you design for responsiveness, some choices become obvious because they are durable.
+  </p>
+
+  <p>
+    Cards are popular because they adapt well. Navigation bars are popular because users understand
+    them. Responsive grids are popular because they scale. Reusable components are popular because they
+    keep interfaces consistent across pages and devices.
+  </p>
+
+  <p>
+    The more screens a site has to support, the more valuable consistency becomes.
+  </p>
+
+  <p>
+    A wildly unique desktop design may look impressive in a mockup. Then it falls apart on a phone.
+  </p>
+
+  <p><strong>Design Systems Are a Sign of Maturity</strong></p>
+
+  <p>
+    The rise of design systems also contributes to this similarity.
+  </p>
+
+  <p>
+    That is not a bad thing.
+  </p>
+
+  <p>
+    Design systems exist because teams eventually learn that inventing every screen from scratch is a
+    waste of time. It creates inconsistency, slows development, increases bugs, and makes products
+    harder to maintain.
+  </p>
+
+  <p>
+    A good design system gives teams a shared language: buttons, forms, modals, alerts, cards, tables,
+    menus, typography, spacing, colors, and interaction rules. Instead of debating every detail on
+    every page, teams can focus on the actual product.
+  </p>
+
+  <p>
+    This is how mature software gets built.
+  </p>
+
+  <p>
+    Developers already understand this idea. We reuse libraries, frameworks, components, APIs, database
+    conventions, command-line patterns, and project structures. We do not write everything from scratch
+    just to prove we are creative.
+  </p>
+
+  <p>
+    Interface design should be treated the same way.
+  </p>
+
+  <p>
+    Consistency is not the enemy of creativity. It is what lets creativity be spent where it matters.
+  </p>
+
+  <p><strong>Branding Still Matters</strong></p>
+
+  <p>
+    None of this means every website should be identical.
+  </p>
+
+  <p>
+    Branding still matters. Personality still matters. Visual polish still matters. Tone, illustration,
+    motion, color, copy, imagery, and small interaction details can all make a site feel distinct.
+  </p>
+
+  <p>
+    But those things should sit on top of a usable foundation.
+  </p>
+
+  <p>
+    A brand should not make the navigation confusing. It should not make forms harder to complete. It
+    should not hide important actions. It should not replace clear labels with clever language. It
+    should not force users to learn a brand-new interface model for no good reason.
+  </p>
+
+  <p>
+    The best websites are familiar in structure and distinct in character.
+  </p>
+
+  <p>
+    They work the way users expect, but still feel like they belong to a specific company or product.
+  </p>
+
+  <p>
+    That is the balance.
+  </p>
+
+  <p><strong>Standardization Is Not Boring. It Is Useful.</strong></p>
+
+  <p>
+    A lot of complaints about websites looking the same come from people who spend a lot of time
+    looking at websites as objects.
+  </p>
+
+  <p>
+    Designers look at websites. Developers look at websites. Marketers look at websites. Founders look
+    at competitors' websites. We notice patterns. We get bored. We want something fresh.
+  </p>
+
+  <p>
+    But users are not usually studying websites as creative artifacts.
+  </p>
+
+  <p>
+    They are trying to get something done.
+  </p>
+
+  <p>
+    For them, sameness can be a relief. Familiarity means less thinking, fewer mistakes, faster
+    decisions, and lower frustration.
+  </p>
+
+  <p>
+    That is not boring. That is good design.
+  </p>
+
+  <p>
+    The web has grown up. Websites are no longer just digital brochures. They are tools, workspaces,
+    stores, dashboards, editors, communication systems, and applications.
+  </p>
+
+  <p>
+    And applications should be predictable.
+  </p>
+
+  <p>
+    So yes, many websites are starting to look the same.
+  </p>
+
+  <p>
+    Good.
+  </p>
+
+  <p>
+    That means the web is slowly learning what software has known all along: users do not want every
+    tool to be a new adventure. They want it to work.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[People complain that websites are all starting to look the same.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-standards.png" /><media:content medium="image" url="http://localhost:4001/images/featured-standards.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HarborClient: A Free and Decentralized Postman Alternative</title><link href="http://localhost:4001/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html" rel="alternate" type="text/html" title="HarborClient: A Free and Decentralized Postman Alternative" /><published>2026-06-22T00:00:00-04:00</published><updated>2026-06-22T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative</id><content type="html" xml:base="http://localhost:4001/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html"><![CDATA[<div>
+  <p>
+    I've been working on <a href="https://github.com/headzoo/harborclient" title="">HarborClient</a>,
+    a desktop HTTP client for building, sending, and inspecting API requests. If you've used Postman,
+    Insomnia, or similar tools, HarborClient will feel familiar — but it's built around a different
+    idea: your collections and credentials stay under your control, with no accounts, no subscriptions,
+    and no lock-in to a vendor's cloud.
+  </p>
+
+  <blockquote>
+    <p>
+      The free API client that keeps your work private: no accounts, no subscriptions, no lock-in.
+    </p>
+  </blockquote>
+
+  <p>
+    HarborClient is a native Electron app for macOS, Windows, and Linux. Download an installer,
+    launch it, and start sending requests. You don't need Node.js, pnpm, or any development tools
+    just to use it. Your collections and requests are saved locally on your machine by default.
+  </p>
+
+  <p><strong>Free and decentralized</strong></p>
+
+  <p>
+    Most API clients today assume you'll sign up, sync everything to their servers, and pay when your
+    team outgrows the free tier. HarborClient doesn't work that way. There's no central account system
+    and no requirement to upload your work anywhere. The app runs on your machine and stores data
+    where <em>you</em> choose — locally in SQLite, or in a database you operate yourself.
+  </p>
+
+  <p>
+    That decentralization matters if you care about privacy, offline access, or simply not having
+    another SaaS bill. Your request history, environment variables, and collection scripts are yours.
+    HarborClient doesn't phone home with your API traffic.
+  </p>
+
+  <p><strong>Pluggable storage</strong></p>
+
+  <p>
+    Collections, saved requests, and environments live in a pluggable storage layer. Out of the box,
+    HarborClient uses SQLite in your application data directory — a single file on disk, easy to back
+    up or move. When you need more, you can point HarborClient at remote engines such as Firestore,
+    MySQL, or PostgreSQL. Multiple teammates can share the same remote database and see the same
+    collections without going through a third-party sync service.
+  </p>
+
+  <p>
+    Each collection can also choose its own provider. Create a collection on SQLite for solo
+    experiments, move it to a shared Postgres instance when the team needs access, or connect it to a
+    <a href="https://github.com/headzoo/harborclient-service-hub" title="">HarborClient Team Hub</a>
+    when you want token-based sharing without handing out database credentials.
+  </p>
+
+  <p><strong>Team collaboration</strong></p>
+
+  <p>
+    HarborClient supports several collaboration paths, depending on how your team likes to work:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Shared remote database</strong> — Point multiple HarborClient instances at the same
+      Firestore, MySQL, or PostgreSQL backend. Everyone reads and writes the same collections.
+    </li>
+    <li>
+      <strong>Encrypted invites</strong> — Share a live remote collection with a colleague using a
+      signed, encrypted invite token. HarborClient uses RSA key pairs (managed under
+      <em>File → Certificates</em>) so only trusted recipients can decrypt the connection details.
+      Invite tokens embed database credentials — treat them like secrets.
+    </li>
+    <li>
+      <strong>Team hubs</strong> — Self-host
+      <a href="https://headzoo.github.io/harborclient-service-hub/" title="">HarborClient Team Hub</a>
+      and connect from the desktop app with a bearer API token. Teammates get shared collections
+      through the hub's HTTP API without configuring database connections by hand. Administrators can
+      manage users, roles, and optional hub-provided AI models from HarborClient itself.
+    </li>
+  </ul>
+
+  <p>
+    HarborClient also imports Postman v2.1 collection exports, so migrating existing work is
+    straightforward. Script text comes over verbatim, though Postman's <code>pm</code> API needs to be
+    rewritten against HarborClient's <code>hc</code> sandbox — more on that below.
+  </p>
+
+  <p><strong>Request builder and workspace</strong></p>
+
+  <p>
+    The main window is split into a sidebar for collections and environments, a tab bar across the top,
+    the request editor in the middle, and a response panel below. Open multiple requests in tabs at
+    once; each tab keeps its own draft, response, and unsaved-changes indicator.
+  </p>
+
+  <p>
+    The request editor supports GET, POST, PUT, PATCH, DELETE, HEAD, and OPTIONS. Configure query
+    params, headers, authorization (Basic Auth or Bearer Token), cookies, and body types including JSON,
+    plain text, multipart form, and URL-encoded form data. Use <code></code> placeholders
+    in URLs, headers, params, and body text — hover any token to preview its resolved value.
+  </p>
+
+  <p>
+    Environments are global variable groups you select from the tab bar. Collection variables load
+    first; environment variables override them when both define the same key. That makes it easy to
+    switch between staging and production without duplicating every request.
+  </p>
+
+  <p>
+    After you send, the response panel shows status, timing, size, a pretty-printed body, response
+    headers, and test results. A session Console logs every send so you can expand entries and inspect
+    full request and response details without leaving the app.
+  </p>
+
+  <p><strong>Scripts and tests</strong></p>
+
+  <p>
+    HarborClient runs JavaScript before and after each request, at both the collection and request
+    level. Scripts use the global <code>hc</code> object to modify the outgoing request, set variables,
+    and assert on responses. Post-request tests registered with <code>hc.test</code> appear in the
+    response viewer's Tests tab with pass/fail counts.
+  </p>
+
+  <p>
+    If you're coming from Postman, the mental model is similar but the API is different: HarborClient
+    uses <code>hc</code>, not <code>pm</code>. There's no compatibility layer — imported Postman scripts
+    need a quick rewrite. The good news is that common patterns map cleanly:
+    <code>hc.variables.set</code> for session variables,
+    <code>hc.environment.variables.set</code> for persisted environment values, and
+    <code>hc.expect(hc.response.code).to.equal(200)</code> for assertions.
+  </p>
+
+  <p><strong>AI assistant</strong></p>
+
+  <p>
+    HarborClient includes an optional AI sidebar for working with your API requests. Chat with models
+    from OpenAI, Claude, or Google Gemini using your own API keys — stored locally and encrypted with
+    the OS keychain when available. The assistant can inspect your collections, read responses, query
+    JSON bodies with JMESPath, and even send requests or modify the active tab when you ask it to.
+  </p>
+
+  <p>
+    When your team runs HarborClient Team Hub with LLM support enabled, the desktop app can route chat
+    through the hub instead of personal keys. Hub models are labeled accordingly and preferred over
+    personal keys for the same model id.
+  </p>
+
+  <p><strong>Getting started</strong></p>
+
+  <p>
+    Download the latest release for your platform from
+    <a href="https://github.com/headzoo/harborclient/releases/latest" title="">GitHub Releases</a>.
+    Installers are available for Windows , macOS, and Linux. Full documentation
+    lives at <a href="https://harborclient.com/" title="">harborclient.com</a>. The
+    HarborClient blog is at <a href="https://harborclient-blog.com" title="">harborclient-blog.com</a>.
+  </p>
+
+  <p>
+    HarborClient is open source under the MIT license. If you build or test APIs regularly and want a
+    Postman-style client without the cloud baggage, give it a try — and if you find bugs or have ideas,
+    issues and pull requests are welcome on
+    <a href="https://github.com/headzoo/harborclient" title="">GitHub</a>.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[I've been working on HarborClient, a desktop HTTP client for building, sending, and inspecting API requests. If you've used Postman, Insomnia, or similar tools, HarborClient will feel familiar — but it's built around a different idea: your collections and credentials stay under your control, with no accounts, no subscriptions, and no lock-in to a vendor's cloud.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-sunrise.png" /><media:content medium="image" url="http://localhost:4001/images/featured-sunrise.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Webpack Encore with Symfony 3 - headzoo.io</title><link href="http://localhost:4001/2017/06/30/webpack-encore.html" rel="alternate" type="text/html" title="Webpack Encore with Symfony 3 - headzoo.io" /><published>2017-06-30T00:00:00-04:00</published><updated>2017-06-30T00:00:00-04:00</updated><id>http://localhost:4001/2017/06/30/webpack-encore</id><content type="html" xml:base="http://localhost:4001/2017/06/30/webpack-encore.html"><![CDATA[<div>
+  <p>
+    I decided to give <a href="http://symfony.com/doc/current/frontend.html" title="">Webpack
+      Encore</a> a whirl while I was building this site, and I thought I would document my
+    experience.
+  </p>
+
+  <blockquote>
+    <p>
+      Webpack Encore is a simpler way to integrate Webpack into your application. It wraps Webpack,
+      giving you a clean & powerful API for bundling JavaScript modules, pre-processing CSS & JS and
+      compiling and minifying assets. Encore gives you professional asset system that's a delight to
+      use.
+    </p>
+  </blockquote>
+
+  <p>
+    Webpack Encore configures Webpack with sensible defaults, and it also configures Webpack using
+    method calls instead of a JSON<em>ish</em> configuration script. You can use it any time you would
+    normally use Webpack, and it also appears to be a replacement for Assetic in Symonfy projects.
+    Which means Symfony developers should get ready to use it.
+  </p>
+
+  <p><strong>Configuration</strong></p>
+
+  <p>
+    I'm using the following configuration script which I saved in the Symfony project root directory
+    as <em>webpack.config.js</em>.
+  </p>
+
+  <div class="code-block-container">
+    <div class="text-right">
+      <button class="btn btn-link code-block-copy-btn" data-clipboard-target="#id-4">Copy</button>
+    </div>
+
+    <pre><code id="id-4" class="language-js hljs javascript"><span class=
+"hljs-keyword">var</span> Encore  = <span class="hljs-built_in">require</span>(<span class=
+"hljs-string">'@symfony/webpack-encore'</span>);
+<span class="hljs-keyword">var</span> webpack = <span class=
+"hljs-built_in">require</span>(<span class="hljs-string">'webpack'</span>);
+
+Encore
+.setOutputPath(<span class="hljs-string">'./web/build/'</span>)
+.setPublicPath(<span class="hljs-string">'/build'</span>)
+.cleanupOutputBeforeBuild()
+.addEntry(<span class="hljs-string">'js/app'</span>, <span class=
+"hljs-string">'./web/src/js/index.jsx'</span>)
+.addStyleEntry(<span class="hljs-string">'css/app'</span>, <span class=
+"hljs-string">'./web/src/scss/app.scss'</span>)
+.enableReactPreset()
+.enableSassLoader()
+.enablePostCssLoader()
+.autoProvidejQuery()
+.enableSourceMaps(!Encore.isProduction())
+.enableVersioning(Encore.isProduction())
+;
+
+<span class="hljs-keyword">let</span> config = Encore.getWebpackConfig();
+<span class="hljs-built_in">module</span>.exports = config;</code></pre>
+  </div>
+
+  <p><strong>Versioning</strong>
+  </p>
+
+  <p>Webpack Encore supports versioning assets through the use of a JSON manifest file. Versioning
+    renames the asset files when they change, which forces browsers to re-download them. Webpack Encore
+    and the template <code>asset()</code> function handles everything for you.</p>
+
+  <p>The following template:</p>
+
+  <div class="code-block-container">
+    <div class="text-right">
+      <button class="btn btn-link code-block-copy-btn" data-clipboard-target="#id-5">Copy</button>
+    </div>
+
+    <pre><code id="id-5" class="language-twig hljs"><span class="xml"><span class=
+"hljs-meta">&lt;!DOCTYPE html&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class=
+"hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class=
+"hljs-name">title</span>&gt;</span>headzoo.io<span class="hljs-tag">&lt;/<span class=
+"hljs-name">title</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class=
+"hljs-attr">charset</span>=<span class="hljs-string">"utf-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class=
+"hljs-attr">content</span>=<span class=
+"hljs-string">"width=device-width, initial-scale=1"</span> <span class=
+"hljs-attr">name</span>=<span class="hljs-string">"viewport"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class=
+"hljs-attr">href</span>=<span class="hljs-string">"</span></span></span><span class=
+"hljs-template-variable"></span><span class="xml"><span class=
+"hljs-tag"><span class="hljs-string">"</span> <span class="hljs-attr">rel</span>=<span class=
+"hljs-string">"stylesheet"</span> <span class="hljs-attr">media</span>=<span class=
+"hljs-string">"screen"</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class=
+"hljs-attr">id</span>=<span class="hljs-string">"mount"</span>&gt;</span><span class=
+"hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class=
+"hljs-attr">src</span>=<span class="hljs-string">"</span></span></span><span class=
+"hljs-template-variable"></span><span class="xml"><span class=
+"hljs-tag"><span class="hljs-string">"</span>&gt;</span><span class="undefined"></span><span class=
+"hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></span></code></pre>
+  </div>
+
+  <p>Will render as the following HTML:</p>
+
+  <div class="code-block-container">
+    <div class="text-right">
+      <button class="btn btn-link code-block-copy-btn" data-clipboard-target="#id-6">Copy</button>
+    </div>
+
+    <pre><code id="id-6" class="language-html hljs xml"><span class=
+"hljs-meta">&lt;!DOCTYPE html&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class=
+"hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class=
+"hljs-name">title</span>&gt;</span>headzoo.io<span class="hljs-tag">&lt;/<span class=
+"hljs-name">title</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class=
+"hljs-attr">charset</span>=<span class="hljs-string">"utf-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class=
+"hljs-attr">content</span>=<span class=
+"hljs-string">"width=device-width, initial-scale=1"</span> <span class=
+"hljs-attr">name</span>=<span class="hljs-string">"viewport"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class=
+"hljs-attr">href</span>=<span class=
+"hljs-string">"/build/css/app.0cbc3ec83fb34ac256fba3b70cb78067.css"</span> <span class=
+"hljs-attr">rel</span>=<span class="hljs-string">"stylesheet"</span> <span class=
+"hljs-attr">media</span>=<span class="hljs-string">"screen"</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class=
+"hljs-attr">id</span>=<span class="hljs-string">"mount"</span>&gt;</span><span class=
+"hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class=
+"hljs-attr">src</span>=<span class=
+"hljs-string">"/build/js/app.bb3cb705fc87f2a5570e.js"</span>&gt;</span><span class=
+"undefined"></span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre>
+  </div>
+
+  <p>Versioning needs to be enabled in <em>app/config/config.yml</em>.</p>
+
+  <div class="code-block-container">
+    <div class="text-right">
+      <button class="btn btn-link code-block-copy-btn" data-clipboard-target="#id-7">Copy</button>
+    </div>
+
+    <pre><code id="id-7" class="language-yaml hljs"><span class="hljs-attr">framework:</span>
+<span class="hljs-attr">  assets:</span>
+<span class="hljs-attr">json_manifest_path:</span> <span class=
+"hljs-string">"%kernel.project_dir%/web/build/manifest.json"</span></code></pre>
+  </div>
+
+  <p><strong>Running</strong>
+  </p>
+
+  <p>During development I run the following command in the PhpStorm terminal to have Webpack Encore
+    to rebuild the js & scss files as they change.</p>
+
+  <div class="code-block-container">
+    <div class="text-right">
+      <button class="btn btn-link code-block-copy-btn" data-clipboard-target="#id-8">Copy</button>
+    </div>
+
+    <pre><code id="id-8" class="language-bash hljs">node_modules/.bin/encore dev --watch</code></pre>
+  </div>
+
+  <p>To save myself a bit of typing I saved the command in a bash script as <em>bin/encore</em>.</p>
+
+  <div class="code-block-container">
+    <div class="text-right">
+      <button class="btn btn-link code-block-copy-btn" data-clipboard-target="#id-9">Copy</button>
+    </div>
+
+    <pre><code id="id-9" class="language-bash hljs"><span class="hljs-meta">#!/usr/bin/env bash</span>
+./node_modules/.bin/encore <span class="hljs-variable">$@</span></code></pre>
+  </div>
+
+  <p>Which I ran using this command.</p>
+
+  <div class="code-block-container">
+    <div class="text-right">
+      <button class="btn btn-link code-block-copy-btn" data-clipboard-target="#id-10">Copy</button>
+    </div>
+
+    <pre><code id="id-10" class="language-bash hljs">bin/encore dev --watch</code></pre>
+  </div>
+
+  <p><strong>Conclusion</strong>
+  </p>
+
+  <p>I give Webpack Encore a solid B+. I found the method calls easier to work with because PhpStorm
+    was able to provide type hints for each possible setting. When using Webpack's own configuration
+    script, I find myself constantly checking the Webpack documentation. Which is a pain.</p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[I decided to give Webpack Encore a whirl while I was building this site, and I thought I would document my experience.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-encore.jpeg" /><media:content medium="image" url="http://localhost:4001/images/featured-encore.jpeg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Is Programming Art? - headzoo.io</title><link href="http://localhost:4001/2017/06/18/is-programming-an-art.html" rel="alternate" type="text/html" title="Is Programming Art? - headzoo.io" /><published>2017-06-18T00:00:00-04:00</published><updated>2017-06-18T00:00:00-04:00</updated><id>http://localhost:4001/2017/06/18/is-programming-an-art</id><content type="html" xml:base="http://localhost:4001/2017/06/18/is-programming-an-art.html"><![CDATA[<div>
+  <p>
+    Christopher Pitt asked a simple question: <a
+      href="https://medium.com/@assertchris/can-a-developer-be-called-a-creative-f43f2278ba05" title="">Can a
+      developer be called a creative?</a>
+  </p>
+
+  <blockquote>
+    <p>
+      I am talking about whether systems architects or PHP developers (like me!) can be called a
+      creative, even though we predominantly deal with code, and our grasp of colours, layout and
+      iconography is limited to the unicode characters we appropriate for console
+      and log messages.
+    </p>
+  </blockquote>
+
+  <p>
+    To be honest it never crossed my mind that programming was anything but a creative pursuit, and
+    I’m happy to call myself an artist to anyone that will listen, but I understand why civilians
+    (non-programmers) could see things differently.
+  </p>
+
+  <p>
+    A girlfriend once told me programming “looks boring” when I suggested learning a bit of
+    JavaScript and HTML, and many years ago I was roommates with a painter, who, on hearing me proclaim
+    my code was artwork, replied with a condescending, “Yeah, uh huh, sure!”
+  </p>
+
+  <p>
+    Yes, I get it. To the casual observer it may appear terribly dreary staring at a monitor all day
+    and night, with the steady drone of click, click, click coming from a keyboard, and I understand
+    why a classic artist (writer, painter, musician) may scoff at the idea of programming as an art
+    form. No one is going to look at my finished work in a gallery, and discuss the artist’s soul while
+    sipping expensive wine.
+  </p>
+
+  <p>
+    What people don’t see is the explosion of activity happening in my head while I stare at those
+    bright monitors with my bloodshot eyes. I’ve never surfed the waves of Hawaii, but I get an
+    adrenaline rush from conquering problems. I’ve never played a hit single to a crowed of adoring
+    fans — and certainly never had a hot groupie throw their bra at me — but I know the feeling of
+    being taken to a higher conscience level when I get into a groove.
+  </p>
+
+  <p>
+    I know passion and excitement, and I know what it’s like to feel drained, exhausted, high, and
+    elated when a project is finished. Most importantly though, I know how nerve-racking it can be to
+    finally give my work to the world. Will people love it or hate it? Will people understand and
+    appreciate the nuance of my work, or will they think it’s boring and stupid?
+  </p>
+
+  <p>
+    Make no mistake about it, programming is a creative pursuit, and I am an artist. I may work with
+    a keyboard and IDE instead of a paint brush or guitar, but I have the same passion and dreams as an
+    artist, and I live and die by the acceptance or rejection of my work by fans. My work may never be
+    seen in a Soho art gallery, but it will be seen by millions of people.
+  </p>
+
+  <p>
+    Heck, I even occasionally sit back and admire my code while sipping
+    expensive wine.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Christopher Pitt asked a simple question: Can a developer be called a creative?]]></summary></entry></feed>
