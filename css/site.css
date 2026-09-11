@@ -137,6 +137,24 @@ article a:hover {
 .widget-inner {
   padding: 0 15px 15px;
 }
+.widget-promo {
+  overflow: hidden;
+}
+.widget-promo .widget-title {
+  margin-bottom: 0;
+}
+.widget-promo > a {
+  display: block;
+}
+.widget-promo img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.widget-promo .widget-inner {
+  padding-top: 15px;
+}
 .meta-list {
   padding: 0 20px 20px;
 }
