@@ -1,4 +1,57 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4001/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4001/" rel="alternate" type="text/html" /><updated>2026-09-10T20:56:15-04:00</updated><id>http://localhost:4001/feed.xml</id><title type="html">headzoo</title><entry><title type="html">Launching Force Against</title><link href="http://localhost:4001/2026/09/10/launching-force-against.html" rel="alternate" type="text/html" title="Launching Force Against" /><published>2026-09-10T00:00:00-04:00</published><updated>2026-09-10T00:00:00-04:00</updated><id>http://localhost:4001/2026/09/10/launching-force-against</id><content type="html" xml:base="http://localhost:4001/2026/09/10/launching-force-against.html"><![CDATA[<div>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4001/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4001/" rel="alternate" type="text/html" /><updated>2026-12-10T06:44:35-05:00</updated><id>http://localhost:4001/feed.xml</id><title type="html">headzoo</title><entry><title type="html">Meet Cooper Academy: Lessons Kids Ask For</title><link href="http://localhost:4001/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html" rel="alternate" type="text/html" title="Meet Cooper Academy: Lessons Kids Ask For" /><published>2026-12-09T00:00:00-05:00</published><updated>2026-12-09T00:00:00-05:00</updated><id>http://localhost:4001/2026/12/09/meet-cooper-academy-lessons-kids-ask-for</id><content type="html" xml:base="http://localhost:4001/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html"><![CDATA[<div>
+  <p>
+    Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly
+    involves getting out of the way.
+  </p>
+
+  <p>
+    That is the idea behind <a href="https://splatlabs.games/academy">Cooper Academy</a>, the school
+    inside <a href="https://splatlabs.games/">Splat Labs</a>. Kids learn to code, draw, design, and
+    type by making their own games. Every course is free, and a kid does not need an email address
+    to start.
+  </p>
+
+  <p>
+    The real difference is where the motivation comes from. A kid who wants a slime to chase the hero
+    has to learn how to tell it to. The lesson is just the thing standing between them and the game
+    in their head. Cooper, our chicken helper, explains one small idea. The kid uses it in their own
+    game, presses Play, and sees whether it worked. If it didn't, they figure out why and try again.
+    Which, to be fair, is also a complete description of my job.
+  </p>
+
+  <p>
+    There are five courses so far: building a level, pixel art and animation, touch typing, and two
+    coding courses that use Splat Script, a language made of plain English words. A whole script can
+    be <code>when I see the {Hero}</code>, <code>chase the {Hero}</code>, <code>attack</code>. A kid
+    can read that before they have learned anything, and that's the point. Kids who are not ready to
+    type can build the same scripts from colored blocks.
+  </p>
+
+  <p>
+    Typing gets the same treatment. Most kids find typing drills dull, so the drills are games. Type
+    the word over an enemy to jump it. Catch falling letters. Land hits on a boss with whole
+    sentences. The speed adjusts to the kid. You do need a real keyboard.
+  </p>
+
+  <p>
+    For the grown-up, each chapter comes with a note the kid never sees: what they are learning,
+    about how long it takes, and the answers. So you can help without having learned it all first.
+    There is a progress page for each child and a printable certificate at the end.
+  </p>
+
+  <p>
+    It is not a full curriculum. No grades, no lesson plans. It is aimed at roughly ages 6 to 12,
+    with most kids ready for the coding courses at about 10 or 11.
+  </p>
+
+  <p>
+    The full write-up is on the Splat Labs blog:
+    <a href="https://blog.splatlabs.games/2026/11/meet-cooper-academy/">Meet Cooper Academy: Lessons
+      Kids Ask For</a>. Or skip the reading, visit
+    <a href="https://splatlabs.games/academy">Cooper Academy</a>, and pick a course together. One
+    typing round takes five minutes.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly involves getting out of the way.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-cooper-academy.webp" /><media:content medium="image" url="http://localhost:4001/images/featured-cooper-academy.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Launching Force Against</title><link href="http://localhost:4001/2026/09/10/launching-force-against.html" rel="alternate" type="text/html" title="Launching Force Against" /><published>2026-09-10T00:00:00-04:00</published><updated>2026-09-10T00:00:00-04:00</updated><id>http://localhost:4001/2026/09/10/launching-force-against</id><content type="html" xml:base="http://localhost:4001/2026/09/10/launching-force-against.html"><![CDATA[<div>
   <p>
     I launched a site today. It started as a domain I was still paying for and not using.
   </p>
@@ -1770,165 +1823,4 @@ zip -r request-logger.hcp manifest.json README.md dist</code></pre>
     That means the web is slowly learning what software has known all along: users do not want every
     tool to be a new adventure. They want it to work.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[People complain that websites are all starting to look the same.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-standards.png" /><media:content medium="image" url="http://localhost:4001/images/featured-standards.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HarborClient: A Free and Decentralized Postman Alternative</title><link href="http://localhost:4001/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html" rel="alternate" type="text/html" title="HarborClient: A Free and Decentralized Postman Alternative" /><published>2026-06-22T00:00:00-04:00</published><updated>2026-06-22T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative</id><content type="html" xml:base="http://localhost:4001/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html"><![CDATA[<div>
-  <p>
-    I've been working on <a href="https://github.com/headzoo/harborclient" title="">HarborClient</a>,
-    a desktop HTTP client for building, sending, and inspecting API requests. If you've used Postman,
-    Insomnia, or similar tools, HarborClient will feel familiar — but it's built around a different
-    idea: your collections and credentials stay under your control, with no accounts, no subscriptions,
-    and no lock-in to a vendor's cloud.
-  </p>
-
-  <blockquote>
-    <p>
-      The free API client that keeps your work private: no accounts, no subscriptions, no lock-in.
-    </p>
-  </blockquote>
-
-  <p>
-    HarborClient is a native Electron app for macOS, Windows, and Linux. Download an installer,
-    launch it, and start sending requests. You don't need Node.js, pnpm, or any development tools
-    just to use it. Your collections and requests are saved locally on your machine by default.
-  </p>
-
-  <p><strong>Free and decentralized</strong></p>
-
-  <p>
-    Most API clients today assume you'll sign up, sync everything to their servers, and pay when your
-    team outgrows the free tier. HarborClient doesn't work that way. There's no central account system
-    and no requirement to upload your work anywhere. The app runs on your machine and stores data
-    where <em>you</em> choose — locally in SQLite, or in a database you operate yourself.
-  </p>
-
-  <p>
-    That decentralization matters if you care about privacy, offline access, or simply not having
-    another SaaS bill. Your request history, environment variables, and collection scripts are yours.
-    HarborClient doesn't phone home with your API traffic.
-  </p>
-
-  <p><strong>Pluggable storage</strong></p>
-
-  <p>
-    Collections, saved requests, and environments live in a pluggable storage layer. Out of the box,
-    HarborClient uses SQLite in your application data directory — a single file on disk, easy to back
-    up or move. When you need more, you can point HarborClient at remote engines such as Firestore,
-    MySQL, or PostgreSQL. Multiple teammates can share the same remote database and see the same
-    collections without going through a third-party sync service.
-  </p>
-
-  <p>
-    Each collection can also choose its own provider. Create a collection on SQLite for solo
-    experiments, move it to a shared Postgres instance when the team needs access, or connect it to a
-    <a href="https://github.com/headzoo/harborclient-service-hub" title="">HarborClient Team Hub</a>
-    when you want token-based sharing without handing out database credentials.
-  </p>
-
-  <p><strong>Team collaboration</strong></p>
-
-  <p>
-    HarborClient supports several collaboration paths, depending on how your team likes to work:
-  </p>
-
-  <ul>
-    <li>
-      <strong>Shared remote database</strong> — Point multiple HarborClient instances at the same
-      Firestore, MySQL, or PostgreSQL backend. Everyone reads and writes the same collections.
-    </li>
-    <li>
-      <strong>Encrypted invites</strong> — Share a live remote collection with a colleague using a
-      signed, encrypted invite token. HarborClient uses RSA key pairs (managed under
-      <em>File → Certificates</em>) so only trusted recipients can decrypt the connection details.
-      Invite tokens embed database credentials — treat them like secrets.
-    </li>
-    <li>
-      <strong>Team hubs</strong> — Self-host
-      <a href="https://headzoo.github.io/harborclient-service-hub/" title="">HarborClient Team Hub</a>
-      and connect from the desktop app with a bearer API token. Teammates get shared collections
-      through the hub's HTTP API without configuring database connections by hand. Administrators can
-      manage users, roles, and optional hub-provided AI models from HarborClient itself.
-    </li>
-  </ul>
-
-  <p>
-    HarborClient also imports Postman v2.1 collection exports, so migrating existing work is
-    straightforward. Script text comes over verbatim, though Postman's <code>pm</code> API needs to be
-    rewritten against HarborClient's <code>hc</code> sandbox — more on that below.
-  </p>
-
-  <p><strong>Request builder and workspace</strong></p>
-
-  <p>
-    The main window is split into a sidebar for collections and environments, a tab bar across the top,
-    the request editor in the middle, and a response panel below. Open multiple requests in tabs at
-    once; each tab keeps its own draft, response, and unsaved-changes indicator.
-  </p>
-
-  <p>
-    The request editor supports GET, POST, PUT, PATCH, DELETE, HEAD, and OPTIONS. Configure query
-    params, headers, authorization (Basic Auth or Bearer Token), cookies, and body types including JSON,
-    plain text, multipart form, and URL-encoded form data. Use <code></code> placeholders
-    in URLs, headers, params, and body text — hover any token to preview its resolved value.
-  </p>
-
-  <p>
-    Environments are global variable groups you select from the tab bar. Collection variables load
-    first; environment variables override them when both define the same key. That makes it easy to
-    switch between staging and production without duplicating every request.
-  </p>
-
-  <p>
-    After you send, the response panel shows status, timing, size, a pretty-printed body, response
-    headers, and test results. A session Console logs every send so you can expand entries and inspect
-    full request and response details without leaving the app.
-  </p>
-
-  <p><strong>Scripts and tests</strong></p>
-
-  <p>
-    HarborClient runs JavaScript before and after each request, at both the collection and request
-    level. Scripts use the global <code>hc</code> object to modify the outgoing request, set variables,
-    and assert on responses. Post-request tests registered with <code>hc.test</code> appear in the
-    response viewer's Tests tab with pass/fail counts.
-  </p>
-
-  <p>
-    If you're coming from Postman, the mental model is similar but the API is different: HarborClient
-    uses <code>hc</code>, not <code>pm</code>. There's no compatibility layer — imported Postman scripts
-    need a quick rewrite. The good news is that common patterns map cleanly:
-    <code>hc.variables.set</code> for session variables,
-    <code>hc.environment.variables.set</code> for persisted environment values, and
-    <code>hc.expect(hc.response.code).to.equal(200)</code> for assertions.
-  </p>
-
-  <p><strong>AI assistant</strong></p>
-
-  <p>
-    HarborClient includes an optional AI sidebar for working with your API requests. Chat with models
-    from OpenAI, Claude, or Google Gemini using your own API keys — stored locally and encrypted with
-    the OS keychain when available. The assistant can inspect your collections, read responses, query
-    JSON bodies with JMESPath, and even send requests or modify the active tab when you ask it to.
-  </p>
-
-  <p>
-    When your team runs HarborClient Team Hub with LLM support enabled, the desktop app can route chat
-    through the hub instead of personal keys. Hub models are labeled accordingly and preferred over
-    personal keys for the same model id.
-  </p>
-
-  <p><strong>Getting started</strong></p>
-
-  <p>
-    Download the latest release for your platform from
-    <a href="https://github.com/headzoo/harborclient/releases/latest" title="">GitHub Releases</a>.
-    Installers are available for Windows , macOS, and Linux. Full documentation
-    lives at <a href="https://harborclient.com/" title="">harborclient.com</a>. The
-    HarborClient blog is at <a href="https://harborclient-blog.com" title="">harborclient-blog.com</a>.
-  </p>
-
-  <p>
-    HarborClient is open source under the MIT license. If you build or test APIs regularly and want a
-    Postman-style client without the cloud baggage, give it a try — and if you find bugs or have ideas,
-    issues and pull requests are welcome on
-    <a href="https://github.com/headzoo/harborclient" title="">GitHub</a>.
-  </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[I've been working on HarborClient, a desktop HTTP client for building, sending, and inspecting API requests. If you've used Postman, Insomnia, or similar tools, HarborClient will feel familiar — but it's built around a different idea: your collections and credentials stay under your control, with no accounts, no subscriptions, and no lock-in to a vendor's cloud.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-sunrise.png" /><media:content medium="image" url="http://localhost:4001/images/featured-sunrise.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[People complain that websites are all starting to look the same.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-standards.png" /><media:content medium="image" url="http://localhost:4001/images/featured-standards.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
