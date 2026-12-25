@@ -1,4 +1,95 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4001/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4001/" rel="alternate" type="text/html" /><updated>2026-12-10T06:44:35-05:00</updated><id>http://localhost:4001/feed.xml</id><title type="html">headzoo</title><entry><title type="html">Meet Cooper Academy: Lessons Kids Ask For</title><link href="http://localhost:4001/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html" rel="alternate" type="text/html" title="Meet Cooper Academy: Lessons Kids Ask For" /><published>2026-12-09T00:00:00-05:00</published><updated>2026-12-09T00:00:00-05:00</updated><id>http://localhost:4001/2026/12/09/meet-cooper-academy-lessons-kids-ask-for</id><content type="html" xml:base="http://localhost:4001/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html"><![CDATA[<div>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://headzoo.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://headzoo.github.io/" rel="alternate" type="text/html" /><updated>2026-12-25T17:43:50-05:00</updated><id>https://headzoo.github.io/feed.xml</id><title type="html">headzoo</title><entry><title type="html">Splat Script: Make a Game, Then Teach It to Fight Back</title><link href="https://headzoo.github.io/2026/12/25/introducing-splat-script.html" rel="alternate" type="text/html" title="Splat Script: Make a Game, Then Teach It to Fight Back" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>https://headzoo.github.io/2026/12/25/introducing-splat-script</id><content type="html" xml:base="https://headzoo.github.io/2026/12/25/introducing-splat-script.html"><![CDATA[<div>
+  <p>
+    Everybody who plays video games thinks they could make a better one.
+    <a href="https://splatlabs.games/">Splat Labs</a> is where you find out.
+  </p>
+
+  <p>
+    It's a site for making your own games, right in the browser: platformers, adventures, racing,
+    mazes, and artillery. You draw a level, drop in a hero, some enemies, and a few coins, and press
+    Play. Now you're standing in it. It's built for kids and it doesn't take any code, which is
+    exactly how it should start.
+  </p>
+
+  <p>
+    Then you put a slime in your level, and it walks back and forth, and you think: it should chase
+    me. And it should yell for its friends. No settings menu has a check box for every idea like
+    that.
+  </p>
+
+  <p>
+    That's what <a href="https://splatscript.com/">Splat Script</a> is for. It's the language inside
+    Splat Labs that tells the things in your game what to do. On its own, it would be an odd thing
+    to learn. Attached to a game you made, it's how the game comes alive.
+  </p>
+
+  <p><strong>An Enemy With a Plan</strong></p>
+
+  <p>
+    This is a real script running in a real Splat Labs game. Press Play and let the slime see you.
+    Then press Stop, add <code>say "Boo!"</code> on its own line above
+    <code>chase the {Hero}</code>, and play it again.
+  </p>
+
+  <figure class="script-embed" style="margin: 0 0 15px">
+    <iframe src="https://splatlabs.games/t/embed/sus53bvb13x" title="The patrolling guard | Splat Labs"
+      allow="fullscreen; gamepad; clipboard-write" allowfullscreen loading="lazy"
+      style="display: block; width: 100%; max-width: 560px; height: min(940px, 510px + 74vw); margin: 0 auto; border: 0"></iframe>
+  </figure>
+
+  <p>
+    "I" is whoever owns the script, so while you write this one, you get to be the monster. If you'd
+    rather not type, press Blocks at the top and snap the same script together instead.
+  </p>
+
+  <p><strong>An Enemy With Friends</strong></p>
+
+  <p>
+    This guard doesn't chase you. It tells on you. Press Play, walk right until it spots you, and
+    then get out of the way.
+  </p>
+
+  <figure class="script-embed" style="margin: 0 0 15px">
+    <iframe src="https://splatlabs.games/t/embed/w_O50E7QH2G" title="Call for backup | Splat Labs"
+      allow="fullscreen; gamepad; clipboard-write" allowfullscreen loading="lazy"
+      style="display: block; width: 100%; max-width: 560px; height: min(945px, 515px + 74vw); margin: 0 auto; border: 0"></iframe>
+  </figure>
+
+  <p>
+    <code>trigger "alarm"</code> sends out a signal, and any script can listen for it. Look in the
+    Enemy and Enemy 2 tabs: one comes running, and the other jumps and tries to disappear. The guard
+    has no idea who's listening. Programmers call that loose coupling. Everybody else calls it
+    getting caught.
+  </p>
+
+  <p><strong>A Whole Game in Eight Lines</strong></p>
+
+  <p>
+    Scripts can belong to the level as well. This one has a goal, a clock, and two endings. Grab the
+    key before time runs out, then change <code>10 seconds</code> to <code>1 second</code> to see
+    the ending you missed.
+  </p>
+
+  <figure class="script-embed" style="margin: 0 0 15px">
+    <iframe src="https://splatlabs.games/t/embed/8Wtu6_1h6oh" title="Get the key | Splat Labs"
+      allow="fullscreen; gamepad; clipboard-write" allowfullscreen loading="lazy"
+      style="display: block; width: 100%; max-width: 560px; height: min(1010px, 580px + 74vw); margin: 0 auto; border: 0"></iframe>
+  </figure>
+
+  <p>
+    So yeah, it's a real language. Events, variables, conditions, loops, functions. Those ideas all
+    carry over to JavaScript and Python. The real difference is why you learn them. Nobody has ever
+    needed a loop. Plenty of people have needed a boss that attacks three times and then runs away.
+  </p>
+
+  <p>
+    If you want to learn the language, <a href="https://splatscript.com/">splatscript.com</a> has
+    <a href="https://splatscript.com/tutorial/">nine short tutorials</a>, full of code boxes like
+    these. It's aimed at about 14 and up. If you'd rather start with the game, go to
+    <a href="https://splatlabs.games/">Splat Labs</a> and build a level. Sooner or later something
+    in it will just stand there, and you'll know what to do about it.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Everybody who plays video games thinks they could make a better one. Splat Labs is where you find out.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-splat-script.webp" /><media:content medium="image" url="https://headzoo.github.io/images/featured-splat-script.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Meet Cooper Academy: Lessons Kids Ask For</title><link href="https://headzoo.github.io/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html" rel="alternate" type="text/html" title="Meet Cooper Academy: Lessons Kids Ask For" /><published>2026-12-09T00:00:00-05:00</published><updated>2026-12-09T00:00:00-05:00</updated><id>https://headzoo.github.io/2026/12/09/meet-cooper-academy-lessons-kids-ask-for</id><content type="html" xml:base="https://headzoo.github.io/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html"><![CDATA[<div>
   <p>
     Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly
     involves getting out of the way.
@@ -51,7 +142,7 @@
     <a href="https://splatlabs.games/academy">Cooper Academy</a>, and pick a course together. One
     typing round takes five minutes.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly involves getting out of the way.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-cooper-academy.webp" /><media:content medium="image" url="http://localhost:4001/images/featured-cooper-academy.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Launching Force Against</title><link href="http://localhost:4001/2026/09/10/launching-force-against.html" rel="alternate" type="text/html" title="Launching Force Against" /><published>2026-09-10T00:00:00-04:00</published><updated>2026-09-10T00:00:00-04:00</updated><id>http://localhost:4001/2026/09/10/launching-force-against</id><content type="html" xml:base="http://localhost:4001/2026/09/10/launching-force-against.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly involves getting out of the way.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-cooper-academy.webp" /><media:content medium="image" url="https://headzoo.github.io/images/featured-cooper-academy.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Launching Force Against</title><link href="https://headzoo.github.io/2026/09/10/launching-force-against.html" rel="alternate" type="text/html" title="Launching Force Against" /><published>2026-09-10T00:00:00-04:00</published><updated>2026-09-10T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/09/10/launching-force-against</id><content type="html" xml:base="https://headzoo.github.io/2026/09/10/launching-force-against.html"><![CDATA[<div>
   <p>
     I launched a site today. It started as a domain I was still paying for and not using.
   </p>
@@ -82,7 +173,7 @@
     go to <a href="https://www.forceagainst.com/">forceagainst.com</a> and look up whatever you are
     actually fighting for.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[I launched a site today. It started as a domain I was still paying for and not using.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-force-against.png" /><media:content medium="image" url="http://localhost:4001/images/featured-force-against.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Luck Is Random. Your Exposure to It Isn’t.</title><link href="http://localhost:4001/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html" rel="alternate" type="text/html" title="Luck Is Random. Your Exposure to It Isn’t." /><published>2026-08-17T00:00:00-04:00</published><updated>2026-08-17T00:00:00-04:00</updated><id>http://localhost:4001/2026/08/17/luck-is-random-your-exposure-to-it-isnt</id><content type="html" xml:base="http://localhost:4001/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[I launched a site today. It started as a domain I was still paying for and not using.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-force-against.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-force-against.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Luck Is Random. Your Exposure to It Isn’t.</title><link href="https://headzoo.github.io/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html" rel="alternate" type="text/html" title="Luck Is Random. Your Exposure to It Isn’t." /><published>2026-08-17T00:00:00-04:00</published><updated>2026-08-17T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/17/luck-is-random-your-exposure-to-it-isnt</id><content type="html" xml:base="https://headzoo.github.io/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html"><![CDATA[<div>
   <p>
     Two programmers go to the same conference.
   </p>
@@ -284,7 +375,7 @@
   <p>
     You cannot make the dice roll a six. But sitting farther away from the table is a strange strategy.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Two programmers go to the same conference.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-luck-exposure.png" /><media:content medium="image" url="http://localhost:4001/images/featured-luck-exposure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Most Valuable Skill in Software Development</title><link href="http://localhost:4001/2026/08/09/most-valuable-skill-in-software-development.html" rel="alternate" type="text/html" title="The Most Valuable Skill in Software Development" /><published>2026-08-09T00:00:00-04:00</published><updated>2026-08-09T00:00:00-04:00</updated><id>http://localhost:4001/2026/08/09/most-valuable-skill-in-software-development</id><content type="html" xml:base="http://localhost:4001/2026/08/09/most-valuable-skill-in-software-development.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Two programmers go to the same conference.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-luck-exposure.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-luck-exposure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Most Valuable Skill in Software Development</title><link href="https://headzoo.github.io/2026/08/09/most-valuable-skill-in-software-development.html" rel="alternate" type="text/html" title="The Most Valuable Skill in Software Development" /><published>2026-08-09T00:00:00-04:00</published><updated>2026-08-09T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/09/most-valuable-skill-in-software-development</id><content type="html" xml:base="https://headzoo.github.io/2026/08/09/most-valuable-skill-in-software-development.html"><![CDATA[<div>
   <p>
     The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI
     prompting, or whatever tool is currently being called "the future" by someone with a newsletter
@@ -517,7 +608,7 @@
     The developers who last are rarely the ones who knew the most about yesterday's tools. They are
     the ones who can become a beginner without staying one for very long.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI prompting, or whatever tool is currently being called "the future" by someone with a newsletter and a suspiciously clean demo app.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-most-valuable-skill-in-software.png" /><media:content medium="image" url="http://localhost:4001/images/featured-most-valuable-skill-in-software.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI and the Rebound Effect</title><link href="http://localhost:4001/2026/08/08/ai-and-the-rebound-effect.html" rel="alternate" type="text/html" title="AI and the Rebound Effect" /><published>2026-08-08T00:00:00-04:00</published><updated>2026-08-08T00:00:00-04:00</updated><id>http://localhost:4001/2026/08/08/ai-and-the-rebound-effect</id><content type="html" xml:base="http://localhost:4001/2026/08/08/ai-and-the-rebound-effect.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI prompting, or whatever tool is currently being called "the future" by someone with a newsletter and a suspiciously clean demo app.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-most-valuable-skill-in-software.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-most-valuable-skill-in-software.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI and the Rebound Effect</title><link href="https://headzoo.github.io/2026/08/08/ai-and-the-rebound-effect.html" rel="alternate" type="text/html" title="AI and the Rebound Effect" /><published>2026-08-08T00:00:00-04:00</published><updated>2026-08-08T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/08/ai-and-the-rebound-effect</id><content type="html" xml:base="https://headzoo.github.io/2026/08/08/ai-and-the-rebound-effect.html"><![CDATA[<div>
   <p>
     Apparently AI was supposed to make developers work less.
   </p>
@@ -708,7 +799,7 @@
   <p>
     The trick is deciding when not to.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Apparently AI was supposed to make developers work less.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-ai-rebound-effect.png" /><media:content medium="image" url="http://localhost:4001/images/featured-ai-rebound-effect.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HarborClient Updates #2</title><link href="http://localhost:4001/2026/08/02/harborclient-updates-2.html" rel="alternate" type="text/html" title="HarborClient Updates #2" /><published>2026-08-02T00:00:00-04:00</published><updated>2026-08-02T00:00:00-04:00</updated><id>http://localhost:4001/2026/08/02/harborclient-updates-2</id><content type="html" xml:base="http://localhost:4001/2026/08/02/harborclient-updates-2.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Apparently AI was supposed to make developers work less.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-ai-rebound-effect.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-ai-rebound-effect.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HarborClient Updates #2</title><link href="https://headzoo.github.io/2026/08/02/harborclient-updates-2.html" rel="alternate" type="text/html" title="HarborClient Updates #2" /><published>2026-08-02T00:00:00-04:00</published><updated>2026-08-02T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/02/harborclient-updates-2</id><content type="html" xml:base="https://headzoo.github.io/2026/08/02/harborclient-updates-2.html"><![CDATA[<div>
   <p>
     Busy at work on HarborClient again... here are some of the latest features.
   </p>
@@ -787,7 +878,7 @@
     <a href="https://harborclient.com/live-servers" title="">live servers</a>; more write-ups are on the
     <a href="https://harborclient-blog.com" title="">HarborClient blog</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Busy at work on HarborClient again... here are some of the latest features.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-live-servers.jpg" /><media:content medium="image" url="http://localhost:4001/images/featured-live-servers.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Introducing HarborClient 2.0</title><link href="http://localhost:4001/2026/07/05/introducing-harborclient-2-0.html" rel="alternate" type="text/html" title="Introducing HarborClient 2.0" /><published>2026-07-05T00:00:00-04:00</published><updated>2026-07-05T00:00:00-04:00</updated><id>http://localhost:4001/2026/07/05/introducing-harborclient-2-0</id><content type="html" xml:base="http://localhost:4001/2026/07/05/introducing-harborclient-2-0.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Busy at work on HarborClient again... here are some of the latest features.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-live-servers.jpg" /><media:content medium="image" url="https://headzoo.github.io/images/featured-live-servers.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Introducing HarborClient 2.0</title><link href="https://headzoo.github.io/2026/07/05/introducing-harborclient-2-0.html" rel="alternate" type="text/html" title="Introducing HarborClient 2.0" /><published>2026-07-05T00:00:00-04:00</published><updated>2026-07-05T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/07/05/introducing-harborclient-2-0</id><content type="html" xml:base="https://headzoo.github.io/2026/07/05/introducing-harborclient-2-0.html"><![CDATA[<div>
   <p>
     <a href="https://harborclient.com" title="">HarborClient</a> 2.0 is out. The release marks a
     maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace,
@@ -912,7 +1003,7 @@
     add it to the marketplace catalog. Documentation lives at
     <a href="https://harborclient.com/" title="">harborclient.com</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-harborclient-2-0.png" /><media:content medium="image" url="http://localhost:4001/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Writing a HarborClient Plugin</title><link href="http://localhost:4001/2026/06/25/writing-a-harborclient-plugin.html" rel="alternate" type="text/html" title="Writing a HarborClient Plugin" /><published>2026-06-25T00:00:00-04:00</published><updated>2026-06-25T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/25/writing-a-harborclient-plugin</id><content type="html" xml:base="http://localhost:4001/2026/06/25/writing-a-harborclient-plugin.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-harborclient-2-0.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Writing a HarborClient Plugin</title><link href="https://headzoo.github.io/2026/06/25/writing-a-harborclient-plugin.html" rel="alternate" type="text/html" title="Writing a HarborClient Plugin" /><published>2026-06-25T00:00:00-04:00</published><updated>2026-06-25T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/06/25/writing-a-harborclient-plugin</id><content type="html" xml:base="https://headzoo.github.io/2026/06/25/writing-a-harborclient-plugin.html"><![CDATA[<div>
   <p>
     <a href="https://harborclient.com" title="">HarborClient</a> ships with a plugin
     system that lets you extend the desktop HTTP client with installable packages. Plugins can add
@@ -1172,7 +1263,7 @@ zip -r request-logger.hcp manifest.json README.md dist</code></pre>
     For the full reference — manifest fields, permissions, IPC, storage, and packaging — see the
     <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient ships with a plugin system that lets you extend the desktop HTTP client with installable packages. Plugins can add settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a .hcp file (a normal ZIP archive with a HarborClient-specific extension).]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-harborclient-plugin.png" /><media:content medium="image" url="http://localhost:4001/images/featured-harborclient-plugin.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Git Belongs in More Developer Tools</title><link href="http://localhost:4001/2026/06/23/git-belongs-in-more-developer-tools.html" rel="alternate" type="text/html" title="Git Belongs in More Developer Tools" /><published>2026-06-23T00:00:00-04:00</published><updated>2026-06-23T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/23/git-belongs-in-more-developer-tools</id><content type="html" xml:base="http://localhost:4001/2026/06/23/git-belongs-in-more-developer-tools.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient ships with a plugin system that lets you extend the desktop HTTP client with installable packages. Plugins can add settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a .hcp file (a normal ZIP archive with a HarborClient-specific extension).]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-harborclient-plugin.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-harborclient-plugin.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Git Belongs in More Developer Tools</title><link href="https://headzoo.github.io/2026/06/23/git-belongs-in-more-developer-tools.html" rel="alternate" type="text/html" title="Git Belongs in More Developer Tools" /><published>2026-06-23T00:00:00-04:00</published><updated>2026-06-23T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/06/23/git-belongs-in-more-developer-tools</id><content type="html" xml:base="https://headzoo.github.io/2026/06/23/git-belongs-in-more-developer-tools.html"><![CDATA[<div>
   <p>
     Developers already have a collaboration system that works.
   </p>
@@ -1466,361 +1557,4 @@ zip -r request-logger.hcp manifest.json README.md dist</code></pre>
   <p>
     And for developers, a lot of that work still happens in git.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Developers already have a collaboration system that works.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-git.png" /><media:content medium="image" url="http://localhost:4001/images/featured-git.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Case for Standardizing the Design of Websites</title><link href="http://localhost:4001/2026/06/23/the-case-for-standardizing-the-design-of-websites.html" rel="alternate" type="text/html" title="The Case for Standardizing the Design of Websites" /><published>2026-06-23T00:00:00-04:00</published><updated>2026-06-23T00:00:00-04:00</updated><id>http://localhost:4001/2026/06/23/the-case-for-standardizing-the-design-of-websites</id><content type="html" xml:base="http://localhost:4001/2026/06/23/the-case-for-standardizing-the-design-of-websites.html"><![CDATA[<div>
-  <p>
-    People complain that websites are all starting to look the same.
-  </p>
-
-  <p>
-    They are not entirely wrong. A lot of modern websites do look similar. They have familiar
-    navigation bars, predictable layouts, large hero sections, cards, sidebars, dashboards, tabs,
-    search boxes, profile menus, settings pages, and responsive grids. Buttons look like buttons.
-    Forms look like forms. Menus behave like menus.
-  </p>
-
-  <p>
-    But I would argue that this is mostly a good thing.
-  </p>
-
-  <p>
-    Software is supposed to feel familiar.
-  </p>
-
-  <p>
-    A website is not a painting. It is not a sculpture. It is not a brand mood board. At least not
-    primarily. A website is usually a tool that someone is trying to use to accomplish something.
-    They want to read, buy, search, compare, book, configure, publish, message, upload, download,
-    schedule, manage, or solve a problem.
-  </p>
-
-  <p>
-    And when people are trying to get something done, originality is not always a virtue.
-  </p>
-
-  <p><strong>Familiarity Is a Feature</strong></p>
-
-  <p>
-    Jakob's Law says:
-  </p>
-
-  <blockquote>
-    <p>
-      Users spend most of their time on other sites. This means that users prefer your site to work
-      the same way as all the other sites they already know.
-    </p>
-  </blockquote>
-
-  <p>
-    That one idea explains a huge amount of good interface design.
-  </p>
-
-  <p>
-    Users do not arrive at your website as blank slates. They bring expectations from every other
-    website and app they have used. They expect the logo to link home. They expect navigation to be
-    near the top or side. They expect search to look like search. They expect account settings under
-    an avatar or profile menu. They expect destructive actions to require confirmation. They expect
-    forms to validate in familiar ways. They expect mobile navigation to collapse into a menu.
-  </p>
-
-  <p>
-    When your site follows those expectations, users can spend their mental energy on the task
-    instead of the interface.
-  </p>
-
-  <p>
-    That is the point.
-  </p>
-
-  <p>
-    Good design reduces cognitive load. It does not force users to relearn basic interaction patterns
-    just because a company wanted to look different.
-  </p>
-
-  <p><strong>Different Is Not Automatically Better</strong></p>
-
-  <p>
-    There is a common mistake in web design: confusing distinctiveness with quality.
-  </p>
-
-  <p>
-    A site can be visually unique and still be frustrating to use. It can be memorable for all the
-    wrong reasons. It can win design awards while annoying the actual people who need to navigate it.
-  </p>
-
-  <p>
-    Novelty has a cost. Every unusual layout, hidden interaction, custom scroll behavior, strange
-    menu, or clever visual metaphor asks the user to stop and figure out what is going on.
-  </p>
-
-  <p>
-    Sometimes that cost is worth paying. Most of the time, it is not.
-  </p>
-
-  <p>
-    If you are building a portfolio, an art project, a game, an interactive story, or a highly
-    expressive brand experience, originality may be the product. In those cases, the interface itself
-    is part of the message.
-  </p>
-
-  <p>
-    But most websites are not that.
-  </p>
-
-  <p>
-    Most websites are closer to software. They exist to help users do something. And software
-    benefits from conventions.
-  </p>
-
-  <p>
-    Nobody complains that every desktop app has menus, windows, buttons, scrollbars, keyboard
-    shortcuts, and settings screens. Nobody wants each text editor to invent a new way to save a file.
-    Nobody wants every checkout flow to completely reinvent how payment forms work.
-  </p>
-
-  <p>
-    We understand this in software. We should understand it on the web too.
-  </p>
-
-  <p><strong>The Early Web Was More Like a Brochure</strong></p>
-
-  <p>
-    Part of the reason people expect websites to look different is historical.
-  </p>
-
-  <p>
-    In the early days of the web, most websites were not really applications. They had very little
-    functionality. A company website was often a digital brochure: a homepage, an about page, a
-    contact page, maybe a product page, maybe some animated graphics, maybe a guestbook if things got
-    wild.
-  </p>
-
-  <p>
-    The web was a publishing medium first. It was closer to a magazine rack than an app store.
-  </p>
-
-  <p>
-    So companies treated websites like marketing materials. The goal was to express the brand. Be
-    memorable. Look different. Show personality. Stand out from competitors.
-  </p>
-
-  <p>
-    That made sense at the time.
-  </p>
-
-  <p>
-    But the web changed.
-  </p>
-
-  <p>
-    Today, websites are often full applications. Banking, email, project management, analytics,
-    design tools, developer tools, ecommerce, healthcare portals, tax software, maps, calendars,
-    document editors, CRMs, dashboards, admin panels, and social platforms all run in the browser.
-  </p>
-
-  <p>
-    From a user experience standpoint, these things should not behave like brochures. They should
-    behave like software.
-  </p>
-
-  <p>
-    And software works best when users can transfer knowledge from one tool to another.
-  </p>
-
-  <p><strong>Standardization Helps Users Move Faster</strong></p>
-
-  <p>
-    When websites share common design patterns, users get faster.
-  </p>
-
-  <p>
-    They know where to look. They know what to click. They know what will happen next. They can
-    predict the system. That predictability creates confidence.
-  </p>
-
-  <p>
-    This is especially important for functional websites. A developer using an API dashboard does not
-    want to decode an experimental interface. A shopper checking out does not want to hunt for the
-    cart. A patient using a medical portal does not want a creative navigation system. A small
-    business owner using accounting software does not want the invoice editor to be a visual puzzle.
-  </p>
-
-  <p>
-    They want clarity.
-  </p>
-
-  <p>
-    Standard layouts are not lazy. They are respectful.
-  </p>
-
-  <p>
-    They tell the user, "You already know how this works."
-  </p>
-
-  <p>
-    That is powerful.
-  </p>
-
-  <p><strong>Responsiveness Pushes Designs Toward Similarity</strong></p>
-
-  <p>
-    There is another practical reason websites are starting to look alike: responsive design.
-  </p>
-
-  <p>
-    A modern website has to work on large desktop monitors, laptops, tablets, foldables, and phones.
-    It has to handle different screen widths, input methods, font sizes, accessibility settings, and
-    network conditions.
-  </p>
-
-  <p>
-    That naturally pushes designers toward patterns that survive across contexts.
-  </p>
-
-  <p>
-    A three-column desktop layout becomes a single-column mobile layout. Navigation collapses. Cards
-    stack. Tables become lists. Buttons become full-width. Sidebars move behind menus. Content is
-    broken into modular sections. Interfaces become more grid-based and component-driven.
-  </p>
-
-  <p>
-    Once you design for responsiveness, some choices become obvious because they are durable.
-  </p>
-
-  <p>
-    Cards are popular because they adapt well. Navigation bars are popular because users understand
-    them. Responsive grids are popular because they scale. Reusable components are popular because they
-    keep interfaces consistent across pages and devices.
-  </p>
-
-  <p>
-    The more screens a site has to support, the more valuable consistency becomes.
-  </p>
-
-  <p>
-    A wildly unique desktop design may look impressive in a mockup. Then it falls apart on a phone.
-  </p>
-
-  <p><strong>Design Systems Are a Sign of Maturity</strong></p>
-
-  <p>
-    The rise of design systems also contributes to this similarity.
-  </p>
-
-  <p>
-    That is not a bad thing.
-  </p>
-
-  <p>
-    Design systems exist because teams eventually learn that inventing every screen from scratch is a
-    waste of time. It creates inconsistency, slows development, increases bugs, and makes products
-    harder to maintain.
-  </p>
-
-  <p>
-    A good design system gives teams a shared language: buttons, forms, modals, alerts, cards, tables,
-    menus, typography, spacing, colors, and interaction rules. Instead of debating every detail on
-    every page, teams can focus on the actual product.
-  </p>
-
-  <p>
-    This is how mature software gets built.
-  </p>
-
-  <p>
-    Developers already understand this idea. We reuse libraries, frameworks, components, APIs, database
-    conventions, command-line patterns, and project structures. We do not write everything from scratch
-    just to prove we are creative.
-  </p>
-
-  <p>
-    Interface design should be treated the same way.
-  </p>
-
-  <p>
-    Consistency is not the enemy of creativity. It is what lets creativity be spent where it matters.
-  </p>
-
-  <p><strong>Branding Still Matters</strong></p>
-
-  <p>
-    None of this means every website should be identical.
-  </p>
-
-  <p>
-    Branding still matters. Personality still matters. Visual polish still matters. Tone, illustration,
-    motion, color, copy, imagery, and small interaction details can all make a site feel distinct.
-  </p>
-
-  <p>
-    But those things should sit on top of a usable foundation.
-  </p>
-
-  <p>
-    A brand should not make the navigation confusing. It should not make forms harder to complete. It
-    should not hide important actions. It should not replace clear labels with clever language. It
-    should not force users to learn a brand-new interface model for no good reason.
-  </p>
-
-  <p>
-    The best websites are familiar in structure and distinct in character.
-  </p>
-
-  <p>
-    They work the way users expect, but still feel like they belong to a specific company or product.
-  </p>
-
-  <p>
-    That is the balance.
-  </p>
-
-  <p><strong>Standardization Is Not Boring. It Is Useful.</strong></p>
-
-  <p>
-    A lot of complaints about websites looking the same come from people who spend a lot of time
-    looking at websites as objects.
-  </p>
-
-  <p>
-    Designers look at websites. Developers look at websites. Marketers look at websites. Founders look
-    at competitors' websites. We notice patterns. We get bored. We want something fresh.
-  </p>
-
-  <p>
-    But users are not usually studying websites as creative artifacts.
-  </p>
-
-  <p>
-    They are trying to get something done.
-  </p>
-
-  <p>
-    For them, sameness can be a relief. Familiarity means less thinking, fewer mistakes, faster
-    decisions, and lower frustration.
-  </p>
-
-  <p>
-    That is not boring. That is good design.
-  </p>
-
-  <p>
-    The web has grown up. Websites are no longer just digital brochures. They are tools, workspaces,
-    stores, dashboards, editors, communication systems, and applications.
-  </p>
-
-  <p>
-    And applications should be predictable.
-  </p>
-
-  <p>
-    So yes, many websites are starting to look the same.
-  </p>
-
-  <p>
-    Good.
-  </p>
-
-  <p>
-    That means the web is slowly learning what software has known all along: users do not want every
-    tool to be a new adventure. They want it to work.
-  </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[People complain that websites are all starting to look the same.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4001/images/featured-standards.png" /><media:content medium="image" url="http://localhost:4001/images/featured-standards.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Developers already have a collaboration system that works.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-git.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-git.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

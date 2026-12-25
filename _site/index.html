@@ -7,16 +7,16 @@
 <meta name="generator" content="Jekyll v3.10.0" />
 <meta property="og:title" content="headzoo.io" />
 <meta property="og:locale" content="en_US" />
-<link rel="canonical" href="http://localhost:4001/" />
-<meta property="og:url" content="http://localhost:4001/" />
+<link rel="canonical" href="https://headzoo.github.io/" />
+<meta property="og:url" content="https://headzoo.github.io/" />
 <meta property="og:site_name" content="headzoo" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="headzoo.io" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","headline":"headzoo.io","name":"headzoo","url":"http://localhost:4001/"}</script>
+{"@context":"https://schema.org","@type":"WebSite","headline":"headzoo.io","name":"headzoo","url":"https://headzoo.github.io/"}</script>
 <!-- End Jekyll SEO tag -->
- <link type="application/atom+xml" rel="alternate" href="http://localhost:4001/feed.xml" title="headzoo" /> 
+ <link type="application/atom+xml" rel="alternate" href="https://headzoo.github.io/feed.xml" title="headzoo" /> 
   <meta charset="utf-8">
   <title>headzoo.io</title>
   <meta content="width=device-width, initial-scale=1" name="viewport">
@@ -70,6 +70,117 @@
 
         <div class="col-12 col-md-8">
           
+<article class="blog-article">
+  <div class="blog-item-wrap">
+    <h2 class="blog-title">
+      <a href="/2026/12/25/introducing-splat-script.html">Splat Script: Make a Game, Then Teach It to Fight Back</a>
+    </h2>
+    <p class="entry-meta">
+      <span class="meta-part">December 25, 2026</span>
+    </p>
+
+    
+    <div class="feature-inner">
+      <img src="/images/featured-splat-script.webp" alt="Featured">
+    </div>
+    
+
+    <div class="post-content"><div>
+  <p>
+    Everybody who plays video games thinks they could make a better one.
+    <a href="https://splatlabs.games/">Splat Labs</a> is where you find out.
+  </p>
+
+  <p>
+    It's a site for making your own games, right in the browser: platformers, adventures, racing,
+    mazes, and artillery. You draw a level, drop in a hero, some enemies, and a few coins, and press
+    Play. Now you're standing in it. It's built for kids and it doesn't take any code, which is
+    exactly how it should start.
+  </p>
+
+  <p>
+    Then you put a slime in your level, and it walks back and forth, and you think: it should chase
+    me. And it should yell for its friends. No settings menu has a check box for every idea like
+    that.
+  </p>
+
+  <p>
+    That's what <a href="https://splatscript.com/">Splat Script</a> is for. It's the language inside
+    Splat Labs that tells the things in your game what to do. On its own, it would be an odd thing
+    to learn. Attached to a game you made, it's how the game comes alive.
+  </p>
+
+  <p><strong>An Enemy With a Plan</strong></p>
+
+  <p>
+    This is a real script running in a real Splat Labs game. Press Play and let the slime see you.
+    Then press Stop, add <code>say "Boo!"</code> on its own line above
+    <code>chase the {Hero}</code>, and play it again.
+  </p>
+
+  <figure class="script-embed" style="margin: 0 0 15px">
+    <iframe src="https://splatlabs.games/t/embed/sus53bvb13x" title="The patrolling guard | Splat Labs"
+      allow="fullscreen; gamepad; clipboard-write" allowfullscreen loading="lazy"
+      style="display: block; width: 100%; max-width: 560px; height: min(940px, 510px + 74vw); margin: 0 auto; border: 0"></iframe>
+  </figure>
+
+  <p>
+    "I" is whoever owns the script, so while you write this one, you get to be the monster. If you'd
+    rather not type, press Blocks at the top and snap the same script together instead.
+  </p>
+
+  <p><strong>An Enemy With Friends</strong></p>
+
+  <p>
+    This guard doesn't chase you. It tells on you. Press Play, walk right until it spots you, and
+    then get out of the way.
+  </p>
+
+  <figure class="script-embed" style="margin: 0 0 15px">
+    <iframe src="https://splatlabs.games/t/embed/w_O50E7QH2G" title="Call for backup | Splat Labs"
+      allow="fullscreen; gamepad; clipboard-write" allowfullscreen loading="lazy"
+      style="display: block; width: 100%; max-width: 560px; height: min(945px, 515px + 74vw); margin: 0 auto; border: 0"></iframe>
+  </figure>
+
+  <p>
+    <code>trigger "alarm"</code> sends out a signal, and any script can listen for it. Look in the
+    Enemy and Enemy 2 tabs: one comes running, and the other jumps and tries to disappear. The guard
+    has no idea who's listening. Programmers call that loose coupling. Everybody else calls it
+    getting caught.
+  </p>
+
+  <p><strong>A Whole Game in Eight Lines</strong></p>
+
+  <p>
+    Scripts can belong to the level as well. This one has a goal, a clock, and two endings. Grab the
+    key before time runs out, then change <code>10 seconds</code> to <code>1 second</code> to see
+    the ending you missed.
+  </p>
+
+  <figure class="script-embed" style="margin: 0 0 15px">
+    <iframe src="https://splatlabs.games/t/embed/8Wtu6_1h6oh" title="Get the key | Splat Labs"
+      allow="fullscreen; gamepad; clipboard-write" allowfullscreen loading="lazy"
+      style="display: block; width: 100%; max-width: 560px; height: min(1010px, 580px + 74vw); margin: 0 auto; border: 0"></iframe>
+  </figure>
+
+  <p>
+    So yeah, it's a real language. Events, variables, conditions, loops, functions. Those ideas all
+    carry over to JavaScript and Python. The real difference is why you learn them. Nobody has ever
+    needed a loop. Plenty of people have needed a boss that attacks three times and then runs away.
+  </p>
+
+  <p>
+    If you want to learn the language, <a href="https://splatscript.com/">splatscript.com</a> has
+    <a href="https://splatscript.com/tutorial/">nine short tutorials</a>, full of code boxes like
+    these. It's aimed at about 14 and up. If you'd rather start with the game, go to
+    <a href="https://splatlabs.games/">Splat Labs</a> and build a level. Sooner or later something
+    in it will just stand there, and you'll know what to do about it.
+  </p>
+</div>
+</div>
+  </div>
+</article>
+
 <article class="blog-article">
   <div class="blog-item-wrap">
     <h2 class="blog-title">

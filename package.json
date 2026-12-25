@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "bundle exec jekyll serve --livereload -P 4001"
+    "dev": "bundle exec jekyll serve --livereload --livereload-port 35730 -P 4004"
   },
   "keywords": [],
   "author": "",
