@@ -1,0 +1,9 @@
+Generated with the built-in image_gen tool.
+Reference: /media/sean/work/www/chickensplat/brand/world/cooper/cooper-front-chibi-bold.png
+
+Use case: photorealistic-natural.
+Asset type: inline illustration for a personal blog post about making Splat Labs.
+Create an original landscape 3:2 close overhead photograph-style scene of a half-finished colored-pencil drawing of Cooper on textured cream drawing paper on a simple wooden desk, as if the author has paused midway through drawing him.
+Reference image: the supplied Cooper character art is an identity reference only. Preserve this exact friendly chicken mascot: round fluffy white/cream body, red comb and wattle, huge round blue goggles, orange-yellow beak with exactly two tan bandages crossed in an X, small red X on each cheek, white lab coat, orange feet. Do not reproduce the glossy digital rendering: everything on the paper must visibly be hand-drawn colored pencil, with irregular strokes, paper grain and light graphite construction lines.
+The full character is recognizable but only about half the drawing is complete: face and most of the upper body are richly rendered in red, blue, yellow and cream pencil; lower coat, one wing and feet remain loose unfinished graphite outlines, with a few tentative color strokes. Organic uneven work-in-progress boundary, not a straight split or a finished colored-in cartoon. Plenty of unmarked paper around the character.
+An adult hand enters subtly from lower right holding a blue colored pencil with its tip actually touching an unfinished coat detail. Several used red, yellow, blue and graphite pencils rest loosely beside the paper. The drawing is the dominant subject. Warm natural window light, tactile honest desktop scene, relaxed personal creative work. No text, no caption, no logos, no watermark. No additional characters.

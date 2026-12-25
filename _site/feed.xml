@@ -1,4 +1,187 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://headzoo.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://headzoo.github.io/" rel="alternate" type="text/html" /><updated>2026-12-25T17:43:50-05:00</updated><id>https://headzoo.github.io/feed.xml</id><title type="html">headzoo</title><entry><title type="html">Splat Script: Make a Game, Then Teach It to Fight Back</title><link href="https://headzoo.github.io/2026/12/25/introducing-splat-script.html" rel="alternate" type="text/html" title="Splat Script: Make a Game, Then Teach It to Fight Back" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>https://headzoo.github.io/2026/12/25/introducing-splat-script</id><content type="html" xml:base="https://headzoo.github.io/2026/12/25/introducing-splat-script.html"><![CDATA[<div>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4004/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4004/" rel="alternate" type="text/html" /><updated>2026-12-25T18:26:48-05:00</updated><id>http://localhost:4004/feed.xml</id><title type="html">headzoo</title><entry><title type="html">How I Ended Up Building Splat Labs</title><link href="http://localhost:4004/2026/12/25/how-i-ended-up-building-splat-labs.html" rel="alternate" type="text/html" title="How I Ended Up Building Splat Labs" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>http://localhost:4004/2026/12/25/how-i-ended-up-building-splat-labs</id><content type="html" xml:base="http://localhost:4004/2026/12/25/how-i-ended-up-building-splat-labs.html"><![CDATA[<div>
+  <p>
+    I kept seeing people on X building games with their kids using AI. A parent would post something
+    they had made with their son, and what caught my attention was how much fun they were having.
+    They had an idea, worked on it together, and ended up with something they could play.
+  </p>
+
+  <p>
+    That felt like a new possibility. For a parent without programming experience, writing a game
+    alongside their kid had been a pretty unreasonable afternoon activity. There was a lot to learn
+    before anything interesting happened. AI was moving the interesting part close enough that they
+    could actually get to it together.
+  </p>
+
+  <p>
+    I liked that. It made me wonder what would happen if you built the whole experience around kids.
+    Give them a place to describe a game, make choices, and try what they made. Something designed
+    for the person with the idea, who might still need help spelling it.
+  </p>
+
+  <p>
+    That's where <a href="https://splatlabs.games/">Splat Labs</a> started.
+  </p>
+
+  <h2>A chicken and a hackathon</h2>
+
+  <p>
+    I built the early version for <a href="https://hackyard.tech/">HackYard</a>, an online hackathon.
+    The premise was simple: choose a
+    type of game, a world, and a hero, and see those choices turn into something playable. A kid
+    should be able to get to the fun quickly enough to want to keep going.
+  </p>
+
+  <p>
+    Initially I called it Chicken Splat. I thought that was cheeky. It was also confusing, so I
+    bounced names around with ChatGPT while checking which domains were available. It went through
+    Splat Lab and Splat Lab! before settling on Splat Labs. Apparently even the punctuation needed
+    a development cycle.
+  </p>
+
+  <p>
+    The chicken stayed. Cooper became the helper who guides kids through making games and gets
+    volunteered to test the results. If something needs to be launched, bounced, or flattened,
+    Cooper is available. His job also has one important rule: the kid gets the credit for what
+    they make.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <img src="/images/cooper-making-games-with-a-kid.png" width="1000" height="1000"
+      alt="Cooper and a child making a game together at a laptop, surrounded by game sketches and a level editor."
+      loading="lazy" style="display: block; width: 100%; height: auto">
+  </figure>
+
+  <p>
+    I was learning plenty myself. Making the little animated characters was both a headache and
+    fun. Figuring out how a child could tell an AI what to put in a map was its own challenge.
+    Understanding what someone wants is one thing. Giving them a game they can actually play is
+    another. I put a lot of effort into getting there, and I enjoyed working on it.
+  </p>
+
+  <figure style="margin: 0 0 15px">
+    <iframe width="1280" height="720"
+      src="https://www.youtube-nocookie.com/embed/qHNq8BCIIsY?rel=0"
+      title="Splat Lab: original HackYard submission"
+      referrerpolicy="strict-origin-when-cross-origin"
+      style="display: block; width: 100%; height: auto; aspect-ratio: 16/9; border: 0"
+      allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
+      allowfullscreen loading="lazy"></iframe>
+    <figcaption>
+      My original HackYard submission.
+      <a href="https://www.youtube.com/watch?v=qHNq8BCIIsY">Watch it on YouTube</a>.
+    </figcaption>
+  </figure>
+
+  <p>
+    Then <a href="https://hackyard.tech/yards/yard-2/bf2620b3-7587-49f7-9b10-092066c283ef">Splat Lab
+      won Yard #2</a>.
+  </p>
+
+  <p>
+    That felt great. I'd worked hard on this thing, and winning mattered to me. You spend enough
+    time making something that you know every rough edge. It's nice to have a moment where you can
+    step back and be pleased with it.
+  </p>
+
+  <h2>The uncomfortable part</h2>
+
+  <p>
+    One of the realizations that has stuck with me, though, is how far behind Splat Labs felt when
+    I looked at similar ideas, especially Roblox. I could be proud of what I'd built and still
+    look at the alternatives and think: I have a long way to go.
+  </p>
+
+  <p>
+    That's a personal feeling when you've put this much effort into something. The work is real.
+    The progress is real. But a kid looking for something fun doesn't owe you any attention because
+    you worked hard. They can go play something else. Fair enough. That's what I would do too.
+  </p>
+
+  <p>
+    I spent a lot of time thinking about where to take it. The direction I settled on was digging
+    deeper into education. Helping kids make games could also give them a reason to learn how those
+    games work, and eventually how other things work.
+  </p>
+
+  <p>
+    There is one small problem with that plan: kids aren't always thrilled when you announce that
+    the fun thing is educational.
+  </p>
+
+  <figure style="max-width: 560px; margin: 20px auto; text-align: center">
+    <img src="/images/kid-unwanted-vegetables.jpg" width="800" height="530"
+      alt="A child pouting behind an untouched plate of vegetables, with her head propped in her hands."
+      loading="lazy" style="display: block; width: 100%; height: auto">
+    <figcaption>
+      <small><a href="https://medicalxpress.com/news/2025-10-bribing-kids-vegetables-backfire.html">Image: Pixabay, via Medical Xpress (credited CC0).</a></small>
+    </figcaption>
+  </figure>
+
+  <p>
+    I know. Excellent audience research on my part.
+  </p>
+
+  <p>
+    The kids I originally wanted to reach wanted to play fun games and build their own. Moving
+    toward education changes that invitation. Some of those kids may have no interest in following
+    it, and I don't think putting a cartoon chicken beside a lesson automatically fixes that.
+    It's a risk I'm taking, and I don't know yet how it will turn out.
+  </p>
+
+  <p>
+    The connection that makes sense to me is having something you want to do. Imagine making an
+    enemy for your game and wanting it to run away when it gets hurt. Now there's a reason to learn
+    how to tell it to. You can try an instruction, play the game, and see what happened.
+  </p>
+
+  <p>
+    <a href="/2026/12/25/introducing-splat-script.html">Splat Script</a> gives kids a way to write
+    those instructions, using plain words or blocks they can put together. The programming has an
+    immediate purpose inside something they made. They get to decide what should happen, including
+    things I wouldn't have thought of.
+  </p>
+
+  <p>
+    <a href="/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html">Cooper Academy</a> gives that
+    learning some structure. Thinking about homeschool families helped shape it: a parent should
+    have a path to follow with their child without having to learn game development first.
+    It has since grown into other subjects, including science. The project has gone considerably
+    further than picking a hero and dropping it into a game.
+  </p>
+
+  <h2>Why I'm still working on it</h2>
+
+  <p>
+    There are practical questions about where Splat Labs goes from here. But the answer to why I
+    keep working on it is pretty straightforward. I think it's fun. It gives me a daily mission.
+    And I like helping kids.
+  </p>
+
+  <p>
+    I enjoy having something to come back to, with things to figure out and ideas to try. I get
+    satisfaction from the work itself, even while I'm unsure about parts of the direction.
+    Wanting to make something useful for kids gives that work a purpose I care about.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <img src="/images/cooper-pencil-sketch.webp" width="1536" height="1024"
+      alt="A half-finished colored-pencil drawing of Cooper on paper, with a hand adding blue to his partly sketched lab coat."
+      loading="lazy" style="display: block; width: 100%; height: auto">
+  </figure>
+
+  <p>
+    There's a personal reason the homeschooling side increasingly matters to me, too. I have ADHD,
+    and I think I could have benefited from homeschooling. The more I work on Splat Labs, the more
+    I want to help homeschool parents. I'd like to give them something useful for following their
+    kids' curiosity and helping them learn by making things.
+  </p>
+
+  <p>
+    The parents who caught my attention were having fun making something with their children.
+    That still seems like a good place to start. I'm having fun making this, and I'd like a kid
+    using it to get some of that same feeling: having an idea, trying it, and seeing it work.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[An idea from watching parents make games with their kids became a hackathon winner, a difficult decision, and something I look forward to working on every day.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-splat-labs-origin.webp" /><media:content medium="image" url="http://localhost:4004/images/featured-splat-labs-origin.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Splat Script: Make a Game, Then Teach It to Fight Back</title><link href="http://localhost:4004/2026/12/25/introducing-splat-script.html" rel="alternate" type="text/html" title="Splat Script: Make a Game, Then Teach It to Fight Back" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>http://localhost:4004/2026/12/25/introducing-splat-script</id><content type="html" xml:base="http://localhost:4004/2026/12/25/introducing-splat-script.html"><![CDATA[<div>
   <p>
     Everybody who plays video games thinks they could make a better one.
     <a href="https://splatlabs.games/">Splat Labs</a> is where you find out.
@@ -89,7 +272,7 @@
     <a href="https://splatlabs.games/">Splat Labs</a> and build a level. Sooner or later something
     in it will just stand there, and you'll know what to do about it.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Everybody who plays video games thinks they could make a better one. Splat Labs is where you find out.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-splat-script.webp" /><media:content medium="image" url="https://headzoo.github.io/images/featured-splat-script.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Meet Cooper Academy: Lessons Kids Ask For</title><link href="https://headzoo.github.io/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html" rel="alternate" type="text/html" title="Meet Cooper Academy: Lessons Kids Ask For" /><published>2026-12-09T00:00:00-05:00</published><updated>2026-12-09T00:00:00-05:00</updated><id>https://headzoo.github.io/2026/12/09/meet-cooper-academy-lessons-kids-ask-for</id><content type="html" xml:base="https://headzoo.github.io/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Everybody who plays video games thinks they could make a better one. Splat Labs is where you find out.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-splat-script.webp" /><media:content medium="image" url="http://localhost:4004/images/featured-splat-script.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Meet Cooper Academy: Lessons Kids Ask For</title><link href="http://localhost:4004/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html" rel="alternate" type="text/html" title="Meet Cooper Academy: Lessons Kids Ask For" /><published>2026-12-09T00:00:00-05:00</published><updated>2026-12-09T00:00:00-05:00</updated><id>http://localhost:4004/2026/12/09/meet-cooper-academy-lessons-kids-ask-for</id><content type="html" xml:base="http://localhost:4004/2026/12/09/meet-cooper-academy-lessons-kids-ask-for.html"><![CDATA[<div>
   <p>
     Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly
     involves getting out of the way.
@@ -142,7 +325,7 @@
     <a href="https://splatlabs.games/academy">Cooper Academy</a>, and pick a course together. One
     typing round takes five minutes.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly involves getting out of the way.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-cooper-academy.webp" /><media:content medium="image" url="https://headzoo.github.io/images/featured-cooper-academy.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Launching Force Against</title><link href="https://headzoo.github.io/2026/09/10/launching-force-against.html" rel="alternate" type="text/html" title="Launching Force Against" /><published>2026-09-10T00:00:00-04:00</published><updated>2026-09-10T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/09/10/launching-force-against</id><content type="html" xml:base="https://headzoo.github.io/2026/09/10/launching-force-against.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Getting a kid to do a lesson usually involves negotiation. Getting a kid to make a game mostly involves getting out of the way.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-cooper-academy.webp" /><media:content medium="image" url="http://localhost:4004/images/featured-cooper-academy.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Launching Force Against</title><link href="http://localhost:4004/2026/09/10/launching-force-against.html" rel="alternate" type="text/html" title="Launching Force Against" /><published>2026-09-10T00:00:00-04:00</published><updated>2026-09-10T00:00:00-04:00</updated><id>http://localhost:4004/2026/09/10/launching-force-against</id><content type="html" xml:base="http://localhost:4004/2026/09/10/launching-force-against.html"><![CDATA[<div>
   <p>
     I launched a site today. It started as a domain I was still paying for and not using.
   </p>
@@ -173,7 +356,7 @@
     go to <a href="https://www.forceagainst.com/">forceagainst.com</a> and look up whatever you are
     actually fighting for.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[I launched a site today. It started as a domain I was still paying for and not using.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-force-against.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-force-against.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Luck Is Random. Your Exposure to It Isn’t.</title><link href="https://headzoo.github.io/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html" rel="alternate" type="text/html" title="Luck Is Random. Your Exposure to It Isn’t." /><published>2026-08-17T00:00:00-04:00</published><updated>2026-08-17T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/17/luck-is-random-your-exposure-to-it-isnt</id><content type="html" xml:base="https://headzoo.github.io/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[I launched a site today. It started as a domain I was still paying for and not using.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-force-against.png" /><media:content medium="image" url="http://localhost:4004/images/featured-force-against.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Luck Is Random. Your Exposure to It Isn’t.</title><link href="http://localhost:4004/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html" rel="alternate" type="text/html" title="Luck Is Random. Your Exposure to It Isn’t." /><published>2026-08-17T00:00:00-04:00</published><updated>2026-08-17T00:00:00-04:00</updated><id>http://localhost:4004/2026/08/17/luck-is-random-your-exposure-to-it-isnt</id><content type="html" xml:base="http://localhost:4004/2026/08/17/luck-is-random-your-exposure-to-it-isnt.html"><![CDATA[<div>
   <p>
     Two programmers go to the same conference.
   </p>
@@ -375,7 +558,7 @@
   <p>
     You cannot make the dice roll a six. But sitting farther away from the table is a strange strategy.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Two programmers go to the same conference.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-luck-exposure.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-luck-exposure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Most Valuable Skill in Software Development</title><link href="https://headzoo.github.io/2026/08/09/most-valuable-skill-in-software-development.html" rel="alternate" type="text/html" title="The Most Valuable Skill in Software Development" /><published>2026-08-09T00:00:00-04:00</published><updated>2026-08-09T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/09/most-valuable-skill-in-software-development</id><content type="html" xml:base="https://headzoo.github.io/2026/08/09/most-valuable-skill-in-software-development.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Two programmers go to the same conference.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-luck-exposure.png" /><media:content medium="image" url="http://localhost:4004/images/featured-luck-exposure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Most Valuable Skill in Software Development</title><link href="http://localhost:4004/2026/08/09/most-valuable-skill-in-software-development.html" rel="alternate" type="text/html" title="The Most Valuable Skill in Software Development" /><published>2026-08-09T00:00:00-04:00</published><updated>2026-08-09T00:00:00-04:00</updated><id>http://localhost:4004/2026/08/09/most-valuable-skill-in-software-development</id><content type="html" xml:base="http://localhost:4004/2026/08/09/most-valuable-skill-in-software-development.html"><![CDATA[<div>
   <p>
     The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI
     prompting, or whatever tool is currently being called "the future" by someone with a newsletter
@@ -608,7 +791,7 @@
     The developers who last are rarely the ones who knew the most about yesterday's tools. They are
     the ones who can become a beginner without staying one for very long.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI prompting, or whatever tool is currently being called "the future" by someone with a newsletter and a suspiciously clean demo app.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-most-valuable-skill-in-software.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-most-valuable-skill-in-software.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI and the Rebound Effect</title><link href="https://headzoo.github.io/2026/08/08/ai-and-the-rebound-effect.html" rel="alternate" type="text/html" title="AI and the Rebound Effect" /><published>2026-08-08T00:00:00-04:00</published><updated>2026-08-08T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/08/ai-and-the-rebound-effect</id><content type="html" xml:base="https://headzoo.github.io/2026/08/08/ai-and-the-rebound-effect.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[The most valuable skill in software development is not React, Rust, Kubernetes, TypeScript, AI prompting, or whatever tool is currently being called "the future" by someone with a newsletter and a suspiciously clean demo app.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-most-valuable-skill-in-software.png" /><media:content medium="image" url="http://localhost:4004/images/featured-most-valuable-skill-in-software.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI and the Rebound Effect</title><link href="http://localhost:4004/2026/08/08/ai-and-the-rebound-effect.html" rel="alternate" type="text/html" title="AI and the Rebound Effect" /><published>2026-08-08T00:00:00-04:00</published><updated>2026-08-08T00:00:00-04:00</updated><id>http://localhost:4004/2026/08/08/ai-and-the-rebound-effect</id><content type="html" xml:base="http://localhost:4004/2026/08/08/ai-and-the-rebound-effect.html"><![CDATA[<div>
   <p>
     Apparently AI was supposed to make developers work less.
   </p>
@@ -799,7 +982,7 @@
   <p>
     The trick is deciding when not to.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Apparently AI was supposed to make developers work less.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-ai-rebound-effect.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-ai-rebound-effect.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HarborClient Updates #2</title><link href="https://headzoo.github.io/2026/08/02/harborclient-updates-2.html" rel="alternate" type="text/html" title="HarborClient Updates #2" /><published>2026-08-02T00:00:00-04:00</published><updated>2026-08-02T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/08/02/harborclient-updates-2</id><content type="html" xml:base="https://headzoo.github.io/2026/08/02/harborclient-updates-2.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Apparently AI was supposed to make developers work less.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-ai-rebound-effect.png" /><media:content medium="image" url="http://localhost:4004/images/featured-ai-rebound-effect.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HarborClient Updates #2</title><link href="http://localhost:4004/2026/08/02/harborclient-updates-2.html" rel="alternate" type="text/html" title="HarborClient Updates #2" /><published>2026-08-02T00:00:00-04:00</published><updated>2026-08-02T00:00:00-04:00</updated><id>http://localhost:4004/2026/08/02/harborclient-updates-2</id><content type="html" xml:base="http://localhost:4004/2026/08/02/harborclient-updates-2.html"><![CDATA[<div>
   <p>
     Busy at work on HarborClient again... here are some of the latest features.
   </p>
@@ -878,7 +1061,7 @@
     <a href="https://harborclient.com/live-servers" title="">live servers</a>; more write-ups are on the
     <a href="https://harborclient-blog.com" title="">HarborClient blog</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Busy at work on HarborClient again... here are some of the latest features.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-live-servers.jpg" /><media:content medium="image" url="https://headzoo.github.io/images/featured-live-servers.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Introducing HarborClient 2.0</title><link href="https://headzoo.github.io/2026/07/05/introducing-harborclient-2-0.html" rel="alternate" type="text/html" title="Introducing HarborClient 2.0" /><published>2026-07-05T00:00:00-04:00</published><updated>2026-07-05T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/07/05/introducing-harborclient-2-0</id><content type="html" xml:base="https://headzoo.github.io/2026/07/05/introducing-harborclient-2-0.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Busy at work on HarborClient again... here are some of the latest features.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-live-servers.jpg" /><media:content medium="image" url="http://localhost:4004/images/featured-live-servers.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Introducing HarborClient 2.0</title><link href="http://localhost:4004/2026/07/05/introducing-harborclient-2-0.html" rel="alternate" type="text/html" title="Introducing HarborClient 2.0" /><published>2026-07-05T00:00:00-04:00</published><updated>2026-07-05T00:00:00-04:00</updated><id>http://localhost:4004/2026/07/05/introducing-harborclient-2-0</id><content type="html" xml:base="http://localhost:4004/2026/07/05/introducing-harborclient-2-0.html"><![CDATA[<div>
   <p>
     <a href="https://harborclient.com" title="">HarborClient</a> 2.0 is out. The release marks a
     maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace,
@@ -1003,7 +1186,7 @@
     add it to the marketplace catalog. Documentation lives at
     <a href="https://harborclient.com/" title="">harborclient.com</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-harborclient-2-0.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Writing a HarborClient Plugin</title><link href="https://headzoo.github.io/2026/06/25/writing-a-harborclient-plugin.html" rel="alternate" type="text/html" title="Writing a HarborClient Plugin" /><published>2026-06-25T00:00:00-04:00</published><updated>2026-06-25T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/06/25/writing-a-harborclient-plugin</id><content type="html" xml:base="https://headzoo.github.io/2026/06/25/writing-a-harborclient-plugin.html"><![CDATA[<div>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-harborclient-2-0.png" /><media:content medium="image" url="http://localhost:4004/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Writing a HarborClient Plugin</title><link href="http://localhost:4004/2026/06/25/writing-a-harborclient-plugin.html" rel="alternate" type="text/html" title="Writing a HarborClient Plugin" /><published>2026-06-25T00:00:00-04:00</published><updated>2026-06-25T00:00:00-04:00</updated><id>http://localhost:4004/2026/06/25/writing-a-harborclient-plugin</id><content type="html" xml:base="http://localhost:4004/2026/06/25/writing-a-harborclient-plugin.html"><![CDATA[<div>
   <p>
     <a href="https://harborclient.com" title="">HarborClient</a> ships with a plugin
     system that lets you extend the desktop HTTP client with installable packages. Plugins can add
@@ -1263,298 +1446,4 @@ zip -r request-logger.hcp manifest.json README.md dist</code></pre>
     For the full reference — manifest fields, permissions, IPC, storage, and packaging — see the
     <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient ships with a plugin system that lets you extend the desktop HTTP client with installable packages. Plugins can add settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a .hcp file (a normal ZIP archive with a HarborClient-specific extension).]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-harborclient-plugin.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-harborclient-plugin.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Git Belongs in More Developer Tools</title><link href="https://headzoo.github.io/2026/06/23/git-belongs-in-more-developer-tools.html" rel="alternate" type="text/html" title="Git Belongs in More Developer Tools" /><published>2026-06-23T00:00:00-04:00</published><updated>2026-06-23T00:00:00-04:00</updated><id>https://headzoo.github.io/2026/06/23/git-belongs-in-more-developer-tools</id><content type="html" xml:base="https://headzoo.github.io/2026/06/23/git-belongs-in-more-developer-tools.html"><![CDATA[<div>
-  <p>
-    Developers already have a collaboration system that works.
-  </p>
-
-  <p>
-    It is called git.
-  </p>
-
-  <p>
-    That sounds obvious, but a surprising number of developer tools still behave like git does not
-    exist. They store important project data in private clouds, opaque workspaces, proprietary
-    databases, or giant export files that nobody wants to diff. Then they bolt on “team sharing” later
-    as a paid feature, usually with invites, roles, seats, syncing, workspaces, and some new mental
-    model developers have to learn.
-  </p>
-
-  <p>
-    But developers already know how to collaborate.
-  </p>
-
-  <p>
-    We branch. We commit. We review. We merge. We revert. We blame. We tag releases. We keep history.
-    We argue in pull requests. We use the same workflow for application code, infrastructure,
-    documentation, migrations, tests, CI configuration, and deployment scripts.
-  </p>
-
-  <p>
-    So why not more of our tools?
-  </p>
-
-  <p><strong>Project Data Is Still Source Code</strong></p>
-
-  <p>
-    A lot of developer tooling produces data that is not technically “code,” but still behaves like
-    source.
-  </p>
-
-  <p>
-    API collections are a good example. They describe real parts of a system: endpoints, headers,
-    authentication, examples, request bodies, environments, scripts, and workflows. That information
-    changes as the application changes. It has history. It has ownership. It benefits from review.
-  </p>
-
-  <p>
-    The same is true for database schemas, OpenAPI definitions, deployment configs, seed data, mocks,
-    test cases, local development settings, and automation rules.
-  </p>
-
-  <p>
-    When those things live outside git, they become harder to trust.
-  </p>
-
-  <p>
-    You end up asking questions like:
-  </p>
-
-  <ul>
-    <li>Who changed this?</li>
-    <li>When did it change?</li>
-    <li>Why did it change?</li>
-    <li>Can I compare this to production?</li>
-    <li>Can I roll it back?</li>
-    <li>Can I review it before the team starts depending on it?</li>
-  </ul>
-
-  <p>
-    Git already answers those questions.
-  </p>
-
-  <p><strong>Export Files Are Not a Workflow</strong></p>
-
-  <p>
-    A common workaround is export/import.
-  </p>
-
-  <p>
-    Export the thing. Commit the exported file. Tell your teammate to import it. Hope they do not
-    overwrite their local copy. Hope the next export does not reorder everything and create a useless
-    diff. Hope nobody forgets which copy is the current one.
-  </p>
-
-  <p>
-    That is better than nothing, but it is not a real workflow. It is a side channel.
-  </p>
-
-  <p>
-    Export/import works fine for snapshots. It does not work well for living project data.
-  </p>
-
-  <p>
-    A real workflow should let the tool write structured files as you work. Changes should be
-    reviewable. Small edits should produce small diffs. Teams should be able to branch, commit, pull,
-    push, and merge without treating the developer tool as a separate universe.
-  </p>
-
-  <p>
-    That is the key distinction: git should not be an afterthought. It should be part of the tool’s
-    storage model.
-  </p>
-
-  <p><strong>Developers Do Not Need Another Collaboration Model</strong></p>
-
-  <p>
-    A lot of modern tools try to own collaboration.
-  </p>
-
-  <p>
-    They create accounts. They create teams. They create workspaces. They create invite flows. They
-    create permissions. They create billing tiers. They create a cloud sync layer. Then they ask
-    developers to move their project knowledge into that system.
-  </p>
-
-  <p>
-    Sometimes that makes sense. Real-time collaboration is useful. Hosted services are useful. A
-    shared cloud backend can be the right answer.
-  </p>
-
-  <p>
-    But it should not be the only answer.
-  </p>
-
-  <p>
-    For many teams, the repository is already the source of truth. Access control already exists there.
-    Review already exists there. History already exists there. CI already exists there. If the data
-    belongs to the project, putting it in the project repository is usually the least surprising thing
-    to do.
-  </p>
-
-  <p>
-    That does not mean every tool needs to become a git client. It means more tools should respect git
-    as a first-class place where developers keep important work.
-  </p>
-
-  <p><strong>Good Git Integration Is More Than “Save as JSON”</strong></p>
-
-  <p>
-    There is a lazy version of git support: dump one huge JSON file into a folder and call it a day.
-  </p>
-
-  <p>
-    That is not good enough.
-  </p>
-
-  <p>
-    If every change rewrites a giant blob, diffs become noisy. Merge conflicts become painful. Code
-    review becomes nearly useless. Developers technically have the data in git, but they do not get
-    the full benefit of git.
-  </p>
-
-  <p>
-    Good git-backed tooling should produce files that are meant to be read, reviewed, and merged.
-  </p>
-
-  <p>
-    That means:
-  </p>
-
-  <ul>
-    <li>stable formatting</li>
-    <li>predictable file names</li>
-    <li>small files for small units of work</li>
-    <li>local-only secrets kept out of commits</li>
-    <li>shared configuration separated from private overrides</li>
-    <li>sensible conflict behavior</li>
-    <li>no pointless churn when nothing meaningful changed</li>
-  </ul>
-
-  <p>
-    The goal is not just to store data in a repository. The goal is to make the repository useful.
-  </p>
-
-  <p><strong>HarborClient Now Supports Git</strong></p>
-
-  <p>
-    This is one reason I like the direction HarborClient is taking.
-  </p>
-
-  <p>
-    HarborClient now supports git-backed collections, which means requests, environments, and
-    collection metadata can live as files in a repository instead of being trapped inside an app
-    database or passed around as exports. Git is treated as a first-class database provider alongside
-    options like SQLite, MySQL, PostgreSQL, and Firestore. Collections are written to disk as
-    structured JSON while you work. Each saved request gets its own file, which keeps diffs smaller
-    and merge conflicts more localized. HarborClient also includes source control features in the app,
-    including change indicators, commit, pull, push, and live reload after changes on disk. You can
-    read the announcement here:
-    <a href="https://harborclient-blog.com/2026/06/23/harborclient-adds-git-support/" title="">HarborClient adds git
-      support</a>.
-  </p>
-
-  <p>
-    That is the right idea.
-  </p>
-
-  <p>
-    An API client should not force teams to choose between using the app and using their existing
-    development workflow. If a team already reviews API changes in GitHub or GitLab, the API client
-    should fit that process. If collections belong next to the app code, they should be able to live
-    there. If someone wants to branch and experiment with a new endpoint design, that should feel
-    natural.
-  </p>
-
-  <p>
-    Git support makes API collections feel less like app state and more like project assets.
-  </p>
-
-  <p><strong>Local-First Still Matters</strong></p>
-
-  <p>
-    Another benefit of git-backed tooling is that it reinforces local ownership.
-  </p>
-
-  <p>
-    There is a big difference between “your work is stored in our cloud account” and “your work is
-    stored in your repository.”
-  </p>
-
-  <p>
-    Cloud services can be convenient, but developer tools should be careful about making the cloud
-    mandatory. Not every team wants another account system. Not every project can put internal API
-    details into a third-party workspace. Not every solo developer wants their workflow tied to a
-    subscription.
-  </p>
-
-  <p>
-    Git is boring in the best possible way. It is portable. It is inspectable. It does not require a
-    specific vendor. It works with GitHub, GitLab, Bitbucket, self-hosted servers, local repositories,
-    and plain old folders.
-  </p>
-
-  <p>
-    That kind of boring infrastructure is exactly what developer tools should lean on more often.
-  </p>
-
-  <p><strong>Git Makes Tools More Honest</strong></p>
-
-  <p>
-    When a tool stores its data in git, it has to be more honest about what it is doing.
-  </p>
-
-  <p>
-    The files are visible. The changes are visible. The structure is visible. Developers can inspect
-    the output, script against it, back it up, review it, and move it somewhere else.
-  </p>
-
-  <p>
-    That reduces lock-in.
-  </p>
-
-  <p>
-    It also raises the quality bar. A tool that writes unreadable garbage to disk is going to get
-    judged for it. A tool that rewrites everything on every save is going to annoy people immediately.
-    A tool that leaks secrets into committed files is going to lose trust.
-  </p>
-
-  <p>
-    That pressure is healthy.
-  </p>
-
-  <p>
-    Developer tools should not be magical boxes. They should be reliable layers on top of workflows
-    developers already understand.
-  </p>
-
-  <p><strong>More Tools Should Work This Way</strong></p>
-
-  <p>
-    Git does not belong everywhere. Some data is too large, too noisy, too temporary, or too
-    collaborative in real time for git to be the right storage layer.
-  </p>
-
-  <p>
-    But a lot more developer data belongs in git than currently does.
-  </p>
-
-  <p>
-    API collections belong in git. Environment templates belong in git. Mocks belong in git. Test
-    scenarios belong in git. Tool configuration belongs in git. Anything that describes how a project
-    works, how it is tested, how it is deployed, or how developers interact with it should at least
-    have a clean path into source control.
-  </p>
-
-  <p>
-    The best developer tools do not ask you to abandon your workflow.
-  </p>
-
-  <p>
-    They meet you where the work already happens.
-  </p>
-
-  <p>
-    And for developers, a lot of that work still happens in git.
-  </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Developers already have a collaboration system that works.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://headzoo.github.io/images/featured-git.png" /><media:content medium="image" url="https://headzoo.github.io/images/featured-git.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient ships with a plugin system that lets you extend the desktop HTTP client with installable packages. Plugins can add settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a .hcp file (a normal ZIP archive with a HarborClient-specific extension).]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4004/images/featured-harborclient-plugin.png" /><media:content medium="image" url="http://localhost:4004/images/featured-harborclient-plugin.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
