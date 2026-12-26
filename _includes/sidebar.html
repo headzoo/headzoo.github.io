@@ -1,22 +1,9 @@
 <div class="sidebar">
   <div class="entry-widget">
-    <h5 class="widget-title">About<i class="icon fa fa-user fa-"></i></h5>
+    <h5 class="widget-title"><a href="{{ '/about.html' | relative_url }}">About</a><i class="icon fa fa-user fa-"></i></h5>
 
     <div class="widget-inner">
-      <p>Hi, I'm Sean. A funkadelic coding monk chasing engineering nirvana. Software developer,
-        systems builder, full-time geek, and former U.S. Marine.</p>
-
-      <p>I've spent more than 20 years building software across the stack, from interfaces and APIs
-        to distributed systems, cloud infrastructure, and developer tools. I like taking complicated
-        problems apart, figuring out how the pieces really work, and putting them back together into
-        something simpler.</p>
-
-      <p>These days I work mostly with TypeScript, Go, React, cloud infrastructure, and AI, with a
-        particular interest in developer tooling, automation, and the rapidly changing ways we build
-        software.</p>
-
-      <p>I build things, break things, learn why they broke, and occasionally write about what I
-        learned.</p>
+      {% include about-profile.html %}
     </div>
   </div>
 

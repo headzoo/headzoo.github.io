@@ -585,6 +585,53 @@ pre .hljs {
   margin-bottom: 2rem;
 }
 
+.site-header > .container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.site-header > .container::before,
+.site-header > .container::after {
+  display: none;
+}
+
+.site-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 180px;
+}
+
+.site-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.site-logo:focus-visible {
+  outline: 2px solid #73b0cf;
+  outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  .site-header > .container {
+    gap: 8px 12px;
+  }
+
+  .site-logo {
+    width: 120px;
+  }
+
+  .site-header .nav {
+    gap: 0;
+  }
+
+  .site-header .nav > li > a {
+    padding: 10px 8px;
+  }
+}
+
 .nav {
   margin: 0;
   padding: 0;
@@ -593,18 +640,65 @@ pre .hljs {
   gap: 1rem;
 }
 
-.nav a {
-  color: #fff;
+.site-header .nav a {
+  color: #fff3df;
+  font-family: 'Arial Black', 'DejaVu Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: -0.6px;
+  line-height: 1.2;
   text-decoration: none;
 }
 
-.nav a:hover {
-  background-color: #364c56 !important;
+.site-header .nav a:hover,
+.site-header .nav a:focus-visible {
+  color: #fff;
+  background-color: #364c56;
 }
 
-.nav a[aria-current='page'] {
-  font-weight: 700;
+.site-header .nav a:focus-visible {
+  outline: 2px solid #73b0cf;
+  outline-offset: 2px;
+}
+
+.site-header .nav a[aria-current='page'] {
   text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.about-portrait {
+  display: block;
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 20px;
+  border-radius: 8px;
+}
+
+.sidebar .about-portrait {
+  float: left;
+  width: 96px;
+  margin: 0 14px 8px 0;
+}
+
+.about-page .about-portrait {
+  width: 240px;
+}
+
+.widget-title a {
+  color: inherit;
+}
+
+.widget-title a:hover,
+.widget-title a:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .site-header .nav a {
+    font-size: 18px;
+    letter-spacing: -0.4px;
+  }
 }
 
 .skip-link {
