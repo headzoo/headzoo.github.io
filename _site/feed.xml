@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4008/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4008/" rel="alternate" type="text/html" /><updated>2026-12-25T19:20:28-05:00</updated><id>http://localhost:4008/feed.xml</id><title type="html">headzoo</title><entry><title type="html">How I Ended Up Building Splat Labs</title><link href="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html" rel="alternate" type="text/html" title="How I Ended Up Building Splat Labs" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs</id><content type="html" xml:base="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html"><![CDATA[<div>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4008/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4008/" rel="alternate" type="text/html" /><updated>2026-12-25T19:40:20-05:00</updated><id>http://localhost:4008/feed.xml</id><title type="html">headzoo</title><entry><title type="html">How I Ended Up Building Splat Labs</title><link href="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html" rel="alternate" type="text/html" title="How I Ended Up Building Splat Labs" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs</id><content type="html" xml:base="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html"><![CDATA[<div>
   <p>
     I kept seeing people on X building games with their kids using AI. A parent would post something
     they had made with their son, and what caught my attention was how much fun they were having.
@@ -11,6 +11,8 @@
     before anything interesting happened. AI was moving the interesting part close enough that they
     could actually get to it together.
   </p>
+
+  <!--more-->
 
   <p>
     I liked that. It made me wonder what would happen if you built the whole experience around kids.
@@ -194,6 +196,8 @@
     exactly how it should start.
   </p>
 
+  <!--more-->
+
   <p>
     Then you put a slime in your level, and it walks back and forth, and you think: it should chase
     me. And it should yell for its friends. No settings menu has a check box for every idea like
@@ -285,6 +289,8 @@
     to start.
   </p>
 
+  <!--more-->
+
   <p>
     The real difference is where the motivation comes from. A kid who wants a slime to chase the hero
     has to learn how to tell it to. The lesson is just the thing standing between them and the game
@@ -337,6 +343,8 @@
     in a group chat for three weeks and then dies.
   </p>
 
+  <!--more-->
+
   <p>
     Most of the internet is pretty good at making you angry and pretty bad at telling you what to do
     next. Force Against is meant to be the other way around. Credible organizations. Active efforts.
@@ -377,6 +385,8 @@
     conversation had to happen, and the company had to need exactly that kind of person. But the opportunity could
     only appear because the second programmer kept creating places for chance to bump into them.
   </p>
+
+  <!--more-->
 
   <p>
     That is the useful version of "make your own luck." Not the mystical version. Not manifestation. Not "the
@@ -573,6 +583,8 @@
     Yeah, that sounds like motivational poster advice. Put it under a photo of a mountain and it
     immediately gets worse.
   </p>
+
+  <!--more-->
 
   <p>
     <img src="/images/motivational-poster-learning-fast.png"
@@ -806,6 +818,8 @@
     That is not what happened.
   </p>
 
+  <!--more-->
+
   <p>
     A lot of developers are working more with AI, not less. Not because AI is useless. The problem is
     almost the opposite. AI is useful enough that it makes more work feel worth doing.
@@ -987,6 +1001,8 @@
     Busy at work on HarborClient again... here are some of the latest features.
   </p>
 
+  <!--more-->
+
   <p><strong>Workflows</strong></p>
 
   <p>
@@ -1069,6 +1085,8 @@
     all while keeping the same promise: your collections stay on your machine or storage you control,
     with no accounts, subscriptions, or required cloud sync.
   </p>
+
+  <!--more-->
 
   <p>
     If you are new to HarborClient, start with my earlier post on
@@ -1202,6 +1220,8 @@
     that writes every outbound HTTP request and response to the terminal as a JSON object — one line per
     event, ready to pipe into <code>jq</code> or any log aggregator.
   </p>
+
+  <!--more-->
 
   <p>
     Plugins are long-lived extensions. That is different from

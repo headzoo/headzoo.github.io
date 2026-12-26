@@ -152,6 +152,9 @@ article a:hover {
   height: auto;
   display: block;
 }
+.widget-promo-logo {
+  padding: 20px 15px 0;
+}
 .widget-promo .widget-inner {
   padding-top: 15px;
 }

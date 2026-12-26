@@ -20,7 +20,22 @@ permalink: /index.html
     </div>
     {% endif %}
 
-    <div class="post-content">{{ post.content }}</div>
+    {% comment %}
+      Show everything above the <!--more--> marker. Post bodies are wrapped in a <div> that the
+      marker sits inside of, so the opening tag is dropped to keep the HTML balanced. Posts without
+      a marker fall back to a plain text summary.
+    {% endcomment %}
+    <div class="post-content">
+      {% if post.content contains '<!--more-->' %}
+      {{ post.content | split: '<!--more-->' | first | remove_first: '<div>' }}
+      {% else %}
+      <p>{{ post.content | strip_html | normalize_whitespace | truncatewords: 60 }}</p>
+      {% endif %}
+    </div>
+
+    <div class="entry-more">
+      <a class="btn-common btn-more" href="{{ post.url | relative_url }}">Read more<span class="sr-only">: {{ post.title }}</span></a>
+    </div>
   </div>
 </article>
 {% endfor %}

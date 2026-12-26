@@ -16,6 +16,10 @@ jekyll serve
 ```
 Then open http://127.0.0.1:4000
 
+## Homepage previews
+Put `<!--more-->` on its own line between two top-level blocks of a post. The homepage shows everything
+above it, followed by a "Read more" link. Posts without the marker show their first 60 words instead.
+
 ## Deploy to GitHub Pages
 - Push this directory to your `headzoo.github.io` repo
 - In Settings → Pages, choose "Deploy from a branch", branch `main`, folder `/ (root)`
