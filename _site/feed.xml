@@ -1,4 +1,296 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4008/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4008/" rel="alternate" type="text/html" /><updated>2026-12-25T19:40:20-05:00</updated><id>http://localhost:4008/feed.xml</id><title type="html">headzoo</title><entry><title type="html">How I Ended Up Building Splat Labs</title><link href="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html" rel="alternate" type="text/html" title="How I Ended Up Building Splat Labs" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs</id><content type="html" xml:base="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html"><![CDATA[<div>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4008/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4008/" rel="alternate" type="text/html" /><updated>2026-12-27T14:45:57-05:00</updated><id>http://localhost:4008/feed.xml</id><title type="html">headzoo</title><entry><title type="html">What I Learned Writing a Scripting Language for Kids</title><link href="http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids.html" rel="alternate" type="text/html" title="What I Learned Writing a Scripting Language for Kids" /><published>2026-12-26T00:00:00-05:00</published><updated>2026-12-26T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids</id><content type="html" xml:base="http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids.html"><![CDATA[<div>
+  <p>
+    Every behavior I added to <a href="https://splatlabs.games/">Splat Labs</a> came with the same
+    problem: I was still the person deciding what the characters could do.
+  </p>
+
+  <p>
+    Splat Labs is a game builder for kids. Drop an enemy into a level, and you could tell it to
+    patrol, chase the hero, or stand guard. Useful options. But suppose you wanted it to chase
+    the hero, get scared when hit, and run away yelling something embarrassing. That meant
+    another behavior for me to build. Then another. Eventually the settings window would need
+    its own search engine.
+  </p>
+
+  <p>
+    There was no way to anticipate every idea. It made more sense to let kids describe their own
+    behavior. That became <a href="https://splatscript.com/">Splat Script</a>, which first appeared
+    in the project in November. Building it taught me how many decisions hide behind the words
+    "easy to use."
+  </p>
+
+  <!--more-->
+
+  <h2>Give them something to change</h2>
+
+  <p>
+    The existing behaviors became scripts. Open a chasing enemy's script, and you could see what
+    made it chase. You started with something that already worked.
+  </p>
+
+  <p>Adding a little personality could look like this:</p>
+
+  <pre><code class="language-splatscript">when I see the {Hero}
+  say "Boo!"
+  chase the {Hero}</code></pre>
+
+  <p>
+    "I" is the character you're editing. Change what it says, press Play, and watch it happen.
+    The first experiment can be small enough to understand without knowing everything around it.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)"
+        srcset="/images/splat-script-boo-playground-still.webp">
+      <img src="/images/splat-script-boo-playground.webp"
+        alt="In the Splat Labs playground, a slime says Boo! and chases Cooper as he moves around."
+        width="704" height="514" loading="lazy"
+        style="display: block; width: 100%; max-width: 704px; height: auto; margin: 0 auto">
+    </picture>
+    <figcaption>
+      Those three lines running in the <a href="https://splatlabs.games/playgrounds">Script Playground</a>.
+      <a href="/images/splat-script-boo-playground.gif">View as GIF</a>.
+    </figcaption>
+  </figure>
+
+  <p>
+    That became an important design choice. A blank editor asks you to know where to begin.
+    A working example gives you something to be curious about. What happens if I change this?
+    What if I put that line first?
+  </p>
+
+  <h2>Plain English still needs rules</h2>
+
+  <p>
+    I wanted instructions that sounded like something you might actually say. "When I get hit"
+    is a reasonable starting point for telling a monster how to behave.
+  </p>
+
+  <pre><code class="language-splatscript">when I get hit
+  say "I meant to do that!"
+  run away 3 blocks</code></pre>
+
+  <p>
+    Give an enemy enough health to survive a hit, and this rule lets it answer back and retreat.
+    Add it to the chasing script above, and getting hit gives the monster a sudden change of plans.
+  </p>
+
+  <p>
+    But English is flexible in ways that become annoying when a computer has to decide exactly
+    what you mean. Supporting more ways to say something also creates more ways for those
+    phrases to collide.
+  </p>
+
+  <p>
+    One example was comparing numbers. Splat Script accepted wording like "is 3 or less."
+    Perfectly ordinary English. Except <code>or</code> also joined conditions, so the language
+    needed special handling to decide which job it was doing. I standardized that comparison
+    on "is at most 3."
+  </p>
+
+  <pre><code class="language-splatscript">my @warnings is 0
+
+when I see the {Hero}
+  @warnings goes up by 1
+  if @warnings is at most 3
+    say "Keep your distance!"
+  else
+    chase the {Hero}
+  end</code></pre>
+
+  <p>
+    Here the monster remembers how many times it has spotted the hero. The first three times,
+    it gives a warning. Leave its sight and come back a fourth time, and it starts chasing.
+    <code>@warnings</code> is just a name for the number it remembers; <code>my</code> keeps that
+    number local to this monster.
+  </p>
+
+  <p>
+    That seems like a tiny change until you're making dozens of them. Each exception is another
+    thing to explain, support, and remember. A language can sound friendly one sentence at a
+    time and still feel inconsistent when you put the sentences together. I kept having to
+    step back and look at the patterns I was asking someone to learn.
+  </p>
+
+  <h2>And I hated the language</h2>
+
+  <p>
+    There was a point when I stopped enjoying writing Splat Script. A programming language that
+    is too much like natural language can be harder to remember than one with strict syntax rules.
+    I kept asking myself whether it was <code>@var is greater than</code>, <code>@var is over</code>,
+    or <code>@var is more than</code>. They all sounded reasonable. That was the problem.
+  </p>
+
+  <p>
+    I tried to like it. Maybe I was just old fashioned, stuck in my ways after nearly 40 years of
+    writing code. Maybe a language that sounded like ordinary conversation was easier for everyone
+    else and I needed to catch up.
+  </p>
+
+  <p>
+    But no. Programming languages need hard and fast rules. People can use context and intention
+    to understand three ways of saying the same thing; a language has to remember which one it
+    means. Once I admitted that, symbols started to feel less like a barrier and more like a relief.
+  </p>
+
+  <p>
+    The updated version of that example is much easier to recognize at a glance:
+  </p>
+
+  <pre><code class="language-splatscript">my @warnings = 0
+
+when I see the {Hero}
+  @warnings = @warnings + 1
+  if @warnings == 3
+    say "Keep your distance!"
+  else
+    chase the {Hero}
+  end</code></pre>
+
+  <h2>Be helpful without making things up</h2>
+
+  <p>
+    I also wanted mistakes to feel recoverable. Capitalization shouldn't derail an experiment.
+    If someone types <code>chse</code> and only <code>chase</code> fits, the editor can explain
+    how it read the word and offer a correction.
+  </p>
+
+  <pre><code class="language-splatscript">when I see the {Hero}
+  chse the {Hero}</code></pre>
+
+  <p>
+    That missing <code>a</code> is deliberate. The editor reads it as <code>chase</code>, marks
+    the slip with a yellow note, and offers to fix the spelling. You can keep experimenting
+    while seeing exactly what it understood.
+  </p>
+
+  <p>
+    The difficult part is deciding when to stop helping. If two meanings are possible, guessing
+    can make the game do something the child never intended. Now they're debugging a decision
+    the editor made for them.
+  </p>
+
+  <p>
+    An audit turned up a particularly bad contradiction: some lines marked as errors could still
+    run. The editor said one thing, and the game did another. I fixed that in November, but it
+    was a useful reminder that friendly wording doesn't make feedback trustworthy.
+  </p>
+
+  <p>
+    Someone learning to program is trying to connect what they wrote with what happened. The
+    tools have to help them make that connection. Clear explanations matter, but so does keeping
+    the promise behind them. If the editor says it can't understand an instruction, quietly
+    running it anyway is a fairly unhelpful plot twist.
+  </p>
+
+  <h2>Typing is only one way in</h2>
+
+  <p>
+    I added a blocks-style editor too. You can assemble instructions visually or write them as
+    text. Both views edit the same script, so choosing blocks doesn't mean choosing a separate
+    language with different rules.
+  </p>
+
+  <p>For a Platformer character, a little demonstration can be this short:</p>
+
+  <pre><code class="language-splatscript">when I start
+  say "Watch this."
+  jump up 2 blocks
+  wait 1 second
+  say "Your turn!"</code></pre>
+
+  <p>
+    In Blocks view, those instructions are pieces you can move around. Put the wait before the
+    jump instead, and you've changed the timing using the same words and the same game.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <a href="/images/splat-script-blocks-editor.webp" aria-label="View full-size screenshot">
+      <img src="/images/splat-script-blocks-editor.webp"
+        alt="The Splat Script blocks editor showing the Watch this example as connected trigger, speech, jump, and wait blocks beside a Platformer scene."
+        width="2466" height="1270" loading="lazy"
+        style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>The same example in Blocks view. Each instruction is a piece you can rearrange.</figcaption>
+  </figure>
+
+  <p>
+    I like that there doesn't have to be a ceremony where you graduate from one to the other.
+    Use whichever helps you express the idea. The interesting part is making the character do
+    something. How you get the instructions into the editor can be a matter of preference.
+  </p>
+
+  <h2>The playground turned into a teaching tool</h2>
+
+  <p>
+    I built the playground so kids could experiment with scripting outside the full game-building
+    workflow. You shouldn't need to construct a whole level just to find out what a command does.
+    A small scene gives you enough to try an idea, watch it run, and change it.
+  </p>
+
+  <p>
+    That turned out to be useful for something else: writing lessons.
+  </p>
+
+  <p>
+    The playground was a widget, which meant I could put it inside a learning unit. A section
+    about character behavior could contain a real character with a real script. Read the
+    explanation, change the example, and press Play right there. The code didn't have to sit
+    in a screenshot while the reader tried to imagine what it would do.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <a href="/images/splat-script-code-widget.webp" aria-label="View full-size screenshot">
+      <img src="/images/splat-script-code-widget.webp"
+        alt="The Splat Script code widget showing the same five-line script beside a playable Platformer scene with Cooper and a boar, with a Play button underneath."
+        width="2466" height="1270" loading="lazy"
+        style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>The code widget keeps the script, the scene, and the Play button together.</figcaption>
+  </figure>
+
+  <p>
+    That gave me a practical starting point for units and courses in Cooper Academy. The same
+    tool that made casual experimentation easier could support a structured lesson. I increasingly
+    want to help homeschool parents, and having working examples inside the material gives me
+    something useful to build on.
+  </p>
+
+  <p>
+    It also keeps the lesson connected to a reason to care. A loop becomes a way to make a
+    monster repeat its attack. Change the number, and you can see the difference.
+  </p>
+
+  <p>For a Platformer enemy with a shooting or throwing weapon selected in its settings:</p>
+
+  <pre><code class="language-splatscript">when I see the {Hero}
+  repeat 3 times
+    use my weapon
+    wait 1 second
+  end
+  run away 3 blocks</code></pre>
+
+  <p>
+    Fire, pause, repeat. After three shots, retreat. Changing <code>3</code> to <code>5</code>
+    makes a longer attack; changing the wait changes the breathing room between shots. That's
+    enough for a lesson to ask someone to make the enemy easier or harder, then try the result.
+  </p>
+
+  <p>
+    I started with a problem that looked like an expanding settings menu. Working on it pulled
+    me into questions about wording, mistakes, and how much setup should stand between an idea
+    and an experiment.
+  </p>
+
+  <p>
+    There's more to work out. But I like where it has led: kids have a way to change behavior
+    themselves, and I have a way to help them explore it. I've put
+    <a href="/2026/12/25/introducing-splat-script.html">some playable examples
+    in the earlier post</a>. What I'd like most is for someone to use those tools to make
+    something I never would have thought to add to the menu.
+  </p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Building Splat Script taught me about readable code, useful mistakes, and giving kids room to try ideas I could not anticipate.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-splat-script-lessons.webp" /><media:content medium="image" url="http://localhost:4008/images/featured-splat-script-lessons.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">How I Ended Up Building Splat Labs</title><link href="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html" rel="alternate" type="text/html" title="How I Ended Up Building Splat Labs" /><published>2026-12-25T00:00:00-05:00</published><updated>2026-12-25T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs</id><content type="html" xml:base="http://localhost:4008/2026/12/25/how-i-ended-up-building-splat-labs.html"><![CDATA[<div>
   <p>
     I kept seeing people on X building games with their kids using AI. A parent would post something
     they had made with their son, and what caught my attention was how much fun they were having.
@@ -1204,266 +1496,4 @@
     add it to the marketplace catalog. Documentation lives at
     <a href="https://harborclient.com/" title="">harborclient.com</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-harborclient-2-0.png" /><media:content medium="image" url="http://localhost:4008/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Writing a HarborClient Plugin</title><link href="http://localhost:4008/2026/06/25/writing-a-harborclient-plugin.html" rel="alternate" type="text/html" title="Writing a HarborClient Plugin" /><published>2026-06-25T00:00:00-04:00</published><updated>2026-06-25T00:00:00-04:00</updated><id>http://localhost:4008/2026/06/25/writing-a-harborclient-plugin</id><content type="html" xml:base="http://localhost:4008/2026/06/25/writing-a-harborclient-plugin.html"><![CDATA[<div>
-  <p>
-    <a href="https://harborclient.com" title="">HarborClient</a> ships with a plugin
-    system that lets you extend the desktop HTTP client with installable packages. Plugins can add
-    settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a
-    <code>.hcp</code> file (a normal ZIP archive with a HarborClient-specific extension).
-  </p>
-
-  <p>
-    If you have not used HarborClient yet, start with my earlier post on
-    <a href="/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html" title="">HarborClient as a
-      Postman alternative</a>.
-    This tutorial walks through building a small plugin from scratch: a <strong>request logger</strong>
-    that writes every outbound HTTP request and response to the terminal as a JSON object — one line per
-    event, ready to pipe into <code>jq</code> or any log aggregator.
-  </p>
-
-  <!--more-->
-
-  <p>
-    Plugins are long-lived extensions. That is different from
-    <a href="https://harborclient.com/request-scripts" title="">request scripts</a>, which run once per
-    send inside the same SES sandbox. Plugins install through
-    <a href="https://harborclient.com/settings#plugins" title="">Settings → Plugins</a>, declare
-    permissions up front, and stay active until you disable them. Full API reference lives in the
-    <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
-  </p>
-
-  <p><strong>Prerequisites</strong></p>
-
-  <ul>
-    <li>HarborClient <strong>≥ 1.7.0</strong></li>
-    <li><code>pnpm</code>, TypeScript, and esbuild</li>
-    <li><code>@harborclient/sdk</code> as a dev dependency</li>
-  </ul>
-
-  <p><strong>Scaffold the project</strong></p>
-
-  <p>
-    The fastest way to start is the official skeleton. It creates a plugin directory with the expected
-    layout and build scripts:
-  </p>
-
-  <pre><code>npx @harborclient/plugin-skeleton@latest
-cd my-plugin
-pnpm install</code></pre>
-
-  <p>
-    For this tutorial we only need a <strong>main entry</strong> — no React UI — so a minimal layout
-    looks like this:
-  </p>
-
-  <pre><code>request-logger/
-├── manifest.json
-├── package.json
-├── src/
-│   └── main.ts
-└── dist/
-    └── main.js          # produced by esbuild</code></pre>
-
-  <p>
-    Add a <code>package.json</code> with esbuild build targets. HarborClient does not ship a plugin SDK
-    runtime; you bundle everything yourself:
-  </p>
-
-  <pre><code>{
-  "name": "request-logger",
-  "version": "1.0.0",
-  "type": "module",
-  "devDependencies": {
-    "@harborclient/sdk": "^0.4.3",
-    "esbuild": "^0.25.0",
-    "typescript": "^5.0.0"
-  },
-  "scripts": {
-    "build": "esbuild src/main.ts --bundle --outfile=dist/main.js --format=esm --platform=neutral",
-    "dev": "esbuild src/main.ts --bundle --outfile=dist/main.js --format=esm --platform=neutral --watch",
-    "pack": "pnpm build && zip -r ../request-logger.hcp manifest.json README.md dist"
-  }
-}</code></pre>
-
-  <p><strong>manifest.json</strong></p>
-
-  <p>
-    Every plugin needs a manifest at the package root. Ours is main-only: no <code>renderer</code> entry,
-    no <code>contributes</code> block, and a single <code>http</code> permission for send hooks:
-  </p>
-
-  <pre><code>{
-  "id": "com.example.request-logger",
-  "name": "Request Logger",
-  "author": "Acme Inc.",
-  "version": "1.0.0",
-  "engines": { "harborclient": ">=1.7.0" },
-  "main": "dist/main.js",
-  "permissions": ["http"]
-}</code></pre>
-
-  <p>
-    The <code>id</code> is a reverse-DNS identifier that namespaces storage and updates. The
-    <code>main</code> field points at the bundled entry that runs in HarborClient's SES-hardened
-    utilityProcess — the same infrastructure used for request scripts, but with a broader plugin API.
-  </p>
-
-  <p><strong>src/main.ts — JSON logging</strong></p>
-
-  <p>
-    Main entries export an <code>activate(hc)</code> function. Import
-    <code>MainPluginContext</code> from <code>@harborclient/sdk</code>, register HTTP hooks, and
-    push each returned disposable onto <code>hc.subscriptions</code> so the host cleans up automatically
-    when the plugin is disabled.
-  </p>
-
-  <p>
-    The official docs include a
-    <a href="https://harborclient.github.io/sdk/examples/request-logger" title="">request logger example</a>
-    that prints human-readable lines. We will emit structured JSON instead — one object per
-    <code>console.log</code> call, which is easy to parse downstream:
-  </p>
-
-  <pre><code>import type { MainPluginContext } from '@harborclient/sdk';
-
-function logEvent(payload: Record&lt;string, unknown&gt;): void {
-  console.log(JSON.stringify(payload));
-}
-
-export function activate(hc: MainPluginContext): void {
-  hc.subscriptions.push(
-    hc.http.onBeforeSend((request) =&gt; {
-      logEvent({
-        event: 'request',
-        timestamp: new Date().toISOString(),
-        method: request.method,
-        url: request.url,
-        headers: request.headers,
-        ...(request.body ? { body: request.body } : {}),
-      });
-    })
-  );
-
-  hc.subscriptions.push(
-    hc.http.onAfterSend((request, response) =&gt; {
-      logEvent({
-        event: 'response',
-        timestamp: new Date().toISOString(),
-        method: request.method,
-        url: request.url,
-        status: response.status,
-        statusText: response.statusText,
-        headers: response.headers,
-        ...(response.body ? { body: response.body } : {}),
-      });
-    })
-  );
-}</code></pre>
-
-  <p>
-    A few things worth noting:
-  </p>
-
-  <ul>
-    <li>
-      <code>onBeforeSend</code> receives a mutable request snapshot. You can change method, URL, headers,
-      or body before the request goes out. We only read fields here.
-    </li>
-    <li>
-      <code>onAfterSend</code> fires once the response arrives, with both the request that was sent and
-      the serialized response (status, headers, body).
-    </li>
-    <li>
-      The host exposes <code>console</code> inside the utilityProcess sandbox, so output appears in the
-      terminal where you launched HarborClient — not inside the app window.
-    </li>
-    <li>
-      Main-only plugins activate as soon as they are enabled. You do not need to open a settings panel
-      first.
-    </li>
-  </ul>
-
-  <p>
-    After you send a <code>GET https://httpbin.org/get</code> request with the plugin enabled, your
-    terminal might show:
-  </p>
-
-  <pre><code>{"event":"request","timestamp":"2026-06-25T14:32:01.123Z","method":"GET","url":"https://httpbin.org/get","headers":{"Accept":"*/*"}}
-{"event":"response","timestamp":"2026-06-25T14:32:01.891Z","method":"GET","url":"https://httpbin.org/get","status":200,"statusText":"OK","headers":{"content-type":"application/json"},"body":"{\n  \"url\": \"https://httpbin.org/get\"\n}"}</code></pre>
-
-  <p><strong>Build and run</strong></p>
-
-  <p>Bundle the entry, then load the folder into HarborClient for development:</p>
-
-  <pre><code>pnpm build   # one-off build to dist/main.js
-pnpm dev     # rebuild on every save</code></pre>
-
-  <p>The recommended dev loop uses two terminals:</p>
-
-  <ol>
-    <li><strong>Terminal 1</strong> — run <code>pnpm dev</code> in your plugin directory.</li>
-    <li>
-      <strong>Terminal 2</strong> — run HarborClient from a checkout (<code>pnpm dev</code>) or launch an
-      installed build.
-    </li>
-    <li>
-      In the app, open <strong>Settings → Plugins → Load unpacked…</strong> and select your plugin
-      folder.
-    </li>
-    <li>Enable the plugin, send a request, and watch JSON lines appear in Terminal 2.</li>
-  </ol>
-
-  <p>
-    HarborClient watches <code>manifest.json</code> and entry files for unpacked plugins. When you save a
-    rebuild, the host debounces briefly, calls <code>deactivate()</code>, and re-runs
-    <code>activate(hc)</code> — no manual reload required during development.
-  </p>
-
-  <p>
-    For day-to-day work on the same plugin, you can also register the path at startup:
-  </p>
-
-  <pre><code>HARBOR_PLUGINS_DEV=~/projects/request-logger pnpm dev</code></pre>
-
-  <p><strong>Package for distribution</strong></p>
-
-  <p>
-    When you are ready to share the plugin, zip the manifest, README, and <code>dist/</code> output with
-    a <code>.hcp</code> extension:
-  </p>
-
-  <pre><code>pnpm pack
-# or manually:
-zip -r request-logger.hcp manifest.json README.md dist</code></pre>
-
-  <p>
-    Install the <code>.hcp</code> file from <strong>Settings → Plugins</strong>. HarborClient unpacks it
-    under your application data directory, validates the manifest, and shows the requested permissions
-    before enabling.
-  </p>
-
-  <p><strong>Built-in logging vs. a plugin</strong></p>
-
-  <p>
-    HarborClient also supports verbose request logging via <code>-vv</code> / <code>--very-verbose</code>
-    on the command line. A plugin logger runs whenever the plugin is enabled and lets you choose any
-    format — JSON lines, CSV, filtering by host, redacting headers — without restarting the app with
-    different flags.
-  </p>
-
-  <p><strong>Where to go next</strong></p>
-
-  <p>
-    This plugin has no UI, but HarborClient plugins can also contribute settings panels, sidebar views,
-    request tabs, themes, and toolbar actions. The
-    <a href="https://harborclient.github.io/sdk/renderer-overview" title="">renderer overview</a>
-    covers React integration with <code>installReact(hc.react)</code>, and the
-    <a href="https://harborclient.github.io/sdk/examples/" title="">examples section</a> includes
-    an audit tab and a Solarized theme.
-  </p>
-
-  <p>
-    For the full reference — manifest fields, permissions, IPC, storage, and packaging — see the
-    <a href="https://harborclient.github.io/sdk/" title="">plugin development docs</a>.
-  </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient ships with a plugin system that lets you extend the desktop HTTP client with installable packages. Plugins can add settings panels, sidebar views, themes, HTTP hooks, and more — all packaged as a .hcp file (a normal ZIP archive with a HarborClient-specific extension).]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-harborclient-plugin.png" /><media:content medium="image" url="http://localhost:4008/images/featured-harborclient-plugin.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-harborclient-2-0.png" /><media:content medium="image" url="http://localhost:4008/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

@@ -123,6 +123,41 @@ when I see the {Hero}
     step back and look at the patterns I was asking someone to learn.
   </p>
 
+  <h2>And I hated the language</h2>
+
+  <p>
+    There was a point when I stopped enjoying writing Splat Script. A programming language that
+    is too much like natural language can be harder to remember than one with strict syntax rules.
+    I kept asking myself whether it was <code>@var is greater than</code>, <code>@var is over</code>,
+    or <code>@var is more than</code>. They all sounded reasonable. That was the problem.
+  </p>
+
+  <p>
+    I tried to like it. Maybe I was just old fashioned, stuck in my ways after nearly 40 years of
+    writing code. Maybe a language that sounded like ordinary conversation was easier for everyone
+    else and I needed to catch up.
+  </p>
+
+  <p>
+    But no. Programming languages need hard and fast rules. People can use context and intention
+    to understand three ways of saying the same thing; a language has to remember which one it
+    means. Once I admitted that, symbols started to feel less like a barrier and more like a relief.
+  </p>
+
+  <p>
+    The updated version of that example is much easier to recognize at a glance:
+  </p>
+
+  <pre><code class="language-splatscript">my @warnings = 0
+
+when I see the {Hero}
+  @warnings = @warnings + 1
+  if @warnings == 3
+    say "Keep your distance!"
+  else
+    chase the {Hero}
+  end</code></pre>
+
   <h2>Be helpful without making things up</h2>
 
   <p>
