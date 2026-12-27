@@ -16,7 +16,7 @@ layout: default
     <div class="post-body">
       {% if page.image %}
       <div class="feature-inner">
-        <img src="{{ page.image | relative_url }}" alt="Featured">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: 'Featured' | escape }}">
       </div>
       {% endif %}
 

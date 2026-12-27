@@ -8,3 +8,4 @@ plugins:
 # Exclude source ZIP and temp artifacts if you drop them here
 exclude:
   - site.zip
+  - plans

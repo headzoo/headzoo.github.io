@@ -1,0 +1,268 @@
+---
+layout: post
+title: 'What I Learned Writing a Scripting Language for Kids'
+date: 2026-12-26
+image: /images/featured-splat-script-lessons.webp
+image_alt: 'A child experimenting with code and colored instruction blocks as a little green game monster comes to life on a notebook.'
+description: 'Building Splat Script taught me about readable code, useful mistakes, and giving kids room to try ideas I could not anticipate.'
+canonical_url: 'https://headzoo.io/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids.html'
+---
+
+<div>
+  <p>
+    Every behavior I added to <a href="https://splatlabs.games/">Splat Labs</a> came with the same
+    problem: I was still the person deciding what the characters could do.
+  </p>
+
+  <p>
+    Splat Labs is a game builder for kids. Drop an enemy into a level, and you could tell it to
+    patrol, chase the hero, or stand guard. Useful options. But suppose you wanted it to chase
+    the hero, get scared when hit, and run away yelling something embarrassing. That meant
+    another behavior for me to build. Then another. Eventually the settings window would need
+    its own search engine.
+  </p>
+
+  <p>
+    There was no way to anticipate every idea. It made more sense to let kids describe their own
+    behavior. That became <a href="https://splatscript.com/">Splat Script</a>, which first appeared
+    in the project in November. Building it taught me how many decisions hide behind the words
+    "easy to use."
+  </p>
+
+  <!--more-->
+
+  <h2>Give them something to change</h2>
+
+  <p>
+    The existing behaviors became scripts. Open a chasing enemy's script, and you could see what
+    made it chase. You started with something that already worked.
+  </p>
+
+  <p>Adding a little personality could look like this:</p>
+
+  <pre><code class="language-splatscript">when I see the {Hero}
+  say "Boo!"
+  chase the {Hero}</code></pre>
+
+  <p>
+    "I" is the character you're editing. Change what it says, press Play, and watch it happen.
+    The first experiment can be small enough to understand without knowing everything around it.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)"
+        srcset="{{ '/images/splat-script-boo-playground-still.webp' | relative_url }}">
+      <img src="{{ '/images/splat-script-boo-playground.webp' | relative_url }}"
+        alt="In the Splat Labs playground, a slime says Boo! and chases Cooper as he moves around."
+        width="704" height="514" loading="lazy"
+        style="display: block; width: 100%; max-width: 704px; height: auto; margin: 0 auto">
+    </picture>
+    <figcaption>
+      Those three lines running in the <a href="https://splatlabs.games/playgrounds">Script Playground</a>.
+      <a href="{{ '/images/splat-script-boo-playground.gif' | relative_url }}">View as GIF</a>.
+    </figcaption>
+  </figure>
+
+  <p>
+    That became an important design choice. A blank editor asks you to know where to begin.
+    A working example gives you something to be curious about. What happens if I change this?
+    What if I put that line first?
+  </p>
+
+  <h2>Plain English still needs rules</h2>
+
+  <p>
+    I wanted instructions that sounded like something you might actually say. "When I get hit"
+    is a reasonable starting point for telling a monster how to behave.
+  </p>
+
+  <pre><code class="language-splatscript">when I get hit
+  say "I meant to do that!"
+  run away 3 blocks</code></pre>
+
+  <p>
+    Give an enemy enough health to survive a hit, and this rule lets it answer back and retreat.
+    Add it to the chasing script above, and getting hit gives the monster a sudden change of plans.
+  </p>
+
+  <p>
+    But English is flexible in ways that become annoying when a computer has to decide exactly
+    what you mean. Supporting more ways to say something also creates more ways for those
+    phrases to collide.
+  </p>
+
+  <p>
+    One example was comparing numbers. Splat Script accepted wording like "is 3 or less."
+    Perfectly ordinary English. Except <code>or</code> also joined conditions, so the language
+    needed special handling to decide which job it was doing. I standardized that comparison
+    on "is at most 3."
+  </p>
+
+  <pre><code class="language-splatscript">my @warnings is 0
+
+when I see the {Hero}
+  @warnings goes up by 1
+  if @warnings is at most 3
+    say "Keep your distance!"
+  else
+    chase the {Hero}
+  end</code></pre>
+
+  <p>
+    Here the monster remembers how many times it has spotted the hero. The first three times,
+    it gives a warning. Leave its sight and come back a fourth time, and it starts chasing.
+    <code>@warnings</code> is just a name for the number it remembers; <code>my</code> keeps that
+    number local to this monster.
+  </p>
+
+  <p>
+    That seems like a tiny change until you're making dozens of them. Each exception is another
+    thing to explain, support, and remember. A language can sound friendly one sentence at a
+    time and still feel inconsistent when you put the sentences together. I kept having to
+    step back and look at the patterns I was asking someone to learn.
+  </p>
+
+  <h2>Be helpful without making things up</h2>
+
+  <p>
+    I also wanted mistakes to feel recoverable. Capitalization shouldn't derail an experiment.
+    If someone types <code>chse</code> and only <code>chase</code> fits, the editor can explain
+    how it read the word and offer a correction.
+  </p>
+
+  <pre><code class="language-splatscript">when I see the {Hero}
+  chse the {Hero}</code></pre>
+
+  <p>
+    That missing <code>a</code> is deliberate. The editor reads it as <code>chase</code>, marks
+    the slip with a yellow note, and offers to fix the spelling. You can keep experimenting
+    while seeing exactly what it understood.
+  </p>
+
+  <p>
+    The difficult part is deciding when to stop helping. If two meanings are possible, guessing
+    can make the game do something the child never intended. Now they're debugging a decision
+    the editor made for them.
+  </p>
+
+  <p>
+    An audit turned up a particularly bad contradiction: some lines marked as errors could still
+    run. The editor said one thing, and the game did another. I fixed that in November, but it
+    was a useful reminder that friendly wording doesn't make feedback trustworthy.
+  </p>
+
+  <p>
+    Someone learning to program is trying to connect what they wrote with what happened. The
+    tools have to help them make that connection. Clear explanations matter, but so does keeping
+    the promise behind them. If the editor says it can't understand an instruction, quietly
+    running it anyway is a fairly unhelpful plot twist.
+  </p>
+
+  <h2>Typing is only one way in</h2>
+
+  <p>
+    I added a blocks-style editor too. You can assemble instructions visually or write them as
+    text. Both views edit the same script, so choosing blocks doesn't mean choosing a separate
+    language with different rules.
+  </p>
+
+  <p>For a Platformer character, a little demonstration can be this short:</p>
+
+  <pre><code class="language-splatscript">when I start
+  say "Watch this."
+  jump up 2 blocks
+  wait 1 second
+  say "Your turn!"</code></pre>
+
+  <p>
+    In Blocks view, those instructions are pieces you can move around. Put the wait before the
+    jump instead, and you've changed the timing using the same words and the same game.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <a href="{{ '/images/splat-script-blocks-editor.webp' | relative_url }}" aria-label="View full-size screenshot">
+      <img src="{{ '/images/splat-script-blocks-editor.webp' | relative_url }}"
+        alt="The Splat Script blocks editor showing the Watch this example as connected trigger, speech, jump, and wait blocks beside a Platformer scene."
+        width="2466" height="1270" loading="lazy"
+        style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>The same example in Blocks view. Each instruction is a piece you can rearrange.</figcaption>
+  </figure>
+
+  <p>
+    I like that there doesn't have to be a ceremony where you graduate from one to the other.
+    Use whichever helps you express the idea. The interesting part is making the character do
+    something. How you get the instructions into the editor can be a matter of preference.
+  </p>
+
+  <h2>The playground turned into a teaching tool</h2>
+
+  <p>
+    I built the playground so kids could experiment with scripting outside the full game-building
+    workflow. You shouldn't need to construct a whole level just to find out what a command does.
+    A small scene gives you enough to try an idea, watch it run, and change it.
+  </p>
+
+  <p>
+    That turned out to be useful for something else: writing lessons.
+  </p>
+
+  <p>
+    The playground was a widget, which meant I could put it inside a learning unit. A section
+    about character behavior could contain a real character with a real script. Read the
+    explanation, change the example, and press Play right there. The code didn't have to sit
+    in a screenshot while the reader tried to imagine what it would do.
+  </p>
+
+  <figure style="margin: 20px 0">
+    <a href="{{ '/images/splat-script-code-widget.webp' | relative_url }}" aria-label="View full-size screenshot">
+      <img src="{{ '/images/splat-script-code-widget.webp' | relative_url }}"
+        alt="The Splat Script code widget showing the same five-line script beside a playable Platformer scene with Cooper and a boar, with a Play button underneath."
+        width="2466" height="1270" loading="lazy"
+        style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>The code widget keeps the script, the scene, and the Play button together.</figcaption>
+  </figure>
+
+  <p>
+    That gave me a practical starting point for units and courses in Cooper Academy. The same
+    tool that made casual experimentation easier could support a structured lesson. I increasingly
+    want to help homeschool parents, and having working examples inside the material gives me
+    something useful to build on.
+  </p>
+
+  <p>
+    It also keeps the lesson connected to a reason to care. A loop becomes a way to make a
+    monster repeat its attack. Change the number, and you can see the difference.
+  </p>
+
+  <p>For a Platformer enemy with a shooting or throwing weapon selected in its settings:</p>
+
+  <pre><code class="language-splatscript">when I see the {Hero}
+  repeat 3 times
+    use my weapon
+    wait 1 second
+  end
+  run away 3 blocks</code></pre>
+
+  <p>
+    Fire, pause, repeat. After three shots, retreat. Changing <code>3</code> to <code>5</code>
+    makes a longer attack; changing the wait changes the breathing room between shots. That's
+    enough for a lesson to ask someone to make the enemy easier or harder, then try the result.
+  </p>
+
+  <p>
+    I started with a problem that looked like an expanding settings menu. Working on it pulled
+    me into questions about wording, mistakes, and how much setup should stand between an idea
+    and an experiment.
+  </p>
+
+  <p>
+    There's more to work out. But I like where it has led: kids have a way to change behavior
+    themselves, and I have a way to help them explore it. I've put
+    <a href="{{ '/2026/12/25/introducing-splat-script.html' | relative_url }}">some playable examples
+    in the earlier post</a>. What I'd like most is for someone to use those tools to make
+    something I never would have thought to add to the menu.
+  </p>
+</div>
