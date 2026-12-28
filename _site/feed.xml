@@ -1,4 +1,287 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4008/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4008/" rel="alternate" type="text/html" /><updated>2026-12-27T14:45:57-05:00</updated><id>http://localhost:4008/feed.xml</id><title type="html">headzoo</title><entry><title type="html">What I Learned Writing a Scripting Language for Kids</title><link href="http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids.html" rel="alternate" type="text/html" title="What I Learned Writing a Scripting Language for Kids" /><published>2026-12-26T00:00:00-05:00</published><updated>2026-12-26T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids</id><content type="html" xml:base="http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids.html"><![CDATA[<div>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4008/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4008/" rel="alternate" type="text/html" /><updated>2026-12-27T19:08:05-05:00</updated><id>http://localhost:4008/feed.xml</id><title type="html">headzoo</title><entry><title type="html">From BBSes to AOL to AI</title><link href="http://localhost:4008/2026/12/27/from-bbses-to-aol-to-ai.html" rel="alternate" type="text/html" title="From BBSes to AOL to AI" /><published>2026-12-27T00:00:00-05:00</published><updated>2026-12-27T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/27/from-bbses-to-aol-to-ai</id><content type="html" xml:base="http://localhost:4008/2026/12/27/from-bbses-to-aol-to-ai.html"><![CDATA[<div>
+  <p>
+    Steve Jobs <a href="https://globalnews.ca/news/434414/new-book-shares-insights-from-steve-jobs-1st-boss/">left
+      Atari to help start Apple</a> the year I was born. That was 1976. By twelve, I was learning
+    BASIC on an Atari ST. A couple of years later, I was running the Hard Rock BBS from my PC
+    in Absecon, New Jersey. Every time I heard someone connect, I'd rush over to watch them
+    log in. Someone was calling my computer, and we could talk.
+  </p>
+
+  <!--more-->
+
+  <p>
+    That felt remarkable. It still does, when I stop to think about it. A computer in my house
+    could become a place another person visited.
+  </p>
+
+  <p>
+    Fifty years after I was born, I can describe something I want to build and have AI help
+    write the software. Between those two experiences, computers changed how we got programs,
+    met people, found information, and made things. I got to grow up through all of it.
+  </p>
+
+  <h2>Software you could hold</h2>
+
+  <p>
+    Before the Atari ST and the BBS, there were cassette tapes. Around 1982 to 1984, I was
+    using a computer that loaded software from them. Actual cassette tapes, the kind you
+    might otherwise put music on. I ended up recording music from the radio onto the
+    software tapes, but they only had room for a few minutes.
+  </p>
+
+  <p>
+    The program was stored as a signal the computer could read from the tape. You had to
+    get the tape to the right place, play it, and wait. Getting software into the machine
+    was an activity in its own right. The program had a physical location on a physical
+    object, and that object had to be near your computer.
+  </p>
+
+  <figure style="margin: 24px 0">
+    <a href="/images/bbs-aol-ai-cassette.webp" aria-label="View full-size cassette-era illustration">
+      <img src="/images/bbs-aol-ai-cassette.webp"
+        alt="Illustration of a hand pressing Play on a cassette recorder connected to an early-1980s home computer. Its green CRT screen says Loading."
+        width="1536" height="1024" loading="lazy" style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>Loading a program used to involve an actual Play button.</figcaption>
+  </figure>
+
+  <p>
+    That is a long way from tapping Install and letting a download happen in the background.
+    We have made getting software so ordinary that most of the machinery involved has
+    disappeared from view.
+  </p>
+
+  <p>
+    By around twelve, I was learning BASIC on an
+    <a href="https://www.computinghistory.org.uk/det/11983/Atari-1040STF/">Atari ST</a>,
+    with its Mac-like desktop. Programming introduced a different possibility: I could
+    write instructions myself. Type something, run it, see what happened, change it.
+    There was a lot to learn, but the computer would let me try.
+  </p>
+
+  <h2>Someone was calling my computer</h2>
+
+  <p>
+    I started running the Hard Rock BBS around fourteen, first on MS-DOS and later with
+    Windows 3.1. BBS stood for bulletin board system. People used a modem to call a phone
+    number and connect to software running on someone else's machine. They could read
+    messages, exchange files, and sometimes talk to the person running it.
+  </p>
+
+  <p>
+    What I loved was how organic it felt. One person calling another person. One computer
+    calling another computer. I could hear a connection coming in and hurry over to watch
+    the caller arrive. We could start a conversation right there.
+  </p>
+
+  <figure style="margin: 24px 0">
+    <a href="/images/bbs-aol-ai-hard-rock.webp" aria-label="View full-size Hard Rock BBS illustration">
+      <img src="/images/bbs-aol-ai-hard-rock.webp"
+        alt="Illustration of a teenager pulling up a chair as his beige PC displays Hard Rock BBS and Connected, with an external modem glowing beside it."
+        width="1536" height="1024" loading="lazy" style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>A visitor arriving was something I could hear.</figcaption>
+  </figure>
+
+  <p>
+    There is still a <a href="http://bbslist.textfiles.com/609/">listing for Hard Rock BBS</a>
+    in the old 609 area-code directory, complete with my name and the software, TriBBS.
+    That little piece of the online world lived in my house.
+  </p>
+
+  <p>
+    Calling other BBSes also introduced me to pirate boards. Unfortunately, some of the
+    interesting ones were outside my local calling area. I ran up a $500 phone bill.
+    My mom freaked out. The computer could reach farther than my allowance could.
+  </p>
+
+  <p>
+    There was an underground side to all of this: blue and black boxes, phone-phreaking
+    experiments inspired by <em>WarGames</em>, and files such as <em>The Anarchist Cookbook</em>.
+    I was exploring that too. Curiosity and teenage judgment were sharing a keyboard.
+    Jobs and Steve Wozniak had their own earlier chapter in that culture, selling
+    <a href="https://realdanlyons.com/blog/2011/10/11/a-conversation-with-woz/">blue boxes
+      in Berkeley dormitories</a> that enabled unpaid long-distance calls.
+  </p>
+
+  <p>
+    For all the possibilities, geography still mattered. Reaching someone else's computer
+    could mean paying to call their town. The network was exciting, but the telephone
+    company kept sending reminders that it was also a telephone network.
+  </p>
+
+  <h2>Ten hours of AOL</h2>
+
+  <p>
+    Then I got hooked on AOL. It gathered things like mail, chat rooms, and discussion
+    areas into one service. Instead of finding individual BBS numbers, there was a whole
+    online world behind one login.
+  </p>
+
+  <p>
+    AOL charged by the hour back then. My mom put a ten-hour monthly cap on the account.
+    I used it up in four days. Then I had to wait out the rest of the month without
+    online access.
+  </p>
+
+  <figure style="margin: 24px 0">
+    <a href="/images/bbs-aol-ai-aol.webp" aria-label="View full-size AOL allowance illustration">
+      <img src="/images/bbs-aol-ai-aol.webp"
+        alt="Illustration of a teenager beside an idle 1990s computer. Only the first four days on a calendar are crossed off; a note says 10 hours per month and 0 left."
+        width="1536" height="1024" loading="lazy" style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>Ten hours. Four days. A very long rest of the month.</figcaption>
+  </figure>
+
+  <p>
+    Being online was something you scheduled and used up. You had to decide whether a
+    conversation or another bit of exploring was worth some of the time you had left.
+    I was apparently terrible at that calculation.
+  </p>
+
+  <p>
+    The $500 phone bill had taught me about distance. AOL taught me about time. Compare
+    that with leaving an internet connection available all day, barely noticing it until
+    it stops working. Access itself used to be a much bigger part of the experience.
+  </p>
+
+  <h2>The web opened another door</h2>
+
+  <p>
+    My first experience of the World Wide Web came through CompuServe. I opened the
+    account using a credit-card number generator I had downloaded from a pirate BBS.
+    Once I got onto the web, I went looking for pictures of the devil. Apparently that
+    was my first priority with this remarkable new resource.
+  </p>
+
+  <p>
+    Finding things was harder than it is now. Early search engines did exist:
+    <a href="https://trec.nist.gov/celebration/TREC25-SDumais-Nov2016_share.pdf">WebCrawler
+      launched in 1994</a>. But knowing how to find your way around was still part of
+    learning to use the web. Directories and pages of links helped people discover what
+    was out there. Having access did not automatically mean knowing where to look.
+  </p>
+
+  <figure style="margin: 24px 0">
+    <a href="/images/bbs-aol-ai-first-web.webp" aria-label="View full-size early-web illustration">
+      <img src="/images/bbs-aol-ai-first-web.webp"
+        alt="Illustration of an early web browser on a beige CRT, showing a sparse page of blue links, a little cartoon devil, and an unloaded image."
+        width="1536" height="1024" loading="lazy" style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>A bigger world, with some exploring required.</figcaption>
+  </figure>
+
+  <p>
+    The web changed the relationship between those places. Following a link could take
+    you to another person's site without hanging up and dialing a different phone number.
+    Different people could publish on different servers, and the browser gave you a
+    common way to visit them.
+  </p>
+
+  <p>
+    That mattered for making things too. A page I created could become one of those
+    destinations. The same network I was exploring was somewhere I could put my own work.
+    Eventually, that became my profession.
+  </p>
+
+  <h2>Learning how all the pieces talked</h2>
+
+  <p>
+    Becoming a web developer meant learning what was happening underneath the page.
+    It felt like every useful idea came with another language or protocol to understand.
+    HTML, CSS, JavaScript, server-side languages, SQL. HTTP, DNS, FTP. The list kept growing.
+  </p>
+
+  <p>
+    Each solved a different part of the problem. HTML described the page. CSS controlled
+    its appearance. JavaScript made it respond to what someone did. Server code handled
+    work behind the scenes, and SQL let that code ask a database for information.
+    Protocols were the agreements that let all these separate programs communicate.
+  </p>
+
+  <figure style="margin: 24px 0">
+    <a href="/images/bbs-aol-ai-developer.webp" aria-label="View full-size web-development illustration">
+      <img src="/images/bbs-aol-ai-developer.webp"
+        alt="Illustration of a mid-2000s developer workspace with code and a web form on two monitors, programming manuals, and a browser-to-server diagram in a notebook."
+        width="1536" height="1024" loading="lazy" style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>A simple page could have a lot of machinery behind it.</figcaption>
+  </figure>
+
+  <p>
+    Consider an ordinary contact form. The browser has to display it and send the
+    submission. A server has to check the information and do something with it. Perhaps
+    it stores a record in a database or sends an email. Then the browser needs to tell
+    the person whether it worked. One small feature crosses several different systems.
+  </p>
+
+  <p>
+    Learning to build meant learning enough about each piece to connect them, and enough
+    about the connections to find the problem when something broke. A page could look
+    perfectly fine while its submissions went nowhere.
+  </p>
+
+  <p>
+    Compared with loading a cassette, the possibilities had become enormous. So had the
+    amount of knowledge between having an idea and getting it to work. Much of my life
+    as a developer went into closing that gap.
+  </p>
+
+  <h2>Now I can describe what I want to build</h2>
+
+  <p>
+    AI changes that part of the job. I can describe a feature and have it help write code
+    across those languages, connect the pieces, and work through the details. The
+    protocols still exist. The browser and server still need to agree on what they are
+    sending. But AI can handle much of the implementation that once required me to
+    translate every part of the idea myself.
+  </p>
+
+  <p>
+    Take that contact form. I can explain what information it should collect, what should
+    happen after submission, and what the person using it should see. AI can help turn
+    that description into the code for the different layers. I can try the result,
+    decide what needs changing, and keep going.
+  </p>
+
+  <figure style="margin: 24px 0">
+    <a href="/images/bbs-aol-ai-today.webp" aria-label="View full-size AI development illustration">
+      <img src="/images/bbs-aol-ai-today.webp"
+        alt="Illustration of a modern developer describing moving platforms to an AI assistant beside a working game editor, with a sketch of the idea on the desk."
+        width="1536" height="1024" loading="lazy" style="display: block; width: 100%; height: auto">
+    </a>
+    <figcaption>The idea and a working version can be much closer together.</figcaption>
+  </figure>
+
+  <p>
+    The years of learning still help. They give me a way to understand the result and
+    judge whether it does what I intended. But I can spend more of my attention on the
+    thing I want to make, with help handling the details across the different technologies.
+  </p>
+
+  <p>
+    It feels great. I can do things I've always wanted to do, and more. Projects like
+    <a href="/2026/12/25/how-i-ended-up-building-splat-labs.html">Splat Labs</a>, my game
+    builder for kids, give that possibility somewhere to go: a game editor, a scripting
+    language, and tools for turning an idea into something playable. There is plenty
+    to figure out. I get to spend more of my time actually figuring it out and making it.
+  </p>
+
+  <p>
+    I remember when getting a program into the computer required a cassette. When
+    connecting to someone could produce a $500 phone bill. When ten hours online had
+    to last a month. Then I spent years learning the languages that let me build for
+    the web. Now I can explain what I want in ordinary language and get help building it.
+  </p>
+
+  <p>
+    At fourteen, I rushed to the computer because someone was connecting to something
+    I ran. I still get that excitement from seeing what a computer will let me do.
+    There is just a lot more to try now.
+  </p>
+
+  <p><small>Illustrations created with AI to evoke each period.</small></p>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[From software on cassette tapes and a BBS in my bedroom to AOL, the web, and AI: fifty years of changes in what computers let me do.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-bbs-aol-ai.webp" /><media:content medium="image" url="http://localhost:4008/images/featured-bbs-aol-ai.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What I Learned Writing a Scripting Language for Kids</title><link href="http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids.html" rel="alternate" type="text/html" title="What I Learned Writing a Scripting Language for Kids" /><published>2026-12-26T00:00:00-05:00</published><updated>2026-12-26T00:00:00-05:00</updated><id>http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids</id><content type="html" xml:base="http://localhost:4008/2026/12/26/what-i-learned-writing-a-scripting-language-for-kids.html"><![CDATA[<div>
   <p>
     Every behavior I added to <a href="https://splatlabs.games/">Splat Labs</a> came with the same
     problem: I was still the person deciding what the characters could do.
@@ -1369,131 +1652,4 @@ when I see the {Hero}
     <a href="https://harborclient.com/live-servers" title="">live servers</a>; more write-ups are on the
     <a href="https://harborclient-blog.com" title="">HarborClient blog</a>.
   </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Busy at work on HarborClient again... here are some of the latest features.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-live-servers.jpg" /><media:content medium="image" url="http://localhost:4008/images/featured-live-servers.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Introducing HarborClient 2.0</title><link href="http://localhost:4008/2026/07/05/introducing-harborclient-2-0.html" rel="alternate" type="text/html" title="Introducing HarborClient 2.0" /><published>2026-07-05T00:00:00-04:00</published><updated>2026-07-05T00:00:00-04:00</updated><id>http://localhost:4008/2026/07/05/introducing-harborclient-2-0</id><content type="html" xml:base="http://localhost:4008/2026/07/05/introducing-harborclient-2-0.html"><![CDATA[<div>
-  <p>
-    <a href="https://harborclient.com" title="">HarborClient</a> 2.0 is out. The release marks a
-    maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace,
-    installable themes, global search, request tags, cookie management, and a richer scripting story,
-    all while keeping the same promise: your collections stay on your machine or storage you control,
-    with no accounts, subscriptions, or required cloud sync.
-  </p>
-
-  <!--more-->
-
-  <p>
-    If you are new to HarborClient, start with my earlier post on
-    <a href="/2026/06/22/harborclient-a-free-and-decentralized-postman-alternative.html" title="">HarborClient as a
-      Postman alternative</a>.
-    The full announcement lives on the
-    <a href="https://harborclient-blog.com/2026/07/05/introducing-harborclient-2-0/" title="">HarborClient blog</a>.
-    Here is a summary of what 2.0 adds and why it matters.
-  </p>
-
-  <p><strong>Plugin marketplace and SDK 1.0</strong></p>
-
-  <p>
-    Plugins arrived in HarborClient 1.8. Version 2.0 completes the loop with a
-    <strong>curated marketplace</strong> you can browse in the app under
-    <strong>Settings → Plugins → Marketplace</strong> or on the web at
-    <a href="https://harborclient.com/plugins" title="">harborclient.com/plugins</a>.
-    The catalog today includes tools for AWS SigV4 signing, cURL and HTTPie import, OpenAPI import,
-    JWT decoding, load testing, request history, dotenv loading, JSON validation, and more — 17 curated
-    entries and growing.
-  </p>
-
-  <p>
-    Behind the scenes, <code>@harborclient/sdk</code> reached <strong>1.0.0</strong>, giving plugin
-    authors a stable surface for UI contributions, HTTP hooks, storage, and filesystem access. Install
-    from the marketplace, from a downloaded <code>.hcp</code> package, from a public Git repository, or
-    via a deep link (<code>harborclient://</code>) that opens HarborClient and walks you through install.
-    If you want to build your own extension, see my tutorial on
-    <a href="/2026/06/25/writing-a-harborclient-plugin.html" title="">writing a HarborClient plugin</a>.
-  </p>
-
-  <p><strong>Installable theme plugins</strong></p>
-
-  <p>
-    HarborClient ships with built-in light, dark, system, and high-contrast themes. With 2.0,
-    <strong>theme plugins</strong> extend the appearance picker with community color schemes — Catppuccin
-    Latte, Nord, Gruvbox, Dracula, and Solarized are in the catalog today. Choose a theme from
-    <strong>Settings → General → Theme</strong>, or use the theme picker modal and app menu shortcuts.
-    Contributed themes persist as <code>plugin:&lt;pluginId&gt;:&lt;themeId&gt;</code> and fall back to
-    System if the plugin is disabled or removed.
-  </p>
-
-  <p><strong>Global search and request tags</strong></p>
-
-  <p>
-    Finding the right request in a large collection should not require clicking through every folder.
-    HarborClient now includes <strong>global search</strong> across collections, requests, settings, and
-    installed plugins — one search field, keyboard-first navigation, instant results.
-  </p>
-
-  <p>
-    <strong>Request tags</strong> give you a lightweight way to organize requests beyond folder hierarchy.
-    Add tags to any request in the editor, then manage and filter by tag when your collection grows. Tags
-    are stored in the request schema and travel with exports — useful for marking endpoints by team, API
-    version, or status.
-  </p>
-
-  <p><strong>Richer scripts and snippets</strong></p>
-
-  <p>
-    Request scripts are JavaScript that runs before or after a send. HarborClient 2.0 extends that model
-    with <strong>script arrays</strong> (multiple pre-request and post-request scripts per request),
-    reusable <strong>snippets</strong>, a configurable script execution timeout in Settings, and
-    AI-assisted editing via the <code>update_request_script</code> tool. Scripts run in a hardened SES
-    sandbox in the main process — the same security-minded infrastructure used for plugin HTTP hooks.
-  </p>
-
-  <p><strong>Cookie jar management</strong></p>
-
-  <p>
-    Stateful API testing needs cookies. HarborClient now includes a full <strong>cookie management UI</strong>:
-    view cookies by domain, edit values, and clear jars when you need a clean session. The request editor
-    also gained autocomplete for headers, query params, and cookies. In 2.0.0, standard HTTP header names
-    link to MDN documentation so you can confirm semantics without leaving the editor.
-  </p>
-
-  <p><strong>Smarter AI assistant</strong></p>
-
-  <p>
-    The AI sidebar uses <strong>your own API keys</strong>, stored locally. Recent improvements include
-    smarter chat title generation, the ability to abort in-flight assistant steps, and tools for inspecting
-    collections, editing requests, and updating scripts inline. HarborClient does not route your prompts or
-    collection data through HarborClient-operated servers.
-  </p>
-
-  <p><strong>Runner, environments, and polish</strong></p>
-
-  <p>
-    The collection runner now supports running a <strong>single request</strong> from the runner modal —
-    not only full collection passes. Environment management gained <strong>merge environment down</strong>:
-    propagate variables from a parent environment to its children without retyping shared values.
-  </p>
-
-  <p>
-    Smaller changes add up across daily use: MDXEditor for rich comments, settings search, improved
-    request/response editor visibility controls, sidebar accordion navigation, accessibility improvements,
-    and a refreshed splash screen and About dialog. The 2.0.0 release itself adds polish like more reliable
-    script change detection on top of the features that landed in the 1.9 series.
-  </p>
-
-  <p><strong>Upgrade and what has not changed</strong></p>
-
-  <p>
-    HarborClient 2.0 is a free upgrade. Existing collections — whether stored in local SQLite, MySQL,
-    PostgreSQL, Firestore, git repositories, or Team Hub — upgrade in place. No migration step required.
-    Download the latest release for macOS, Windows, or Linux from
-    <a href="https://github.com/headzoo/harborclient/releases/latest" title="">GitHub Releases</a>.
-    New users can import Postman v2.1 collection exports or Bruno on-disk collections via
-    <strong>Collections → Import</strong>.
-  </p>
-
-  <p>
-    HarborClient 2.0 is still open source under the MIT license. There are no accounts, subscriptions, or
-    usage limits. Your data stays where you put it. If you ship a plugin or theme, open a pull request to
-    add it to the marketplace catalog. Documentation lives at
-    <a href="https://harborclient.com/" title="">harborclient.com</a>.
-  </p>
-</div>]]></content><author><name></name></author><summary type="html"><![CDATA[HarborClient 2.0 is out. The release marks a maturity milestone for the desktop HTTP client I have been building — a curated plugin marketplace, installable themes, global search, request tags, cookie management, and a richer scripting story, all while keeping the same promise: your collections stay on your machine or storage you control, with no accounts, subscriptions, or required cloud sync.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-harborclient-2-0.png" /><media:content medium="image" url="http://localhost:4008/images/featured-harborclient-2-0.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</div>]]></content><author><name></name></author><summary type="html"><![CDATA[Busy at work on HarborClient again... here are some of the latest features.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4008/images/featured-live-servers.jpg" /><media:content medium="image" url="http://localhost:4008/images/featured-live-servers.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
