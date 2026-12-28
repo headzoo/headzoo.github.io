@@ -42,7 +42,8 @@ canonical_url: 'https://headzoo.io/2026/12/26/what-i-learned-writing-a-scripting
 
   <pre><code class="language-splatscript">when I see the {Hero}
   say "Boo!"
-  chase the {Hero}</code></pre>
+  chase the {Hero}
+end</code></pre>
 
   <p>
     "I" is the character you're editing. Change what it says, press Play, and watch it happen.
@@ -59,7 +60,7 @@ canonical_url: 'https://headzoo.io/2026/12/26/what-i-learned-writing-a-scripting
         style="display: block; width: 100%; max-width: 704px; height: auto; margin: 0 auto">
     </picture>
     <figcaption>
-      Those three lines running in the <a href="https://splatlabs.games/playgrounds">Script Playground</a>.
+      An earlier recording of this behavior running in the <a href="https://splatlabs.games/playgrounds">Script Playground</a>.
       <a href="{{ '/images/splat-script-boo-playground.gif' | relative_url }}">View as GIF</a>.
     </figcaption>
   </figure>
@@ -79,7 +80,8 @@ canonical_url: 'https://headzoo.io/2026/12/26/what-i-learned-writing-a-scripting
 
   <pre><code class="language-splatscript">when I get hit
   say "I meant to do that!"
-  run away 3 blocks</code></pre>
+  run away 3 blocks
+end</code></pre>
 
   <p>
     Give an enemy enough health to survive a hit, and this rule lets it answer back and retreat.
@@ -98,6 +100,8 @@ canonical_url: 'https://headzoo.io/2026/12/26/what-i-learned-writing-a-scripting
     needed special handling to decide which job it was doing. I standardized that comparison
     on "is at most 3."
   </p>
+
+  <p><strong>Earlier syntax, shown for comparison:</strong></p>
 
   <pre><code class="language-splatscript">my @warnings is 0
 
@@ -152,11 +156,12 @@ when I see the {Hero}
 
 when I see the {Hero}
   @warnings = @warnings + 1
-  if @warnings == 3
+  if @warnings &lt;= 3
     say "Keep your distance!"
   else
     chase the {Hero}
-  end</code></pre>
+  end
+end</code></pre>
 
   <h2>Be helpful without making things up</h2>
 
@@ -167,7 +172,8 @@ when I see the {Hero}
   </p>
 
   <pre><code class="language-splatscript">when I see the {Hero}
-  chse the {Hero}</code></pre>
+  chse the {Hero}
+end</code></pre>
 
   <p>
     That missing <code>a</code> is deliberate. The editor reads it as <code>chase</code>, marks
@@ -208,7 +214,8 @@ when I see the {Hero}
   say "Watch this."
   jump up 2 blocks
   wait 1 second
-  say "Your turn!"</code></pre>
+  say "Your turn!"
+end</code></pre>
 
   <p>
     In Blocks view, those instructions are pieces you can move around. Put the wait before the
@@ -222,7 +229,7 @@ when I see the {Hero}
         width="2466" height="1270" loading="lazy"
         style="display: block; width: 100%; height: auto">
     </a>
-    <figcaption>The same example in Blocks view. Each instruction is a piece you can rearrange.</figcaption>
+    <figcaption>An earlier screenshot of the example in Blocks view. Each instruction is a piece you can rearrange. The current text version above includes its closing <code>end</code>.</figcaption>
   </figure>
 
   <p>
@@ -253,11 +260,11 @@ when I see the {Hero}
   <figure style="margin: 20px 0">
     <a href="{{ '/images/splat-script-code-widget.webp' | relative_url }}" aria-label="View full-size screenshot">
       <img src="{{ '/images/splat-script-code-widget.webp' | relative_url }}"
-        alt="The Splat Script code widget showing the same five-line script beside a playable Platformer scene with Cooper and a boar, with a Play button underneath."
+        alt="The Splat Script code widget showing an earlier version of the script beside a playable Platformer scene with Cooper and a boar, with a Play button underneath."
         width="2466" height="1270" loading="lazy"
         style="display: block; width: 100%; height: auto">
     </a>
-    <figcaption>The code widget keeps the script, the scene, and the Play button together.</figcaption>
+    <figcaption>The code widget keeps the script, the scene, and the Play button together. This earlier screenshot predates the required closing <code>end</code>; use the current example above.</figcaption>
   </figure>
 
   <p>
@@ -279,7 +286,8 @@ when I see the {Hero}
     use my weapon
     wait 1 second
   end
-  run away 3 blocks</code></pre>
+  run away 3 blocks
+end</code></pre>
 
   <p>
     Fire, pause, repeat. After three shots, retreat. Changing <code>3</code> to <code>5</code>
